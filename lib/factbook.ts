@@ -55,3 +55,23 @@ export function getStreak(today: string): number {
   }
   return streak;
 }
+
+// Which of today's activities are finished, so the home page can tick them off.
+export type Activity = "brief" | "challenge" | "precis" | "fixit";
+const ACT_KEY = "nukta.activities.v1";
+
+export function markActivity(date: string, activity: Activity) {
+  const all = read<Record<string, Activity[]>>(ACT_KEY, {});
+  const list = new Set(all[date] ?? []);
+  list.add(activity);
+  // keep only the last 14 days
+  const keep = Object.keys({ ...all, [date]: [] }).sort().slice(-14);
+  const next: Record<string, Activity[]> = {};
+  for (const d of keep) next[d] = d === date ? [...list] : all[d];
+  write(ACT_KEY, next);
+  markDone(date);
+}
+
+export function getActivities(date: string): Activity[] {
+  return read<Record<string, Activity[]>>(ACT_KEY, {})[date] ?? [];
+}

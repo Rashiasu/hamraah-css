@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import type { ModelPoint, PointsCheck } from "@/lib/types";
-import { markDone, savePoints } from "@/lib/factbook";
+import { markActivity, savePoints } from "@/lib/factbook";
 
 const LABEL = { valid: "Valid", partly: "Partly valid", invalid: "Not factbook material" } as const;
 
@@ -10,9 +10,12 @@ type Props = {
   date: string;
   item: { id: string; headline: string; source: string; url: string; topic: string };
   modelPoints: ModelPoint[];
+  nextHref: string;
+  nextLabel: string;
+  position: string;
 };
 
-export default function ChallengeForm({ date, item, modelPoints }: Props) {
+export default function ChallengeForm({ date, item, modelPoints, nextHref, nextLabel }: Props) {
   const [points, setPoints] = useState<string[]>(["", "", ""]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -32,7 +35,7 @@ export default function ChallengeForm({ date, item, modelPoints }: Props) {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Checking failed. Try again.");
       setResult(data as PointsCheck);
-      markDone(date);
+      markActivity(date, "challenge");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Checking failed. Try again.");
     } finally {
@@ -78,12 +81,12 @@ export default function ChallengeForm({ date, item, modelPoints }: Props) {
             ))}
           </div>
         )}
-        <div className="row">
-          <button className="btn" onClick={saveToFactbook} disabled={saved !== null}>
-            {saved === null ? "Save valid and missed points to my factbook" : `Saved ${saved} new point${saved === 1 ? "" : "s"}`}
+        <div className="actions">
+          <button className="btn block" onClick={saveToFactbook} disabled={saved !== null}>
+            {saved === null ? "Save points to my factbook" : `✓ Saved ${saved} new point${saved === 1 ? "" : "s"}`}
           </button>
-          <button className="btn ghost" onClick={() => { setResult(null); setSaved(null); }}>Rewrite and check again</button>
-          <Link href="/today" className="small">Next story</Link>
+          <button className="btn ghost block" onClick={() => { setResult(null); setSaved(null); window.scrollTo({ top: 0 }); }}>Rewrite and check again</button>
+          <Link href={nextHref} className="btn ghost block">{nextLabel} ›</Link>
         </div>
         {result.method === "basic" && (
           <p className="small muted">Checked with our basic word-matching check. Full AI feedback will be switched on soon.</p>
@@ -96,7 +99,7 @@ export default function ChallengeForm({ date, item, modelPoints }: Props) {
     <form className="card" onSubmit={submit}>
       <h2>Write your factbook points</h2>
       <p className="small muted">
-        Write 2 to 5 points you would keep for your essays and answers. Include the specific fact, number or name. Write in your own words.
+        Write 2 to 5 points you would keep for essays. A good point has a <mark>specific fact, number or name</mark> and is in your own words.
       </p>
       {points.map((p, i) => (
         <div key={i} className="stack" style={{ gap: 4 }}>
@@ -106,16 +109,17 @@ export default function ChallengeForm({ date, item, modelPoints }: Props) {
             rows={2}
             style={{ minHeight: 60 }}
             maxLength={400}
+            placeholder={i === 0 ? "A fact with a number, name or date…" : ""}
             value={p}
             onChange={(e) => setPoints(points.map((x, j) => (j === i ? e.target.value : x)))}
           />
         </div>
       ))}
-      <div className="row">
+      <div className="actions">
         {points.length < 5 && (
-          <button type="button" className="btn ghost" onClick={() => setPoints([...points, ""])}>Add another point</button>
+          <button type="button" className="btn ghost block" onClick={() => setPoints([...points, ""])}>+ Add another point</button>
         )}
-        <button className="btn" disabled={busy || points.every((p) => !p.trim())}>{busy ? "Checking…" : "Check my points"}</button>
+        <button className="btn block" disabled={busy || points.every((p) => !p.trim())}>{busy ? "Checking…" : "Check my points"}</button>
       </div>
       {error && <p className="v-invalid small" role="alert">{error}</p>}
     </form>

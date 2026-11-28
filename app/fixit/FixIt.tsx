@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import type { FixItItem } from "@/lib/types";
-import { markDone } from "@/lib/factbook";
+import { markActivity } from "@/lib/factbook";
 
 export default function FixIt({ date, items }: { date: string; items: FixItItem[] }) {
   const [picked, setPicked] = useState<(number | null)[]>(items.map(() => null));
@@ -13,7 +13,7 @@ export default function FixIt({ date, items }: { date: string; items: FixItItem[
     if (picked[i] !== null) return;
     const next = picked.map((p, j) => (j === i ? o : p));
     setPicked(next);
-    if (next.every((p) => p !== null)) markDone(date);
+    if (next.every((p) => p !== null)) markActivity(date, "fixit");
   }
 
   async function share() {
@@ -28,9 +28,13 @@ export default function FixIt({ date, items }: { date: string; items: FixItItem[
 
   return (
     <section className="stack">
+      <div className="progress-sticky">
+        <span className="small"><b>{answered}</b> of {items.length} answered · {right} correct</span>
+        <div className="meter" aria-hidden="true"><div style={{ width: `${(answered / items.length) * 100}%` }} /></div>
+      </div>
       {items.map((it, i) => (
         <div key={i} className="card">
-          <span className="tag">{it.kind}</span>
+          <span className="chip">{it.kind}</span>
           <p><b>{i + 1}.</b> {it.prompt}</p>
           <div className="stack" style={{ gap: 8 }}>
             {it.options.map((o, j) => {
