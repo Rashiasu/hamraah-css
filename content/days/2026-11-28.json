@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-28",
+  "brief": [
+    {
+      "id": "wheat-import-ceiling",
+      "headline": "Government raises wheat import limit to 2.5 million tonnes as flour prices climb",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2047509/govt-increases-wheat-import-ceiling-to-curb-price-increases",
+      "syllabus": "Current Affairs",
+      "topic": "Food security",
+      "summary": "The Economic Coordination Committee, chaired by Finance Minister Muhammad Aurangzeb, raised the wheat import ceiling for Food Year 2026-27 from 1 million to 2.5 million tonnes after flour prices rose 5 to 6 percent a week. Provinces now estimate they need about 1.7 million tonnes, led by Punjab at 950,000 tonnes. Provinces will pay the full cost of imports, wheat ships get priority berthing at ports, and a steering committee under Deputy Prime Minister Ishaq Dar will oversee the plan. The decision still needs the federal cabinet's approval.",
+      "whyItMatters": "Pakistan is an agricultural country that still imports its staple grain. This is strong evidence for essays and answers on food security, agricultural policy, inflation and federal-provincial coordination after the 18th Amendment.",
+      "urduNote": "گندم کی درآمد کی حد 10 لاکھ سے بڑھا کر 25 لاکھ ٹن کر دی گئی، کیونکہ آٹے کی قیمتیں ہر ہفتے 5 سے 6 فیصد بڑھ رہی تھیں۔",
+      "modelPoints": [
+        { "point": "In November 2026 the ECC raised Pakistan's wheat import ceiling for Food Year 2026-27 from 1 million to 2.5 million tonnes, a 150% increase.", "why": "A precise, dated figure you can quote on food security." },
+        { "point": "The trigger was flour prices rising by 5 to 6 percent a week amid supply shortages.", "why": "Shows the link between food supply and inflation." },
+        { "point": "Provinces estimated a combined import need of about 1.7 million tonnes, with Punjab the largest at 950,000 tonnes.", "why": "Useful evidence on provincial roles in food policy." },
+        { "point": "Provinces must bear the full cost of imported wheat, including freight, insurance, port charges and taxes.", "why": "An example of post-18th Amendment fiscal responsibility shifting to provinces." },
+        { "point": "An agricultural country importing its staple grain points to weak productivity, poor storage and planning failures.", "why": "An analytical point that turns a news fact into an essay argument." }
+      ]
+    },
+    {
+      "id": "cop31-collapse",
+      "headline": "COP31 climate talks in Antalya end without a deal",
+      "source": "Dawn (editorial)",
+      "url": "https://www.dawn.com/news/2046710/cop-collapse",
+      "syllabus": "Essay theme",
+      "topic": "Climate change",
+      "summary": "The COP31 climate conference in Antalya, Turkey, ended without an agreement, the first such failure since the 2009 Copenhagen summit. The draft did not mention phasing out fossil fuels, reportedly under pressure from petro-states such as Saudi Arabia and Russia, and the EU, Britain and small vulnerable states rejected it. Negotiators also failed to commit to climate finance. Dawn argues that the least-polluting countries have a right to funds from the largest polluters, and that developing countries should share green technology through regional initiatives.",
+      "whyItMatters": "Climate change is one of the most repeated CSS essay themes. This gives you a current, specific example of why global climate diplomacy keeps failing and why Pakistan argues for climate justice.",
+      "urduNote": "کوپ 31 کانفرنس بغیر معاہدے کے ختم ہو گئی، 2009 کے بعد پہلی بار ایسا ہوا۔",
+      "modelPoints": [
+        { "point": "COP31 in Antalya (November 2026) ended without a deal, the first climate summit to fail this way since Copenhagen in 2009.", "why": "A fresh, dated example for any essay on climate diplomacy." },
+        { "point": "The draft left out any phase-out of fossil fuels, reportedly under pressure from petro-states such as Saudi Arabia and Russia.", "why": "Names the cause of failure: fossil-fuel interests." },
+        { "point": "Negotiators also failed to commit to climate finance for poorer, climate-vulnerable countries.", "why": "Supports the climate-justice argument Pakistan makes." },
+        { "point": "UN Environment's Emissions Gap report warns that every fraction of a degree above 1.5°C raises the risk of irreversible changes.", "why": "An authoritative source to quote in a climate essay." },
+        { "point": "Heatwaves in Europe reportedly killed more than 50,000 people last summer, showing rich countries are not immune.", "why": "A striking figure for an essay introduction." }
+      ]
+    },
+    {
+      "id": "audit-reform",
+      "headline": "Government moves to overhaul Pakistan's weak audit oversight",
+      "source": "Dawn (editorial)",
+      "url": "https://www.dawn.com/news/2047392/revamping-audits",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Governance",
+      "summary": "The government plans to amend the SECP law and the Audit Oversight Board framework to make audit oversight more independent, bar members linked to audit firms, and introduce regular risk-based inspections. The push follows two setbacks: the International Organisation of Securities Commissions declared Pakistan non-compliant on independent audit oversight, and the EU withdrew Pakistan's equivalence status. Dawn welcomes the reform but warns that laws alone will not work against influential firms, and notes that an IMF governance assessment found the Auditor General short of independence and staff.",
+      "whyItMatters": "Accountability and governance questions come up in Pakistan Affairs, Current Affairs and essays. This is a concrete example of how weak institutions damage investor confidence.",
+      "modelPoints": [
+        { "point": "IOSCO has declared Pakistan non-compliant with independent audit oversight requirements, and the EU has withdrawn Pakistan's audit equivalence status.", "why": "Specific international evidence of governance weakness." },
+        { "point": "Proposed reforms to the SECP law and Audit Oversight Board would increase independence, restrict members linked to audit firms and add risk-based inspections.", "why": "Shows what reform looks like in practice." },
+        { "point": "An IMF governance assessment found the Auditor General's independence limited, staffing short and parliamentary follow-up weak.", "why": "Links governance to Pakistan's IMF relationship." },
+        { "point": "Weak audits erode trust in financial reporting and deter investment.", "why": "A cause-and-effect point for essays on economy and governance." }
+      ]
+    },
+    {
+      "id": "external-debt",
+      "headline": "World Bank: Pakistan's external debt nearly doubled in a decade",
+      "source": "Dawn (editorial)",
+      "url": "https://www.dawn.com/news/2042781",
+      "syllabus": "Current Affairs",
+      "topic": "Economy",
+      "summary": "A World Bank report shows Pakistan's external debt rose from $68.7 billion in 2015 to $135.1 billion in 2025. Of this, $107.1 billion is public or publicly guaranteed. China is the largest single creditor at $22.4 billion, followed by the World Bank and the Asian Development Bank. Dawn argues that the money has mostly paid for consumption, deficits and old loans rather than exports and productivity, while growth has averaged about 2.7 percent, so IMF programmes and rollovers have delayed default without fixing the problem.",
+      "whyItMatters": "Debt is central to almost every essay or answer on Pakistan's economy. These figures are recent, sourced and easy to remember.",
+      "modelPoints": [
+        { "point": "Pakistan's external debt rose from $68.7 billion in 2015 to $135.1 billion in 2025, according to the World Bank.", "why": "The headline figure for any economy essay." },
+        { "point": "China is Pakistan's largest single creditor at $22.4 billion, followed by the World Bank and ADB.", "why": "Links economy to foreign policy and CPEC questions." },
+        { "point": "Borrowing has mostly financed consumption, budget deficits and repayment of old loans rather than exports or productive assets.", "why": "The core analytical argument about the debt trap." },
+        { "point": "Growth has been around 2.7 percent in recent years, too slow to outgrow the debt burden.", "why": "Connects debt to weak growth." }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Reading for the exam, or reading for life",
+    "passage": "Most students in Pakistan learn to read in order to pass examinations, and once the examination is over they close their books with relief. They memorise answers, reproduce them on paper, and forget them within weeks. Such reading fills the memory but leaves the mind untouched. It produces graduates who can repeat what they were told but cannot judge whether it is true.\n\nReal reading is a different activity. The reader questions the writer, compares one argument with another, and notices what has been left unsaid. A person who reads in this way slowly gains the ability to think for himself. He is not easily misled by rumours, slogans or clever speeches, because he has learnt to ask for evidence. In a country where social media spreads half-truths faster than newspapers can correct them, this habit is not a luxury but a civic necessity.\n\nThe habit cannot be created by syllabuses alone. Teachers who reward only memorised answers teach students that thinking is a waste of time. Parents who regard every book outside the course as a distraction teach the same lesson at home. If we want citizens who can reason, we must first value the slow, patient reading that reasoning requires, and give young people both the time and the encouragement to practise it.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 215 words).",
+    "wordLimit": 80,
+    "keyIdeas": [
+      "Students read only to pass exams and memorise, which leaves the mind untrained",
+      "Real reading means questioning, comparing and judging arguments",
+      "Critical readers demand evidence and resist rumours and slogans",
+      "In the age of social media this habit is a civic necessity",
+      "Teachers, parents and society must value and encourage thoughtful reading"
+    ],
+    "modelTitle": "Thoughtful Reading: A Civic Necessity",
+    "modelPrecis": "Most Pakistani students read only to pass examinations, memorising answers they soon forget; this fills the memory but does not train the mind. Genuine reading involves questioning the writer, weighing arguments and noticing omissions, and it teaches people to demand evidence instead of believing rumours and slogans. In an age when social media spreads half-truths, such reading is essential for citizens. Syllabuses alone cannot build it: teachers and parents must value thoughtful reading and encourage the young to practise it."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": ["He discussed about the problem in detail.", "He discussed the problem in detail.", "He discussed on the problem in detail."],
+      "answerIndex": 1,
+      "explanation": "'Discuss' takes a direct object. Never write 'discuss about'. (You can say 'a discussion about'.)",
+      "urdu": "Discuss کے بعد about نہیں لگتا۔"
+    },
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": ["One of my friend is a doctor.", "One of my friends are a doctor.", "One of my friends is a doctor."],
+      "answerIndex": 2,
+      "explanation": "'One of' is followed by a plural noun (friends), but the verb agrees with 'one', so it is singular (is).",
+      "urdu": "One of کے بعد اسم جمع آتا ہے مگر فعل واحد رہتا ہے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The ______ of the college refused to compromise on his ______.",
+      "options": ["principle … principal", "principal … principle", "principal … principal"],
+      "answerIndex": 1,
+      "explanation": "Principal = head of an institution (or main). Principle = a basic rule or belief.",
+      "urdu": "Principal سربراہ، Principle اصول۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "What does 'to bell the cat' mean?",
+      "options": ["To make a lot of noise", "To take on a risky task for the benefit of others", "To catch someone doing wrong"],
+      "answerIndex": 1,
+      "explanation": "It means to volunteer for a dangerous job that everyone agrees must be done but nobody wants to do. Example: Everyone criticised the policy, but no one dared to bell the cat.",
+      "urdu": "خطرناک کام کا بیڑا اٹھانا جو سب کے فائدے کا ہو۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "She has been ill ______ Monday.",
+      "options": ["from", "since", "for"],
+      "answerIndex": 1,
+      "explanation": "Use 'since' with a point in time (since Monday, since 2020) and 'for' with a length of time (for three days).",
+      "urdu": "وقت کے نقطے کے ساتھ since، مدت کے ساتھ for۔"
+    }
+  ]
+}
