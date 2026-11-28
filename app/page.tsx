@@ -1,53 +1,42 @@
-import Link from "next/link";
 import { formatDate, getLatestDay } from "@/lib/content";
 import { SITE } from "@/lib/site";
-import Streak from "@/components/Streak";
+import TodayPlan from "@/components/TodayPlan";
 
 export const dynamic = "force-dynamic";
 
 export default function Home() {
   const day = getLatestDay();
-  const challengeCount = day?.brief.filter((b) => b.modelPoints.length > 0).length ?? 0;
+  if (!day) return <p>Today’s practice is not ready yet. Check back after 7 AM.</p>;
+  const firstChallenge = day.brief.find((b) => b.modelPoints.length > 0);
+  const steps = [
+    { key: "brief" as const, href: "/today", title: "Read the brief", detail: `${day.brief.length} CSS stories`, mins: 8 },
+    {
+      key: "challenge" as const,
+      href: firstChallenge ? `/challenge/${firstChallenge.id}?date=${day.date}` : "/today",
+      title: "Factbook challenge",
+      detail: "Write your points, get them checked",
+      mins: 10,
+    },
+    { key: "precis" as const, href: "/precis", title: "Précis: Word Budget", detail: `${day.precis.wordLimit} words or fewer`, mins: 12 },
+    { key: "fixit" as const, href: "/fixit", title: "Daily Fix-it", detail: `${day.fixit.length} grammar questions`, mins: 5 },
+  ];
   return (
     <>
       <section className="hero">
-        <div className="eyebrow">{day ? formatDate(day.date) : "Coming soon"}</div>
+        <div className="eyebrow">{formatDate(day.date)}</div>
         <h1>{SITE.tagline}</h1>
-        <p className="urdu" style={{ color: "inherit", opacity: 0.9 }}>{SITE.urduTagline}</p>
-        <p>
-          Today’s CSS-relevant news, a factbook challenge, a précis drill and a grammar puzzle. About 40 minutes. Built for
-          students who want to pass English Essay and Précis &amp; Composition.
-        </p>
-        <div className="row">
-          <Link className="btn" href="/today">Start today’s practice</Link>
-          {day && <Streak today={day.date} />}
-        </div>
+        <p className="urdu on-ink">{SITE.urduTagline}</p>
+        <p>Four short steps, about 35 minutes. Built for students preparing for English Essay and Précis &amp; Composition.</p>
       </section>
-
-      <section className="stack">
-        <div className="eyebrow">Today’s plan</div>
-        <div className="grid">
-          <Link href="/today" className="card" style={{ textDecoration: "none", color: "inherit" }}>
-            <span className="tag">8 min</span>
-            <h3>Read the brief</h3>
-            <p className="muted small">{day ? `${day.brief.length} stories picked for the CSS syllabus.` : "Stories picked for the CSS syllabus."}</p>
-          </Link>
-          <Link href="/today" className="card" style={{ textDecoration: "none", color: "inherit" }}>
-            <span className="tag">10 min</span>
-            <h3>Factbook challenge</h3>
-            <p className="muted small">Write your own points from {challengeCount || "today’s"} stories and get them checked.</p>
-          </Link>
-          <Link href="/precis" className="card" style={{ textDecoration: "none", color: "inherit" }}>
-            <span className="tag">12 min</span>
-            <h3>Précis: Word Budget</h3>
-            <p className="muted small">{day ? `“${day.precis.title}” in ${day.precis.wordLimit} words or fewer.` : "One passage, one word limit."}</p>
-          </Link>
-          <Link href="/fixit" className="card" style={{ textDecoration: "none", color: "inherit" }}>
-            <span className="tag">5 min</span>
-            <h3>Daily Fix-it</h3>
-            <p className="muted small">{day ? `${day.fixit.length} quick questions` : "Quick questions"} on correction, pairs of words and idioms.</p>
-          </Link>
-        </div>
+      <TodayPlan date={day.date} steps={steps} />
+      <section className="card">
+        <h2>How it works</h2>
+        <ul className="how">
+          <li><b>Read</b> the day’s news, already filtered for CSS.</li>
+          <li><b>Write</b> your own points and précis. Writing is what improves your marks.</li>
+          <li><b>Get checked</b> with reasons and Urdu hints, then <b>rewrite</b>.</li>
+          <li><b>Save</b> the best points to your factbook for essays.</li>
+        </ul>
       </section>
     </>
   );

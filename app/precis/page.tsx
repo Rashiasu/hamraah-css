@@ -1,5 +1,6 @@
 import { formatDate, getLatestDay } from "@/lib/content";
 import PrecisForm from "./PrecisForm";
+import NextStep from "@/components/NextStep";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Précis: Word Budget" };
@@ -13,14 +14,19 @@ export default function Precis() {
       <header className="stack">
         <div className="eyebrow">Précis · Word Budget · {formatDate(day.date)}</div>
         <h1>{d.title}</h1>
-        <p className="muted">
-          Read the passage, then write a précis of no more than <b>{d.wordLimit} words</b> with a title. Keep the main ideas, drop
-          examples and repetition, and use your own words.
-        </p>
+        <ol className="tips">
+          <li>Read the passage once for the main idea.</li>
+          <li>Write a précis of <b>{d.wordLimit} words or fewer</b>, plus a title.</li>
+          <li>Keep main ideas. Drop examples and repetition. Use your own words.</li>
+        </ol>
       </header>
-      <div className="passage">{d.passage}</div>
-      <p className="small muted">{d.credit}</p>
+      <details className="passage-box" open>
+        <summary>Passage · {d.passage.split(/\s+/).length} words <span className="muted small">(tap to hide or show)</span></summary>
+        <div className="passage">{d.passage}</div>
+        <p className="small muted">{d.credit}</p>
+      </details>
       <PrecisForm date={day.date} wordLimit={d.wordLimit} keyIdeas={d.keyIdeas} modelPrecis={d.modelPrecis} modelTitle={d.modelTitle} />
+      <NextStep after="/precis" />
     </>
   );
 }

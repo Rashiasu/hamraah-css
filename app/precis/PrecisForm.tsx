@@ -2,7 +2,7 @@
 import { useState } from "react";
 import type { PrecisCheck } from "@/lib/types";
 import { countWords } from "@/lib/words";
-import { markDone } from "@/lib/factbook";
+import { markActivity } from "@/lib/factbook";
 
 type Props = { date: string; wordLimit: number; keyIdeas: string[]; modelPrecis: string; modelTitle: string };
 
@@ -29,7 +29,7 @@ export default function PrecisForm({ date, wordLimit, keyIdeas, modelPrecis, mod
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Checking failed. Try again.");
       setResult(data as PrecisCheck);
-      markDone(date);
+      markActivity(date, "precis");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Checking failed. Try again.");
     } finally {
@@ -43,13 +43,15 @@ export default function PrecisForm({ date, wordLimit, keyIdeas, modelPrecis, mod
         <label htmlFor="p-title" className="small muted">Title</label>
         <input id="p-title" type="text" value={title} maxLength={120} onChange={(e) => setTitle(e.target.value)} />
         <label htmlFor="p-text" className="small muted">Your précis</label>
-        <textarea id="p-text" rows={8} value={text} onChange={(e) => setText(e.target.value)} />
-        <div className={`meter${over ? " over" : ""}`} aria-hidden="true"><div style={{ width: `${pct}%` }} /></div>
-        <p className={`small ${over ? "v-invalid" : "muted"}`} aria-live="polite">
-          {words} / {wordLimit} words{over ? `. ${words - wordLimit} over the limit: cut examples and repeated ideas.` : ""}
-        </p>
-        <div className="row">
-          <button className="btn" disabled={busy || words < 10}>{busy ? "Marking…" : result ? "Mark my rewrite" : "Mark my précis"}</button>
+        <textarea id="p-text" rows={8} value={text} onChange={(e) => setText(e.target.value)} placeholder="Start writing your précis here…" />
+        <div className="counter-bar">
+          <div className="counter-top">
+            <span className={`small ${over ? "v-invalid" : ""}`} aria-live="polite">
+              <b>{words}</b> / {wordLimit} words{over ? ` · ${words - wordLimit} over` : ""}
+            </span>
+            <button className="btn" disabled={busy || words < 10}>{busy ? "Marking…" : result ? "Mark rewrite" : "Mark my précis"}</button>
+          </div>
+          <div className={`meter${over ? " over" : ""}`} aria-hidden="true"><div style={{ width: `${pct}%` }} /></div>
         </div>
         {error && <p className="v-invalid small" role="alert">{error}</p>}
       </form>

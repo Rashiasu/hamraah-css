@@ -1,14 +1,25 @@
 import type { Metadata, Viewport } from "next";
-import Link from "next/link";
+import Nav from "@/components/Nav";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: `${SITE.name}: daily CSS English practice`, template: `%s · ${SITE.name}` },
   description: "Daily current affairs, factbook challenge, précis and grammar practice for CSS aspirants in Pakistan.",
+  manifest: "/manifest.webmanifest",
+  appleWebApp: { capable: true, title: SITE.name, statusBarStyle: "default" },
+  icons: { icon: "/icon.svg", apple: "/apple-icon.png" },
 };
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#0f5c4a" },
+    { media: "(prefers-color-scheme: dark)", color: "#111714" },
+  ],
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -21,17 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
-        <nav className="nav" aria-label="Main">
-          <div className="nav-in">
-            <Link href="/" className="brand">
-              {SITE.name.replace("CSS ", "CSS ")}<span>.</span>
-            </Link>
-            <Link href="/today" className="l">Today</Link>
-            <Link href="/precis" className="l">Précis</Link>
-            <Link href="/fixit" className="l">Fix-it</Link>
-            <Link href="/factbook" className="l">My factbook</Link>
-          </div>
-        </nav>
+        <Nav />
         <main className="wrap">
           {children}
           <footer className="foot">
