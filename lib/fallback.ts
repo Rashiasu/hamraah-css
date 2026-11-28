@@ -28,15 +28,26 @@ export function basicPointsCheck(item: BriefItem, points: string[]): PointsCheck
       return {
         text,
         verdict: "partly" as const,
-        reason: "On the right track, but add the specific fact, number or name from the story.",
+        reason: `On the right track. Make it specific, like this: "${item.modelPoints[best].point}"`,
         urduHint: "بات درست سمت میں ہے، مگر مخصوص حقائق شامل کریں۔",
         matches: best,
+      };
+    }
+    // About today's story but too general (for example, just the headline).
+    const story = `${item.headline} ${item.summary}`;
+    if (overlap(story, text) >= 0.5) {
+      return {
+        text,
+        verdict: "partly" as const,
+        reason: "This is about today's story, but it is too general to use in an essay. Add the exact figure, name or date.",
+        urduHint: "یہ آج کی خبر سے متعلق ہے مگر بہت عام ہے۔ درست عدد، نام یا تاریخ شامل کریں۔",
+        matches: -1,
       };
     }
     return {
       text,
       verdict: "invalid" as const,
-      reason: "This does not match anything in today's story. Factbook points must come from the source.",
+      reason: "This is not in today's story. Factbook points must come from the story you read.",
       urduHint: "یہ نکتہ آج کی خبر سے نہیں لیا گیا۔",
       matches: -1,
     };
