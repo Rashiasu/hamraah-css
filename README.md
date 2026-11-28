@@ -10,11 +10,11 @@ Each day is one file: `content/days/YYYY-MM-DD.json`. The site always shows the 
 2. Rashida reviews it (about 10 minutes) and merges it. Merging is the approval: nothing reaches students before that.
 3. Vercel deploys and the new day goes live.
 
-Rules for content: summaries and factbook points are written in our own words with a link to the original story. Never paste newspaper text. Précis passages must be our own writing or public domain. Run `npm run validate-content` before merging; it checks the format, word limits and answer keys.
+Rules for content: summaries and factbook points are written in our own words with a link to the original story. Never paste newspaper text. Précis passages must be our own writing or public domain. Each model point also needs `alts` (at least 2 other ways a student might write it, in simple English) and, where it has figures or names, `keyTerms` (the exact facts that make it specific, such as "2.5 million" or "IOSCO"). The free check uses these to recognise correct answers. Run `npm run validate-content` before merging; it checks the format, word limits and answer keys.
 
 ## AI checking
 
-Set `ANTHROPIC_API_KEY` in Vercel (Project → Settings → Environment Variables) to switch on AI feedback for factbook points and précis. The AI judges points only against that day's approved summary and model points. Without the key, or if the AI call fails, the site falls back to a simpler built-in check, so students are never blocked.
+Set `ANTHROPIC_API_KEY` in Vercel (Project → Settings → Environment Variables) to switch on AI feedback for factbook points and précis. The AI judges points only against that day's approved summary and model points. Without the key, or if the AI call fails, the site uses the free built-in check (`lib/fallback.ts`), so students are never blocked. The free check matches points against each model point and its `alts`, understands common synonyms and short forms (govt, hike, cap, bn, %), and requires the key facts for a point to count as fully valid.
 
 ## Local development
 

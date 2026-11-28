@@ -12,11 +12,62 @@
       "whyItMatters": "Pakistan is an agricultural country that still imports its staple grain. This is strong evidence for essays and answers on food security, agricultural policy, inflation and federal-provincial coordination after the 18th Amendment.",
       "urduNote": "گندم کی درآمد کی حد 10 لاکھ سے بڑھا کر 25 لاکھ ٹن کر دی گئی، کیونکہ آٹے کی قیمتیں ہر ہفتے 5 سے 6 فیصد بڑھ رہی تھیں۔",
       "modelPoints": [
-        { "point": "In November 2026 the ECC raised Pakistan's wheat import ceiling for Food Year 2026-27 from 1 million to 2.5 million tonnes, a 150% increase.", "why": "A precise, dated figure you can quote on food security." },
-        { "point": "The trigger was flour prices rising by 5 to 6 percent a week amid supply shortages.", "why": "Shows the link between food supply and inflation." },
-        { "point": "Provinces estimated a combined import need of about 1.7 million tonnes, with Punjab the largest at 950,000 tonnes.", "why": "Useful evidence on provincial roles in food policy." },
-        { "point": "Provinces must bear the full cost of imported wheat, including freight, insurance, port charges and taxes.", "why": "An example of post-18th Amendment fiscal responsibility shifting to provinces." },
-        { "point": "An agricultural country importing its staple grain points to weak productivity, poor storage and planning failures.", "why": "An analytical point that turns a news fact into an essay argument." }
+        {
+          "point": "In November 2026 the ECC raised Pakistan's wheat import ceiling for Food Year 2026-27 from 1 million to 2.5 million tonnes, a 150% increase.",
+          "why": "A precise, dated figure you can quote on food security.",
+          "alts": [
+            "The government increased the wheat import limit from 1 million to 2.5 million tonnes.",
+            "ECC allowed 2.5 million tonnes of wheat imports for 2026-27, up from 1 million.",
+            "Pakistan's wheat import cap was raised by 150 percent to 2.5 million tonnes."
+          ],
+          "keyTerms": [
+            "2.5 million",
+            "1 million"
+          ]
+        },
+        {
+          "point": "The trigger was flour prices rising by 5 to 6 percent a week amid supply shortages.",
+          "why": "Shows the link between food supply and inflation.",
+          "alts": [
+            "Flour prices went up 5 to 6 percent every week.",
+            "Weekly flour price increases of 5-6% forced the government to allow more imports."
+          ],
+          "keyTerms": [
+            "5 to 6 percent"
+          ]
+        },
+        {
+          "point": "Provinces estimated a combined import need of about 1.7 million tonnes, with Punjab the largest at 950,000 tonnes.",
+          "why": "Useful evidence on provincial roles in food policy.",
+          "alts": [
+            "Provinces need around 1.7 million tonnes of imported wheat, and Punjab alone needs 950,000 tonnes.",
+            "Punjab needs the most imported wheat, 950,000 tonnes out of 1.7 million."
+          ],
+          "keyTerms": [
+            "1.7 million",
+            "Punjab",
+            "950,000"
+          ]
+        },
+        {
+          "point": "Provinces must bear the full cost of imported wheat, including freight, insurance, port charges and taxes.",
+          "why": "An example of post-18th Amendment fiscal responsibility shifting to provinces.",
+          "alts": [
+            "The provinces will pay the whole cost of wheat imports.",
+            "Import costs such as freight, insurance and taxes will be paid by the provinces, not the federal government."
+          ],
+          "keyTerms": [
+            "full cost"
+          ]
+        },
+        {
+          "point": "An agricultural country importing its staple grain points to weak productivity, poor storage and planning failures.",
+          "why": "An analytical point that turns a news fact into an essay argument.",
+          "alts": [
+            "Pakistan is an agricultural country but still imports wheat, which shows poor productivity and planning.",
+            "Importing wheat shows weak farm productivity, bad storage and poor planning."
+          ]
+        }
       ]
     },
     {
@@ -30,11 +81,65 @@
       "whyItMatters": "Climate change is one of the most repeated CSS essay themes. This gives you a current, specific example of why global climate diplomacy keeps failing and why Pakistan argues for climate justice.",
       "urduNote": "کوپ 31 کانفرنس بغیر معاہدے کے ختم ہو گئی، 2009 کے بعد پہلی بار ایسا ہوا۔",
       "modelPoints": [
-        { "point": "COP31 in Antalya (November 2026) ended without a deal, the first climate summit to fail this way since Copenhagen in 2009.", "why": "A fresh, dated example for any essay on climate diplomacy." },
-        { "point": "The draft left out any phase-out of fossil fuels, reportedly under pressure from petro-states such as Saudi Arabia and Russia.", "why": "Names the cause of failure: fossil-fuel interests." },
-        { "point": "Negotiators also failed to commit to climate finance for poorer, climate-vulnerable countries.", "why": "Supports the climate-justice argument Pakistan makes." },
-        { "point": "UN Environment's Emissions Gap report warns that every fraction of a degree above 1.5°C raises the risk of irreversible changes.", "why": "An authoritative source to quote in a climate essay." },
-        { "point": "Heatwaves in Europe reportedly killed more than 50,000 people last summer, showing rich countries are not immune.", "why": "A striking figure for an essay introduction." }
+        {
+          "point": "COP31 in Antalya (November 2026) ended without a deal, the first climate summit to fail this way since Copenhagen in 2009.",
+          "why": "A fresh, dated example for any essay on climate diplomacy.",
+          "alts": [
+            "The COP31 climate summit in Antalya failed to reach an agreement.",
+            "COP31 in Turkey ended with no deal, the first failure since Copenhagen 2009."
+          ],
+          "keyTerms": [
+            "COP31",
+            "Antalya",
+            "2009"
+          ]
+        },
+        {
+          "point": "The draft left out any phase-out of fossil fuels, reportedly under pressure from petro-states such as Saudi Arabia and Russia.",
+          "why": "Names the cause of failure: fossil-fuel interests.",
+          "alts": [
+            "The draft did not mention phasing out fossil fuels because of pressure from Saudi Arabia and Russia.",
+            "Oil-producing states like Saudi Arabia and Russia kept fossil fuel phase-out out of the draft."
+          ],
+          "keyTerms": [
+            "Saudi Arabia",
+            "Russia"
+          ]
+        },
+        {
+          "point": "Negotiators also failed to commit to climate finance for poorer, climate-vulnerable countries.",
+          "why": "Supports the climate-justice argument Pakistan makes.",
+          "alts": [
+            "No commitment was made on climate finance for poor countries.",
+            "Rich countries did not promise money to vulnerable countries for climate damage."
+          ],
+          "keyTerms": [
+            "climate finance"
+          ]
+        },
+        {
+          "point": "UN Environment's Emissions Gap report warns that every fraction of a degree above 1.5°C raises the risk of irreversible changes.",
+          "why": "An authoritative source to quote in a climate essay.",
+          "alts": [
+            "The UN Emissions Gap report says going above 1.5°C increases the danger of permanent damage.",
+            "Every bit of warming above 1.5 degrees raises the risk of irreversible change, says the UN."
+          ],
+          "keyTerms": [
+            "1.5"
+          ]
+        },
+        {
+          "point": "Heatwaves in Europe reportedly killed more than 50,000 people last summer, showing rich countries are not immune.",
+          "why": "A striking figure for an essay introduction.",
+          "alts": [
+            "More than 50,000 people died in European heatwaves last summer.",
+            "Europe's heatwaves killed over 50,000 people, so rich nations also suffer from climate change."
+          ],
+          "keyTerms": [
+            "50,000",
+            "Europe"
+          ]
+        }
       ]
     },
     {
@@ -47,10 +152,51 @@
       "summary": "The government plans to amend the SECP law and the Audit Oversight Board framework to make audit oversight more independent, bar members linked to audit firms, and introduce regular risk-based inspections. The push follows two setbacks: the International Organisation of Securities Commissions declared Pakistan non-compliant on independent audit oversight, and the EU withdrew Pakistan's equivalence status. Dawn welcomes the reform but warns that laws alone will not work against influential firms, and notes that an IMF governance assessment found the Auditor General short of independence and staff.",
       "whyItMatters": "Accountability and governance questions come up in Pakistan Affairs, Current Affairs and essays. This is a concrete example of how weak institutions damage investor confidence.",
       "modelPoints": [
-        { "point": "IOSCO has declared Pakistan non-compliant with independent audit oversight requirements, and the EU has withdrawn Pakistan's audit equivalence status.", "why": "Specific international evidence of governance weakness." },
-        { "point": "Proposed reforms to the SECP law and Audit Oversight Board would increase independence, restrict members linked to audit firms and add risk-based inspections.", "why": "Shows what reform looks like in practice." },
-        { "point": "An IMF governance assessment found the Auditor General's independence limited, staffing short and parliamentary follow-up weak.", "why": "Links governance to Pakistan's IMF relationship." },
-        { "point": "Weak audits erode trust in financial reporting and deter investment.", "why": "A cause-and-effect point for essays on economy and governance." }
+        {
+          "point": "IOSCO has declared Pakistan non-compliant with independent audit oversight requirements, and the EU has withdrawn Pakistan's audit equivalence status.",
+          "why": "Specific international evidence of governance weakness.",
+          "alts": [
+            "IOSCO says Pakistan does not meet the rules for independent audit oversight, and the EU took away its equivalence status.",
+            "The EU withdrew Pakistan's audit equivalence and IOSCO declared it non-compliant."
+          ],
+          "keyTerms": [
+            "IOSCO",
+            "EU",
+            "equivalence"
+          ]
+        },
+        {
+          "point": "Proposed reforms to the SECP law and Audit Oversight Board would increase independence, restrict members linked to audit firms and add risk-based inspections.",
+          "why": "Shows what reform looks like in practice.",
+          "alts": [
+            "The government will amend the SECP law to make the Audit Oversight Board more independent and start risk-based inspections.",
+            "Members linked to audit firms will be barred from the Audit Oversight Board under the new reforms."
+          ],
+          "keyTerms": [
+            "SECP",
+            "Audit Oversight Board"
+          ]
+        },
+        {
+          "point": "An IMF governance assessment found the Auditor General's independence limited, staffing short and parliamentary follow-up weak.",
+          "why": "Links governance to Pakistan's IMF relationship.",
+          "alts": [
+            "The IMF found that the Auditor General lacks independence and enough staff.",
+            "An IMF governance report said the Auditor General is short of staff and not fully independent."
+          ],
+          "keyTerms": [
+            "IMF",
+            "Auditor General"
+          ]
+        },
+        {
+          "point": "Weak audits erode trust in financial reporting and deter investment.",
+          "why": "A cause-and-effect point for essays on economy and governance.",
+          "alts": [
+            "Poor auditing reduces trust in company accounts and discourages investors.",
+            "Weak audit oversight hurts investor confidence and investment."
+          ]
+        }
       ]
     },
     {
@@ -63,10 +209,49 @@
       "summary": "A World Bank report shows Pakistan's external debt rose from $68.7 billion in 2015 to $135.1 billion in 2025. Of this, $107.1 billion is public or publicly guaranteed. China is the largest single creditor at $22.4 billion, followed by the World Bank and the Asian Development Bank. Dawn argues that the money has mostly paid for consumption, deficits and old loans rather than exports and productivity, while growth has averaged about 2.7 percent, so IMF programmes and rollovers have delayed default without fixing the problem.",
       "whyItMatters": "Debt is central to almost every essay or answer on Pakistan's economy. These figures are recent, sourced and easy to remember.",
       "modelPoints": [
-        { "point": "Pakistan's external debt rose from $68.7 billion in 2015 to $135.1 billion in 2025, according to the World Bank.", "why": "The headline figure for any economy essay." },
-        { "point": "China is Pakistan's largest single creditor at $22.4 billion, followed by the World Bank and ADB.", "why": "Links economy to foreign policy and CPEC questions." },
-        { "point": "Borrowing has mostly financed consumption, budget deficits and repayment of old loans rather than exports or productive assets.", "why": "The core analytical argument about the debt trap." },
-        { "point": "Growth has been around 2.7 percent in recent years, too slow to outgrow the debt burden.", "why": "Connects debt to weak growth." }
+        {
+          "point": "Pakistan's external debt rose from $68.7 billion in 2015 to $135.1 billion in 2025, according to the World Bank.",
+          "why": "The headline figure for any economy essay.",
+          "alts": [
+            "Pakistan's foreign debt almost doubled from $68.7 billion in 2015 to $135.1 billion in 2025.",
+            "According to the World Bank, external debt reached $135.1 billion in 2025, up from $68.7 billion in 2015."
+          ],
+          "keyTerms": [
+            "135.1",
+            "68.7"
+          ]
+        },
+        {
+          "point": "China is Pakistan's largest single creditor at $22.4 billion, followed by the World Bank and ADB.",
+          "why": "Links economy to foreign policy and CPEC questions.",
+          "alts": [
+            "China is the biggest lender to Pakistan with $22.4 billion.",
+            "Pakistan owes China $22.4 billion, more than any other single creditor."
+          ],
+          "keyTerms": [
+            "China",
+            "22.4"
+          ]
+        },
+        {
+          "point": "Borrowing has mostly financed consumption, budget deficits and repayment of old loans rather than exports or productive assets.",
+          "why": "The core analytical argument about the debt trap.",
+          "alts": [
+            "Pakistan used loans mostly for consumption, deficits and paying old debt instead of exports.",
+            "Borrowed money was spent on consumption and old loans, not on productive investment."
+          ]
+        },
+        {
+          "point": "Growth has been around 2.7 percent in recent years, too slow to outgrow the debt burden.",
+          "why": "Connects debt to weak growth.",
+          "alts": [
+            "Pakistan's growth of about 2.7 percent is too slow to reduce the debt burden.",
+            "Economic growth around 2.7% is not enough to outgrow the debt."
+          ],
+          "keyTerms": [
+            "2.7"
+          ]
+        }
       ]
     }
   ],
@@ -89,7 +274,11 @@
     {
       "kind": "Sentence correction",
       "prompt": "Choose the correct sentence.",
-      "options": ["He discussed about the problem in detail.", "He discussed the problem in detail.", "He discussed on the problem in detail."],
+      "options": [
+        "He discussed about the problem in detail.",
+        "He discussed the problem in detail.",
+        "He discussed on the problem in detail."
+      ],
       "answerIndex": 1,
       "explanation": "'Discuss' takes a direct object. Never write 'discuss about'. (You can say 'a discussion about'.)",
       "urdu": "Discuss کے بعد about نہیں لگتا۔"
@@ -97,7 +286,11 @@
     {
       "kind": "Sentence correction",
       "prompt": "Choose the correct sentence.",
-      "options": ["One of my friend is a doctor.", "One of my friends are a doctor.", "One of my friends is a doctor."],
+      "options": [
+        "One of my friend is a doctor.",
+        "One of my friends are a doctor.",
+        "One of my friends is a doctor."
+      ],
       "answerIndex": 2,
       "explanation": "'One of' is followed by a plural noun (friends), but the verb agrees with 'one', so it is singular (is).",
       "urdu": "One of کے بعد اسم جمع آتا ہے مگر فعل واحد رہتا ہے۔"
@@ -105,7 +298,11 @@
     {
       "kind": "Pair of words",
       "prompt": "The ______ of the college refused to compromise on his ______.",
-      "options": ["principle … principal", "principal … principle", "principal … principal"],
+      "options": [
+        "principle … principal",
+        "principal … principle",
+        "principal … principal"
+      ],
       "answerIndex": 1,
       "explanation": "Principal = head of an institution (or main). Principle = a basic rule or belief.",
       "urdu": "Principal سربراہ، Principle اصول۔"
@@ -113,7 +310,11 @@
     {
       "kind": "Idiom",
       "prompt": "What does 'to bell the cat' mean?",
-      "options": ["To make a lot of noise", "To take on a risky task for the benefit of others", "To catch someone doing wrong"],
+      "options": [
+        "To make a lot of noise",
+        "To take on a risky task for the benefit of others",
+        "To catch someone doing wrong"
+      ],
       "answerIndex": 1,
       "explanation": "It means to volunteer for a dangerous job that everyone agrees must be done but nobody wants to do. Example: Everyone criticised the policy, but no one dared to bell the cat.",
       "urdu": "خطرناک کام کا بیڑا اٹھانا جو سب کے فائدے کا ہو۔"
@@ -121,7 +322,11 @@
     {
       "kind": "Preposition",
       "prompt": "She has been ill ______ Monday.",
-      "options": ["from", "since", "for"],
+      "options": [
+        "from",
+        "since",
+        "for"
+      ],
       "answerIndex": 1,
       "explanation": "Use 'since' with a point in time (since Monday, since 2020) and 'for' with a length of time (for three days).",
       "urdu": "وقت کے نقطے کے ساتھ since، مدت کے ساتھ for۔"
