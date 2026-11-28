@@ -19,7 +19,15 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".json"))) {
     ids.add(b.id);
     if (!/^https:\/\//.test(b.url ?? "")) fail(file, `${b.id}: url must start with https://`);
     if (words(b.summary ?? "") > 130) fail(file, `${b.id}: summary over 130 words`);
-    for (const p of b.modelPoints ?? []) if (!p.point || !p.why) fail(file, `${b.id}: model point missing text or why`);
+    for (const p of b.modelPoints ?? []) {
+      if (!p.point || !p.why) fail(file, `${b.id}: model point missing text or why`);
+      for (const k of ["alts", "keyTerms"]) {
+        if (p[k] !== undefined && !(Array.isArray(p[k]) && p[k].every((x) => typeof x === "string" && x.trim()))) fail(file, `${b.id}: ${k} must be a list of text`);
+      }
+      if (!p.alts || p.alts.length < 2) fail(file, `${b.id}: each model point needs at least 2 alts (other phrasings) for the free check`);
+      const all = [p.point, ...(p.alts ?? [])].join(" ").toLowerCase().replace(/(\d),(?=\d{3})/g, "$1");
+      for (const k of p.keyTerms ?? []) if (!all.includes(k.toLowerCase().replace(/(\d),(?=\d{3})/g, "$1"))) fail(file, `${b.id}: key term "${k}" is not in the point or its alts`);
+    }
   }
   const p = d.precis ?? {};
   for (const k of ["title", "passage", "credit", "wordLimit", "modelPrecis", "modelTitle"]) if (!p[k]) fail(file, `precis missing ${k}`);

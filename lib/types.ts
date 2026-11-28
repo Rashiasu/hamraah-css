@@ -3,6 +3,10 @@ export type ModelPoint = {
   point: string;
   /** Short reason this point is worth keeping (shown to students). */
   why: string;
+  /** Other ways a student might write the same point (used by the free check). */
+  alts?: string[];
+  /** The facts that make the point specific: figures, names, dates. */
+  keyTerms?: string[];
 };
 
 export type BriefItem = {

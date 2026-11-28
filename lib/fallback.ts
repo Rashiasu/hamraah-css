@@ -1,35 +1,68 @@
 // Simple checking used when the AI is not set up or does not answer.
 // It compares words with the approved model points, so it is strict but never invents facts.
 import type { BriefItem, PointsCheck, PrecisCheck, PrecisDrill } from "./types";
-import { countWords, overlap } from "./words";
+import { countWords, hasTerm, overlap } from "./words";
 
 export function basicPointsCheck(item: BriefItem, points: string[]): PointsCheck {
   const used = new Set<number>();
   const results = points.map((text) => {
-    // precision: how much of the student's point is backed by a model point;
-    // recall: how much of the model point the student captured.
+    // For each model point, compare against the point and its other phrasings.
+    // precision: how much of the student's point is backed by the model point;
+    // recall: how much of the model point the student captured;
+    // terms: share of the key facts (figures, names) the student included.
     let best = -1;
-    let bestPrecision = 0;
-    let bestRecall = 0;
+    let bestP = 0;
+    let bestR = 0;
+    let bestT = 0;
+    let bestScore = 0;
     item.modelPoints.forEach((mp, i) => {
-      const precision = overlap(mp.point, text);
-      const recall = overlap(text, mp.point);
-      if (precision + recall > bestPrecision + bestRecall) {
+      let p = 0;
+      let r = 0;
+      for (const v of [mp.point, ...(mp.alts ?? [])]) {
+        const vp = overlap(v, text);
+        const vr = overlap(text, v);
+        if (vp + vr > p + r) {
+          p = vp;
+          r = vr;
+        }
+      }
+      const terms = mp.keyTerms ?? [];
+      const t = terms.length ? terms.filter((k) => hasTerm(text, k)).length / terms.length : 0;
+      const score = p + r + t;
+      if (score > bestScore) {
         best = i;
-        bestPrecision = precision;
-        bestRecall = recall;
+        bestP = p;
+        bestR = r;
+        bestT = t;
+        bestScore = score;
       }
     });
-    if (best >= 0 && bestPrecision >= 0.6 && bestRecall >= 0.4) {
-      used.add(best);
-      return { text, verdict: "valid" as const, reason: `Matches an approved point: "${item.modelPoints[best].point}"`, matches: best };
-    }
-    if (best >= 0 && (bestPrecision >= 0.5 || bestRecall >= 0.25)) {
+    const mp = best >= 0 ? item.modelPoints[best] : undefined;
+    const hasTerms = (mp?.keyTerms?.length ?? 0) > 0;
+    const strong =
+      mp &&
+      ((bestP >= 0.6 && bestR >= 0.4 && (!hasTerms || bestT > 0)) || (hasTerms && bestT >= 0.5 && bestP >= 0.4));
+    if (mp && strong && used.has(best)) {
       return {
         text,
         verdict: "partly" as const,
-        reason: `On the right track. Make it specific, like this: "${item.modelPoints[best].point}"`,
-        urduHint: "بات درست سمت میں ہے، مگر مخصوص حقائق شامل کریں۔",
+        reason: `You already made this point: "${mp.point}" Add a different fact from the story.`,
+        urduHint: "یہ نکتہ آپ پہلے لکھ چکے ہیں۔ خبر سے کوئی نیا حقیقت شامل کریں۔",
+        matches: best,
+      };
+    }
+    if (mp && strong) {
+      used.add(best);
+      return { text, verdict: "valid" as const, reason: `Matches an approved point: "${mp.point}"`, matches: best };
+    }
+    if (mp && (bestP >= 0.5 || bestR >= 0.25 || bestT > 0)) {
+      const missing = (mp.keyTerms ?? []).filter((k) => !hasTerm(text, k));
+      const add = missing.length ? ` Add the key facts: ${missing.join(", ")}.` : "";
+      return {
+        text,
+        verdict: "partly" as const,
+        reason: `On the right track.${add} A complete point looks like this: "${mp.point}"`,
+        urduHint: "بات درست سمت میں ہے، مگر مخصوص حقائق (عدد، نام، تاریخ) شامل کریں۔",
         matches: best,
       };
     }
