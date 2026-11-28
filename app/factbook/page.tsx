@@ -1,6 +1,6 @@
 import FactbookView from "./FactbookView";
 
-export const metadata = { title: "My factbook" };
+export const metadata = { title: "My factbook", description: "Your saved factbook points, grouped by topic and ready for CSS essays.", alternates: { canonical: "/factbook" } };
 
 export default function Factbook() {
   return (

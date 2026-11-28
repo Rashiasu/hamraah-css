@@ -3,6 +3,7 @@ import { SITE } from "@/lib/site";
 import TodayPlan from "@/components/TodayPlan";
 
 export const dynamic = "force-dynamic";
+export const metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   const day = getLatestDay();
