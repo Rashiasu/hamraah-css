@@ -1,0 +1,46 @@
+# Publishes each morning's content automatically.
+# When a pull request from a content/YYYY-MM-DD branch changes only files in
+# content/days/, this checks it (validate-content and build) and merges it.
+# Vercel then deploys main. Rashida asked for daily content to go live
+# without a manual merge (30 Nov 2026).
+name: Auto-publish daily content
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  publish:
+    if: startsWith(github.head_ref, 'content/') && github.event.pull_request.head.repo.full_name == github.repository && !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Only content files changed
+        run: |
+          git diff --name-only origin/${{ github.base_ref }}...HEAD > changed.txt
+          cat changed.txt
+          if grep -v '^content/days/[0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}\.json$' changed.txt; then
+            echo "This PR changes more than daily content, so it needs a manual merge."
+            exit 1
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run validate-content
+      - run: npm run build
+
+      - name: Merge
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh pr merge ${{ github.event.pull_request.number }} --merge --repo ${{ github.repository }}
