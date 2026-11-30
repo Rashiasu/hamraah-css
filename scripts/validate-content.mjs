@@ -37,6 +37,25 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".json"))) {
     if (!f.prompt || !Array.isArray(f.options) || f.options.length < 2) fail(file, `fixit ${i + 1} incomplete`);
     if (!(f.answerIndex >= 0 && f.answerIndex < (f.options?.length ?? 0))) fail(file, `fixit ${i + 1} answerIndex out of range`);
   }
+  // 10 words from the news: required from 1 Dec 2026 onwards.
+  if (d.vocab === undefined) {
+    if ((d.date ?? "") >= "2026-12-01") fail(file, "vocab is missing: add 10 words from today's stories (see README)");
+  } else if (!Array.isArray(d.vocab) || d.vocab.length !== 10) {
+    fail(file, "vocab must have exactly 10 words");
+  } else {
+    const seenWords = new Set();
+    for (const [i, v] of d.vocab.entries()) {
+      const tag = `vocab ${i + 1} (${v.word ?? "?"})`;
+      for (const k of ["word", "pos", "meaning", "storyId", "inNews", "useIn", "example"]) if (!v[k] || typeof v[k] !== "string") fail(file, `${tag}: missing ${k}`);
+      if (!Array.isArray(v.collocations) || v.collocations.length < 2) fail(file, `${tag}: needs at least 2 collocations`);
+      if (v.storyId && !ids.has(v.storyId)) fail(file, `${tag}: storyId "${v.storyId}" is not a brief id`);
+      const w = (v.word ?? "").toLowerCase();
+      if (seenWords.has(w)) fail(file, `${tag}: duplicate word`);
+      seenWords.add(w);
+      const root = w.split(" ")[0].slice(0, Math.max(4, w.split(" ")[0].length - 3));
+      if (root && !(v.example ?? "").toLowerCase().includes(root)) fail(file, `${tag}: the example sentence must use the word`);
+    }
+  }
   if (!failed) console.log(`✓ ${file}`);
 }
 process.exit(failed ? 1 : 0);
