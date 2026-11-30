@@ -1,0 +1,356 @@
+{
+  "date": "2026-11-30",
+  "brief": [
+    {
+      "id": "troops-saudi-arabia",
+      "headline": "Pakistan sends troops to Saudi Arabia under new defence pact",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2047878",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy",
+      "summary": "Pakistan Army troops were given a send-off on 28 November as they left to strengthen Saudi Arabia's defence, ISPR said. Defence Minister Khawaja Asif was chief guest, and the Saudi ambassador attended. The move came a day after the top body of the Makkah Defence Alliance met in Islamabad and condemned Houthi attacks on the Kingdom. Pakistan, Saudi Arabia and Turkiye signed the Makkah Joint Defence Agreement on 7 August, under which an attack on one member counts as an attack on all. Pakistan and Saudi Arabia had already signed a Strategic Mutual Defence Agreement in September 2025. The alliance has not yet made public its doctrine or command structure.",
+      "whyItMatters": "Pakistan's Middle East policy is a regular Current Affairs question. This deployment shows the new defence pacts turning into action on the ground, and raises questions about balancing ties with Iran and the Gulf.",
+      "urduNote": "پاکستانی فوجی دستے سعودی عرب کے دفاع کو مضبوط کرنے کے لیے روانہ ہوئے۔ مکہ دفاعی اتحاد میں ایک رکن پر حملہ سب پر حملہ سمجھا جائے گا۔",
+      "modelPoints": [
+        {
+          "point": "In late November 2026 Pakistan deployed army troops to Saudi Arabia to strengthen the Kingdom's defence, according to ISPR.",
+          "why": "The core, dated fact of the story.",
+          "alts": [
+            "Pakistan sent army troops to Saudi Arabia to bolster its defence.",
+            "ISPR said Pakistani troops left for Saudi Arabia to strengthen Saudi defence."
+          ],
+          "keyTerms": [
+            "Saudi Arabia",
+            "troops"
+          ]
+        },
+        {
+          "point": "Pakistan, Saudi Arabia and Turkiye signed the Makkah Joint Defence Agreement on 7 August, treating an attack on one as an attack on all.",
+          "why": "Explains the collective-defence basis of the deployment.",
+          "alts": [
+            "Under the Makkah Joint Defence Agreement of 7 August, an attack on Pakistan, Saudi Arabia or Turkiye is an attack on all three.",
+            "The trilateral Makkah defence pact between Pakistan, Saudi Arabia and Turkey means an attack on one member is an attack on all."
+          ],
+          "keyTerms": [
+            "Makkah",
+            "Turk"
+          ]
+        },
+        {
+          "point": "The deployment builds on the Pakistan-Saudi Strategic Mutual Defence Agreement signed in September 2025.",
+          "why": "Shows the step-by-step deepening of Pakistan-Saudi security ties.",
+          "alts": [
+            "Pakistan and Saudi Arabia signed a Strategic Mutual Defence Agreement in September 2025.",
+            "The troops follow the 2025 mutual defence agreement between Pakistan and Saudi Arabia."
+          ],
+          "keyTerms": [
+            "2025"
+          ]
+        },
+        {
+          "point": "The alliance's leaders condemned Houthi attacks on Saudi Arabia, which form the immediate security concern behind the move.",
+          "why": "Links the story to the wider Middle East conflict.",
+          "alts": [
+            "The Makkah Defence Alliance condemned the Houthi attacks on Saudi Arabia.",
+            "Houthi attacks on the Kingdom are a key reason for the deployment."
+          ],
+          "keyTerms": [
+            "Houthi"
+          ]
+        },
+        {
+          "point": "The alliance has not publicly defined its doctrine, force composition or command arrangements, which leaves its limits unclear.",
+          "why": "An analytical point for a balanced answer on the pact's risks.",
+          "alts": [
+            "The alliance's doctrine and command structure have not been made public.",
+            "It is still unclear how the alliance will be commanded or what forces it will use."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pm-national-harmony",
+      "headline": "PM Shehbaz calls for national dialogue to fix the economy",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2642986/pm-says-national-harmony-essential-to-tackle-economic-and-security-challenges",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Economy",
+      "summary": "Speaking at the National Security Workshop in Islamabad on 29 November, Prime Minister Shehbaz Sharif said Pakistan cannot progress through a \"solo flight\" and needs dialogue between parliament, the executive, political parties and society. He credited cooperation between the Centre, the provinces and the political and military leadership for economic stability, while admitting that workers and small traders bore much of the burden of reform. He said the FBR recovered Rs900 billion through enforcement in FY2025-26, exports rose 8 percent in the first quarter and IT exports reached $4.6 billion last year. He added that PIA loses Rs30 billion a year and that growth of at least 6 percent is needed.",
+      "whyItMatters": "Essays on the economy, governance and political stability ask why Pakistan's reforms do not last. The PM's own figures give you current evidence, and his call for consensus links economic recovery to political harmony.",
+      "urduNote": "وزیر اعظم نے کہا کہ ملک \"سولو فلائٹ\" سے آگے نہیں بڑھ سکتا، قومی ہم آہنگی اور مکالمہ ضروری ہے۔",
+      "modelPoints": [
+        {
+          "point": "PM Shehbaz Sharif said Pakistan's economic and security problems need national dialogue and harmony, not a \"solo flight\".",
+          "why": "A quotable line for essays on political consensus.",
+          "alts": [
+            "The Prime Minister called for national dialogue and harmony to solve Pakistan's problems.",
+            "Shehbaz Sharif said the country cannot move forward alone and needs teamwork between parliament, government and parties."
+          ],
+          "keyTerms": [
+            "dialogue"
+          ]
+        },
+        {
+          "point": "According to the PM, the FBR recovered Rs900 billion through enforcement in FY2025-26.",
+          "why": "A specific figure on tax reform.",
+          "alts": [
+            "The FBR collected Rs900 billion through enforcement last fiscal year.",
+            "Tax enforcement brought in Rs900 billion, the PM said."
+          ],
+          "keyTerms": [
+            "900"
+          ]
+        },
+        {
+          "point": "Exports rose 8 percent in the first quarter of this fiscal year, and IT exports reached $4.6 billion last year.",
+          "why": "Useful evidence for answers on trade and the IT sector.",
+          "alts": [
+            "IT exports were $4.6 billion in the last fiscal year and exports grew 8 percent in Q1.",
+            "Pakistan's exports went up 8% in the first quarter, and IT exports hit $4.6 billion."
+          ],
+          "keyTerms": [
+            "4.6",
+            "8"
+          ]
+        },
+        {
+          "point": "PIA loses about Rs30 billion a year, an example of how loss-making state enterprises burden the economy.",
+          "why": "Supports arguments for privatisation and SOE reform.",
+          "alts": [
+            "PIA has annual losses of Rs30 billion, showing the burden of state-owned enterprises.",
+            "Loss-making state companies like PIA, which loses Rs30 billion a year, drain the economy."
+          ],
+          "keyTerms": [
+            "PIA",
+            "30"
+          ]
+        },
+        {
+          "point": "The PM said growth of at least 6 percent is needed and that labourers, shopkeepers and street vendors carried much of the cost of reforms.",
+          "why": "Balances the success story with the social cost of stabilisation.",
+          "alts": [
+            "Pakistan needs at least 6 percent growth, and ordinary workers paid the price of reforms.",
+            "The burden of reform fell on labourers and small traders, and growth must reach 6%."
+          ],
+          "keyTerms": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cybercrime-convictions",
+      "headline": "Cybercrime complaints soar but convictions stay rare",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2642978/when-the-scammer-gets-away",
+      "syllabus": "Essay theme",
+      "topic": "Technology",
+      "summary": "An Express Tribune investigation finds that six institutions received more than 4.7 million cybercrime complaints in ten years, while officials estimate Pakistanis lost nearly Rs1,600 billion to cyber fraud in the last four years. In 2025 alone about 157,000 complaints were received, 1,955 cases reached the courts and only 39 people were convicted. Specialised cybercrime courts recorded 46 convictions against 218 acquittals between April 2025 and September 2026. Officials blame limited cooperation from foreign social media companies and severe staff shortages. The report argues that blocking content and registering complaints are not enough without better digital forensics, trained investigators and timely justice.",
+      "whyItMatters": "Technology, cyber security and the rule of law are common essay themes. These figures show the gap between Pakistan's fast digital growth and its slow justice system.",
+      "urduNote": "سائبر جرائم کی شکایات لاکھوں میں ہیں، مگر سزائیں بہت کم ملتی ہیں۔ 2025 میں تقریباً ایک لاکھ 57 ہزار شکایات پر صرف 39 افراد کو سزا ہوئی۔",
+      "modelPoints": [
+        {
+          "point": "More than 4.7 million cybercrime complaints were filed with six institutions in Pakistan over ten years.",
+          "why": "Shows the scale of the problem.",
+          "alts": [
+            "Over ten years, Pakistan received more than 4.7 million cybercrime complaints.",
+            "Six institutions got over 4.7 million complaints about cybercrime in a decade."
+          ],
+          "keyTerms": [
+            "4.7 million"
+          ]
+        },
+        {
+          "point": "In 2025, about 157,000 complaints led to 1,955 court cases and only 39 convictions.",
+          "why": "A striking figure on the justice gap.",
+          "alts": [
+            "Only 39 people were convicted in 2025 despite around 157,000 cybercrime complaints.",
+            "In 2025, 1,955 cybercrime cases went to court but just 39 people were convicted."
+          ],
+          "keyTerms": [
+            "39",
+            "157,000"
+          ]
+        },
+        {
+          "point": "Specialised cybercrime courts recorded 46 convictions against 218 acquittals from April 2025 to September 2026.",
+          "why": "Evidence that even special courts struggle to convict.",
+          "alts": [
+            "Cybercrime courts gave 218 acquittals and only 46 convictions between April 2025 and September 2026.",
+            "Special cybercrime courts acquitted 218 people and convicted 46."
+          ],
+          "keyTerms": [
+            "46",
+            "218"
+          ]
+        },
+        {
+          "point": "Officials estimate that Pakistanis lost nearly Rs1,600 billion to cyber-related fraud in the last four years.",
+          "why": "Links cybercrime to economic loss.",
+          "alts": [
+            "Cyber fraud cost Pakistanis almost Rs1,600 billion in four years.",
+            "People in Pakistan lost about Rs1,600bn to online fraud over the past four years."
+          ],
+          "keyTerms": [
+            "1,600"
+          ]
+        },
+        {
+          "point": "Low conviction rates are blamed on weak cooperation from foreign social media firms and shortages of trained staff, so better forensics and investigators are needed.",
+          "why": "Gives causes and solutions for an essay paragraph.",
+          "alts": [
+            "Convictions are low because social media companies do not cooperate and there are not enough trained staff.",
+            "Pakistan needs better digital forensics and trained investigators to convict cyber criminals."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pia-aircraft-order",
+      "headline": "PIA plans the largest aircraft order in Pakistan's history",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2047899/pia-plans-to-place-largest-single-aircraft-order-in-pakistans-history-ceo",
+      "syllabus": "Current Affairs",
+      "topic": "Privatisation",
+      "summary": "PIA's new chief executive, Adrian Hamilton-Manns, told Aviation Week that the airline plans to order 20 wide-body and 30 narrow-body aircraft, which would be the largest single aircraft order in Pakistan's aviation history. He said the order should be placed in the first quarter of 2027 as part of a fleet modernisation and network expansion plan. The new planes are meant to replace ageing aircraft, mainly older Boeing 777s, with fuel-efficient models. The purchase would be financed through a mix of direct buying, leasing and long-term loans. PIA also wants more flights to Europe and the UK, routes to North America and new destinations in China and the Far East.",
+      "whyItMatters": "The future of state enterprises and privatisation is a live Pakistan Affairs and economy topic. This shows what a turnaround plan for PIA looks like, and pairs well with the PM's remarks on its losses.",
+      "urduNote": "پی آئی اے 20 بڑے اور 30 درمیانے طیارے خریدنے کا منصوبہ بنا رہی ہے، جو ملکی ہوابازی کی تاریخ کا سب سے بڑا آرڈر ہوگا۔",
+      "modelPoints": [
+        {
+          "point": "PIA plans to order 20 wide-body and 30 narrow-body aircraft, the largest single aircraft order in Pakistan's aviation history.",
+          "why": "The headline fact with exact numbers.",
+          "alts": [
+            "PIA wants to buy 50 planes, 20 wide-body and 30 narrow-body, its biggest order ever.",
+            "The airline will order 20 wide-body and 30 narrow-body jets, the largest order in Pakistan's history."
+          ],
+          "keyTerms": [
+            "20",
+            "30"
+          ]
+        },
+        {
+          "point": "CEO Adrian Hamilton-Manns said the order is expected in the first quarter of 2027.",
+          "why": "Names the decision-maker and timeline.",
+          "alts": [
+            "The order will be placed in early 2027, said PIA chief Adrian Hamilton-Manns.",
+            "PIA's CEO Hamilton-Manns expects to place the order in Q1 2027."
+          ],
+          "keyTerms": [
+            "Hamilton-Manns",
+            "2027"
+          ]
+        },
+        {
+          "point": "The new aircraft will replace ageing planes, mainly older Boeing 777s, with more fuel-efficient models.",
+          "why": "Shows the efficiency logic behind the plan.",
+          "alts": [
+            "PIA will replace its old Boeing 777s with fuel-efficient aircraft.",
+            "Old Boeing 777s will be swapped for newer planes that use less fuel."
+          ],
+          "keyTerms": [
+            "777"
+          ]
+        },
+        {
+          "point": "The purchase will be financed by a mix of direct purchase, leasing and long-term financing.",
+          "why": "Useful when discussing how state firms fund expansion.",
+          "alts": [
+            "PIA will pay for the planes through buying, leasing and long-term loans.",
+            "The aircraft will be financed by direct purchase, leases and long-term financing."
+          ],
+          "keyTerms": [
+            "leasing"
+          ]
+        },
+        {
+          "point": "PIA aims to expand to North America and new destinations in China and the Far East, besides more flights to Europe and the UK.",
+          "why": "Links the plan to connectivity and trade.",
+          "alts": [
+            "PIA wants new routes to North America, China and the Far East.",
+            "The airline plans more flights to Europe and the UK and new routes to North America and China."
+          ],
+          "keyTerms": [
+            "North America"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Trust: the hidden capital of nations",
+    "passage": "We usually measure the wealth of a nation in roads, factories and foreign reserves, yet its most valuable asset cannot be counted in any budget. That asset is trust. When citizens believe that the tax they pay will be spent honestly, they pay it willingly. When traders trust the courts to enforce contracts, they invest without fear. When people trust one another, they cooperate on projects that no individual could finish alone.\n\nWhere trust is missing, everything becomes expensive. Each agreement needs guarantees, each official needs a bribe, and each promise needs a witness. Energy that could be spent on producing goods is wasted on protecting oneself from being cheated. Capital flees abroad, talented people follow it, and the state is left to borrow what its own citizens refuse to give.\n\nTrust, however, is not created by speeches or advertisements. It grows slowly from experience, when rules are applied equally to the powerful and the weak, when promises made by leaders are kept, and when public officials can be questioned without fear. It can be destroyed in a single season of broken pledges, but it takes a generation to rebuild. A government that wishes to strengthen the economy must therefore begin by earning the confidence of its people, for no reform can succeed in a society that does not believe in it.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 220 words).",
+    "wordLimit": 75,
+    "keyIdeas": [
+      "Trust is a nation's most valuable asset, though it is not counted in budgets",
+      "Trust makes people pay taxes, invest and cooperate",
+      "Without trust, transactions become costly, corruption spreads and capital and talent leave",
+      "Trust grows from equal rules, kept promises and accountable officials, not from speeches",
+      "It is quickly lost and slowly rebuilt, so reform must begin by earning public confidence"
+    ],
+    "modelTitle": "Trust: The Foundation of Progress",
+    "modelPrecis": "A nation's greatest wealth is not its infrastructure but the trust of its people, which leads them to pay taxes, invest and cooperate. Without it, every transaction becomes costly, corruption spreads, and capital and talent leave, forcing the state to borrow. Trust cannot be built by speeches; it grows from equal laws, kept promises and accountable officials. Since it is lost quickly and rebuilt slowly, any government seeking economic reform must first earn public confidence."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "He is senior than me in service.",
+        "He is senior to me in service.",
+        "He is more senior than me in service."
+      ],
+      "answerIndex": 1,
+      "explanation": "Latin comparatives such as senior, junior, superior, inferior and prior take 'to', not 'than'.",
+      "urdu": "Senior، junior، superior کے بعد than نہیں بلکہ to آتا ہے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The car stayed ______ at the signal while he ran into the shop to buy ______.",
+      "options": [
+        "stationery … stationary",
+        "stationary … stationery",
+        "stationary … stationary"
+      ],
+      "answerIndex": 1,
+      "explanation": "Stationary (with an 'a') means not moving. Stationery (with an 'e') means paper, pens and other writing materials. Tip: 'e' for envelope.",
+      "urdu": "Stationary یعنی رکا ہوا، Stationery یعنی لکھنے کا سامان۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "What does 'to burn the midnight oil' mean?",
+      "options": [
+        "To waste money carelessly",
+        "To work or study late into the night",
+        "To start a quarrel"
+      ],
+      "answerIndex": 1,
+      "explanation": "It means to stay up late working or studying. Example: Aspirants burn the midnight oil in the months before the CSS exam.",
+      "urdu": "رات گئے تک محنت کرنا یا پڑھنا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "The clerk was accused ______ taking bribes.",
+      "options": [
+        "for",
+        "with",
+        "of"
+      ],
+      "answerIndex": 2,
+      "explanation": "'Accuse' is always followed by 'of': accused of theft, accused of lying. Compare 'charged with'.",
+      "urdu": "Accused کے بعد ہمیشہ of آتا ہے۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "______ Indus is the longest river in Pakistan.",
+      "options": [
+        "A",
+        "The",
+        "No article"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use 'the' before the names of rivers, seas, oceans and mountain ranges: the Indus, the Arabian Sea, the Himalayas.",
+      "urdu": "دریاؤں، سمندروں اور پہاڑی سلسلوں کے نام سے پہلے the آتا ہے۔"
+    }
+  ]
+}
