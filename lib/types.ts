@@ -47,11 +47,35 @@ export type FixItItem = {
   urdu?: string;
 };
 
+export type VocabItem = {
+  /** The word or short phrase, e.g. "consensus" or "collective defence". */
+  word: string;
+  /** Part of speech: "noun", "verb", "adjective", "phrase" ... */
+  pos: string;
+  /** Plain-English meaning a weak student can follow. */
+  meaning: string;
+  urdu?: string;
+  /** id of the brief item it comes from. */
+  storyId: string;
+  /** One line, in our own words, showing how it came up in today's news. */
+  inNews: string;
+  /** Exactly where a CSS student can use it, e.g. "Essay on the economy: conclusion". */
+  useIn: string;
+  /** A ready, exam-style sentence using the word. */
+  example: string;
+  /** Natural word partners, e.g. "build consensus". */
+  collocations: string[];
+  /** Common confusion or mistake to avoid, if any. */
+  confuse?: string;
+};
+
 export type Day = {
   date: string; // YYYY-MM-DD
   brief: BriefItem[];
   precis: PrecisDrill;
   fixit: FixItItem[];
+  /** 10 useful words from the day's stories. Optional for days before 1 Dec 2026. */
+  vocab?: VocabItem[];
 };
 
 export type Verdict = "valid" | "partly" | "invalid";

@@ -57,7 +57,7 @@ export function getStreak(today: string): number {
 }
 
 // Which of today's activities are finished, so the home page can tick them off.
-export type Activity = "brief" | "challenge" | "precis" | "fixit";
+export type Activity = "brief" | "challenge" | "words" | "precis" | "fixit";
 const ACT_KEY = "nukta.activities.v1";
 
 export function markActivity(date: string, activity: Activity) {

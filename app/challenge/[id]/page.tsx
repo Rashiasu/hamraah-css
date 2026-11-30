@@ -32,8 +32,8 @@ export default async function Challenge({ params, searchParams }: { params: Prom
         date={day.date}
         item={{ id: item.id, headline: item.headline, source: item.source, url: item.url, topic: item.topic }}
         modelPoints={item.modelPoints}
-        nextHref={nextItem ? `/challenge/${nextItem.id}?date=${day.date}` : "/precis"}
-        nextLabel={nextItem ? "Next story" : "Next: Précis"}
+        nextHref={nextItem ? `/challenge/${nextItem.id}?date=${day.date}` : day.vocab?.length ? "/words" : "/precis"}
+        nextLabel={nextItem ? "Next story" : day.vocab?.length ? "Next: 10 words" : "Next: Précis"}
         position={`${idx + 1} of ${withChallenge.length}`}
       />
     </>

@@ -352,5 +352,164 @@
       "explanation": "Use 'the' before the names of rivers, seas, oceans and mountain ranges: the Indus, the Arabian Sea, the Himalayas.",
       "urdu": "دریاؤں، سمندروں اور پہاڑی سلسلوں کے نام سے پہلے the آتا ہے۔"
     }
+  ],
+  "vocab": [
+    {
+      "word": "deployment",
+      "pos": "noun",
+      "meaning": "Sending soldiers, equipment or people to a place so they can do a particular job.",
+      "urdu": "تعیناتی: فوج یا عملے کو کسی جگہ بھیجنا",
+      "storyId": "troops-saudi-arabia",
+      "inNews": "Pakistani troops left for Saudi Arabia, a deployment carried out under the new Makkah defence pact.",
+      "useIn": "Current Affairs answer on Pakistan and the Middle East, when you describe what Pakistan actually did, not just what it signed.",
+      "example": "The deployment of Pakistani troops to Saudi Arabia shows that the 2025 defence pact has moved from paper to practice.",
+      "collocations": [
+        "troop deployment",
+        "deployment of forces",
+        "rapid deployment"
+      ]
+    },
+    {
+      "word": "collective defence",
+      "pos": "phrase",
+      "meaning": "An agreement in which an attack on one member is treated as an attack on all members.",
+      "urdu": "اجتماعی دفاع: ایک ملک پر حملہ سب پر حملہ",
+      "storyId": "troops-saudi-arabia",
+      "inNews": "The Makkah Joint Defence Agreement between Pakistan, Saudi Arabia and Turkiye is based on collective defence.",
+      "useIn": "Answers on alliances and regional security. Compare it with NATO's Article 5 to show wider reading.",
+      "example": "Like NATO, the new Makkah alliance rests on the principle of collective defence, though it has not yet published its command structure.",
+      "collocations": [
+        "principle of collective defence",
+        "collective defence pact",
+        "collective security"
+      ],
+      "confuse": "Collective defence (members defend each other) is not the same as collective security (all states act together against any aggressor, as in the UN idea)."
+    },
+    {
+      "word": "condemn",
+      "pos": "verb",
+      "meaning": "To say publicly and strongly that something is wrong.",
+      "urdu": "مذمت کرنا",
+      "storyId": "troops-saudi-arabia",
+      "inNews": "The alliance's top body met in Islamabad and condemned Houthi attacks on Saudi Arabia.",
+      "useIn": "Answers on terrorism, foreign policy and human rights, when you report a country's official position.",
+      "example": "Pakistan has consistently condemned attacks on civilians, whichever side carries them out.",
+      "collocations": [
+        "strongly condemn",
+        "condemn an attack",
+        "widely condemned"
+      ],
+      "confuse": "Write \"condemn the attack\", not \"condemn on the attack\". No preposition after condemn."
+    },
+    {
+      "word": "consensus",
+      "pos": "noun",
+      "meaning": "General agreement among most or all of the people or groups involved.",
+      "urdu": "اتفاقِ رائے",
+      "storyId": "pm-national-harmony",
+      "inNews": "The PM said Pakistan cannot progress through a solo flight and needs agreement among parliament, parties and society.",
+      "useIn": "Essays on political stability, the economy or governance. Ideal in the conclusion as your solution.",
+      "example": "Without a national consensus on the economy, every new government reverses the reforms of the last one.",
+      "collocations": [
+        "build consensus",
+        "national consensus",
+        "broad consensus"
+      ],
+      "confuse": "Do not write \"consensus of opinion\" or \"general consensus\": consensus already means general agreement, so these are repetition."
+    },
+    {
+      "word": "stakeholder",
+      "pos": "noun",
+      "meaning": "A person or group with an interest in a decision because it affects them.",
+      "urdu": "متعلقہ فریق",
+      "storyId": "pm-national-harmony",
+      "inNews": "The PM named parliament, the executive, political parties and society as the groups that must work together.",
+      "useIn": "Any governance, education or economy essay when you recommend dialogue or reform.",
+      "example": "Lasting reform requires all stakeholders, from parliament to small traders, to own the decisions.",
+      "collocations": [
+        "key stakeholders",
+        "all stakeholders",
+        "engage stakeholders"
+      ]
+    },
+    {
+      "word": "burden",
+      "pos": "noun",
+      "meaning": "A heavy duty, cost or difficulty that someone has to carry.",
+      "urdu": "بوجھ",
+      "storyId": "pm-national-harmony",
+      "inNews": "The PM admitted that workers and small traders carried much of the cost of economic reform.",
+      "useIn": "Essays on inflation, taxation and inequality, when you show who pays the price of policy.",
+      "example": "The salaried class bears a disproportionate tax burden while large sectors remain under-taxed.",
+      "collocations": [
+        "bear the burden",
+        "tax burden",
+        "debt burden",
+        "disproportionate burden"
+      ]
+    },
+    {
+      "word": "enforcement",
+      "pos": "noun",
+      "meaning": "Making sure that laws or rules are actually obeyed.",
+      "urdu": "نفاذ: قانون پر عمل درآمد کروانا",
+      "storyId": "pm-national-harmony",
+      "inNews": "The FBR recovered Rs900 billion through enforcement in FY2025-26, according to the PM.",
+      "useIn": "Governance and rule-of-law essays. Pakistan's problem is often weak enforcement rather than missing laws.",
+      "example": "Pakistan does not lack laws; it lacks consistent enforcement of the laws it already has.",
+      "collocations": [
+        "law enforcement",
+        "weak enforcement",
+        "strict enforcement",
+        "tax enforcement"
+      ]
+    },
+    {
+      "word": "conviction",
+      "pos": "noun",
+      "meaning": "A court's decision that someone is guilty of a crime.",
+      "urdu": "سزا: عدالت کا کسی کو مجرم قرار دینا",
+      "storyId": "cybercrime-convictions",
+      "inNews": "In 2025, about 157,000 cybercrime complaints led to only 39 convictions.",
+      "useIn": "Essays on the justice system, cybercrime or police reform. Pair it with a figure.",
+      "example": "With only 39 convictions against about 157,000 complaints in 2025, cybercrime in Pakistan carries almost no risk for offenders.",
+      "collocations": [
+        "conviction rate",
+        "secure a conviction",
+        "low conviction rate"
+      ],
+      "confuse": "Conviction also means a strong belief (\"she spoke with conviction\"). Make the meaning clear from context."
+    },
+    {
+      "word": "impunity",
+      "pos": "noun",
+      "meaning": "Freedom from punishment for doing something wrong.",
+      "urdu": "سزا سے بے خوفی",
+      "storyId": "cybercrime-convictions",
+      "inNews": "Because so few cyber fraud cases end in punishment, offenders face little fear of the law.",
+      "useIn": "Rule of law, corruption and human rights essays. One of the most useful words for a governance argument.",
+      "example": "When almost no one is punished, criminals act with impunity and citizens lose faith in the state.",
+      "collocations": [
+        "act with impunity",
+        "culture of impunity",
+        "end impunity"
+      ]
+    },
+    {
+      "word": "turnaround",
+      "pos": "noun",
+      "meaning": "A change that makes a failing organisation or situation successful again.",
+      "urdu": "بحالی: خسارے سے منافع کی طرف واپسی",
+      "storyId": "pia-aircraft-order",
+      "inNews": "PIA's new chief plans the largest aircraft order in Pakistan's history as part of a recovery plan.",
+      "useIn": "Answers on state-owned enterprises and privatisation. Use it to discuss whether loss-making bodies can recover.",
+      "example": "A genuine turnaround of PIA will need more than new aircraft; it will need professional management free from political interference.",
+      "collocations": [
+        "turnaround plan",
+        "dramatic turnaround",
+        "economic turnaround"
+      ],
+      "confuse": "Turnaround (one word) is the noun. As a verb it is two words: \"turn around the airline\"."
+    }
   ]
 }

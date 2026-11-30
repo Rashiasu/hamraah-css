@@ -2,6 +2,7 @@ import Link from "next/link";
 
 const ORDER = [
   { href: "/today", label: "Read today’s brief" },
+  { href: "/words", label: "10 words from the news" },
   { href: "/precis", label: "Précis: Word Budget" },
   { href: "/fixit", label: "Daily Fix-it" },
   { href: "/factbook", label: "Review my factbook" },

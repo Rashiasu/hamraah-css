@@ -18,6 +18,9 @@ export default function Home() {
       detail: "Write your points, get them checked",
       mins: 10,
     },
+    ...(day.vocab?.length
+      ? [{ key: "words" as const, href: "/words", title: "Words from the news", detail: `${day.vocab.length} words to use in essays`, mins: 6 }]
+      : []),
     { key: "precis" as const, href: "/precis", title: "Précis: Word Budget", detail: `${day.precis.wordLimit} words or fewer`, mins: 12 },
     { key: "fixit" as const, href: "/fixit", title: "Daily Fix-it", detail: `${day.fixit.length} grammar questions`, mins: 5 },
   ];
@@ -27,7 +30,7 @@ export default function Home() {
         <div className="eyebrow">{formatDate(day.date)}</div>
         <h1>{SITE.tagline}</h1>
         <p className="urdu on-ink">{SITE.urduTagline}</p>
-        <p>Four short steps, about 35 minutes. Built for students preparing for English Essay and Précis &amp; Composition.</p>
+        <p>{steps.length === 5 ? "Five" : "Four"} short steps, about {steps.reduce((s, x) => s + x.mins, 0)} minutes. Built for students preparing for English Essay and Précis &amp; Composition.</p>
       </section>
       <TodayPlan date={day.date} steps={steps} />
       <section className="card">

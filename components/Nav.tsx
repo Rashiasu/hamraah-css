@@ -7,6 +7,7 @@ const ICONS: Record<string, React.ReactNode> = {
   home: <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />,
   today: <><rect x="4" y="3" width="16" height="18" rx="2" /><path d="M8 8h8M8 12h8M8 16h5" /></>,
   precis: <path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4" />,
+  words: <><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2z" /><path d="M9 9h6M9 13h4" /></>,
   fixit: <><circle cx="12" cy="12" r="9" /><path d="m8 12 3 3 5-6" /></>,
   factbook: <path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11" />,
 };
@@ -14,6 +15,7 @@ const ICONS: Record<string, React.ReactNode> = {
 const LINKS = [
   { href: "/", label: "Home", icon: "home" },
   { href: "/today", label: "Today", icon: "today" },
+  { href: "/words", label: "Words", icon: "words" },
   { href: "/precis", label: "Précis", icon: "precis" },
   { href: "/fixit", label: "Fix-it", icon: "fixit" },
   { href: "/factbook", label: "Factbook", icon: "factbook" },
