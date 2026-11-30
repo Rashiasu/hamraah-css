@@ -4,7 +4,7 @@ import MarkVisited from "@/components/MarkVisited";
 import NextStep from "@/components/NextStep";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Today’s brief" };
+export const metadata = { title: "Today’s brief", description: "4 news stories picked for the CSS exam today, summarised in simple English with key points for your factbook.", alternates: { canonical: "/today" } };
 
 export default function Today() {
   const day = getLatestDay();

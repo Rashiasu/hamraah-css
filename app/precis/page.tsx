@@ -3,7 +3,7 @@ import PrecisForm from "./PrecisForm";
 import NextStep from "@/components/NextStep";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Précis: Word Budget" };
+export const metadata = { title: "Précis: Word Budget", description: "Daily CSS précis practice with a live word counter and instant marking on main ideas, length and title.", alternates: { canonical: "/precis" } };
 
 export default function Precis() {
   const day = getLatestDay();

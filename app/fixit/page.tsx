@@ -3,7 +3,7 @@ import FixIt from "./FixIt";
 import NextStep from "@/components/NextStep";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Daily Fix-it" };
+export const metadata = { title: "Daily Fix-it", description: "5 quick CSS English questions a day on common mistakes, pairs of words, idioms and prepositions.", alternates: { canonical: "/fixit" } };
 
 export default function FixItPage() {
   const day = getLatestDay();
