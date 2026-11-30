@@ -195,11 +195,14 @@
           ]
         },
         {
-          "point": "Creating a new province is hard because any change to a province's boundaries needs that provincial assembly's approval.",
+          "point": "Creating a new province is hard because Article 239(4) requires that province's assembly to approve, by a two-thirds majority, any change to its boundaries.",
           "why": "Adds constitutional depth to a Pakistan Affairs answer.",
           "alts": [
             "A new province needs the consent of the provincial assembly concerned, which makes it difficult.",
             "Provincial boundaries cannot easily be changed without the province's own assembly agreeing."
+          ],
+          "keyTerms": [
+            "239(4)"
           ]
         }
       ]
