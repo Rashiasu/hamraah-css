@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-01",
+  "brief": [
+    {
+      "id": "digital-skills-gap",
+      "headline": "World Bank: Pakistan's digital talent is not keeping up with demand",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank",
+      "syllabus": "Essay theme",
+      "topic": "Education and skills",
+      "summary": "A new World Bank report on digital and AI skills says Pakistan's training system has fallen behind its own digital economy. Employers now want specialists in artificial intelligence, cloud computing, cybersecurity and data engineering, and these are exactly the areas where Pakistan's supply of talent is weakest. University courses lean on theory, links with industry are weak, and responsibility for skills is split among federal ministries, provinces, universities and vocational bodies. Women make up only 16 percent of Coursera learners in Pakistan, against 43 percent worldwide. The Bank recommends one national framework for curricula and certification, internships tied to jobs, AI training inside public services, and skills programmes that reach rural areas, women and older workers.",
+      "whyItMatters": "Youth bulge, unemployment and the knowledge economy are favourite essay themes. This report gives you a fresh, authoritative source to show that the problem is not a lack of young people but a mismatch between what they learn and what employers need.",
+      "urduNote": "عالمی بینک کے مطابق پاکستان میں مصنوعی ذہانت، کلاؤڈ اور سائبر سیکیورٹی جیسے شعبوں کے ماہرین کی کمی ہے۔ نصاب زیادہ تر نظریاتی ہے اور صنعت سے رابطہ کمزور ہے۔",
+      "modelPoints": [
+        {
+          "point": "A World Bank report says Pakistan's skills system has not kept pace with the needs of its growing digital economy.",
+          "why": "The central finding, with an authoritative source.",
+          "alts": [
+            "The World Bank found that Pakistan's digital skills supply lags behind demand.",
+            "According to the World Bank, Pakistan's training system is behind what the digital economy needs."
+          ],
+          "keyTerms": [
+            "World Bank"
+          ]
+        },
+        {
+          "point": "Demand has shifted to specialists in AI, cloud computing, cybersecurity and data engineering, where Pakistan's talent pipeline is weakest.",
+          "why": "Names the exact skills in short supply.",
+          "alts": [
+            "Pakistan lacks experts in artificial intelligence, cloud computing and cybersecurity, the skills employers now want.",
+            "Employers want AI, cloud and cybersecurity specialists, but Pakistan produces too few of them."
+          ],
+          "keyTerms": [
+            "cloud",
+            "cybersecurity"
+          ]
+        },
+        {
+          "point": "Theory-heavy university courses, weak industry links and responsibility split among many federal and provincial bodies keep graduates from getting jobs.",
+          "why": "Explains the causes, useful for a governance angle.",
+          "alts": [
+            "Curricula are too theoretical and universities are poorly linked with industry, so graduates struggle to find work.",
+            "Digital skills are managed by many separate bodies with no single framework, which slows job entry."
+          ]
+        },
+        {
+          "point": "Women are only 16 percent of Coursera learners in Pakistan, compared with a global average of 43 percent.",
+          "why": "A sharp gender statistic for essays on women and technology.",
+          "alts": [
+            "Only 16% of Pakistani Coursera learners are women, against 43% globally.",
+            "The share of women in online learning in Pakistan is 16 percent, far below the 43 percent world average."
+          ],
+          "keyTerms": [
+            "16",
+            "43"
+          ]
+        },
+        {
+          "point": "The Bank urges one national framework for curricula and certification, job-linked internships, and skills training that reaches rural areas, women and older workers.",
+          "why": "The way forward: ready for a conclusion paragraph.",
+          "alts": [
+            "The World Bank recommends unified national standards, industry-linked internships and rural upskilling.",
+            "It calls for a single skills framework, more internships tied to jobs, and training for women and rural people."
+          ],
+          "keyTerms": [
+            "internship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "measles-pakistan",
+      "headline": "Pakistan remains a measles hotspot as global deaths hit a record low",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2047753/pakistan-still-in-grip-of-measles-amid-decline-in-global-deaths",
+      "syllabus": "Current Affairs",
+      "topic": "Health",
+      "summary": "A new WHO report says global measles deaths have fallen to their lowest level on record, about 72,000 in 2025, a 91 percent drop since 2000. Yet Pakistan remains a high-burden country. Provisional WHO data show 8,201 confirmed cases in Pakistan from April to September 2026, the sixth highest in the world. Pakistani health authorities separately recorded about 9,950 infections and 83 child deaths from January to May. More than one million Pakistani children are thought to be 'zero-dose', meaning they have not had a single routine vaccine. A measles-rubella campaign launched in late 2025 targeted about 34 million children. WHO chief Tedros warned that countries are losing ground as vaccination coverage falls.",
+      "whyItMatters": "Public health, child mortality and the state's service delivery are tested in Current Affairs and in essays on governance and human development. Measles shows how weak routine immunisation can undo years of progress.",
+      "urduNote": "دنیا میں خسرہ سے اموات کم ترین سطح پر ہیں، مگر پاکستان میں 2026 میں ہزاروں بچے متاثر ہوئے۔ دس لاکھ سے زیادہ بچوں کو ایک بھی حفاظتی ٹیکہ نہیں لگا۔",
+      "modelPoints": [
+        {
+          "point": "WHO data show 8,201 confirmed measles cases in Pakistan from April to September 2026, the sixth highest in the world.",
+          "why": "The key, dated figure that ranks Pakistan globally.",
+          "alts": [
+            "Pakistan had 8,201 measles cases between April and September 2026 and ranked sixth worldwide.",
+            "According to WHO, Pakistan was sixth in the world with 8,201 confirmed measles cases."
+          ],
+          "keyTerms": [
+            "8,201"
+          ]
+        },
+        {
+          "point": "Pakistani health authorities recorded about 9,950 measles infections and 83 child deaths between January and May.",
+          "why": "Shows the human cost in national figures.",
+          "alts": [
+            "From January to May, 83 children died of measles in Pakistan and around 9,950 were infected.",
+            "National data show 83 child deaths from measles in the first five months of the year."
+          ],
+          "keyTerms": [
+            "83"
+          ]
+        },
+        {
+          "point": "More than one million Pakistani children are 'zero-dose', meaning they have not received even one routine vaccine.",
+          "why": "Pinpoints the root cause: gaps in routine immunisation.",
+          "alts": [
+            "Over a million children in Pakistan have never had a single routine vaccination.",
+            "Pakistan has more than one million zero-dose children who have missed all routine vaccines."
+          ],
+          "keyTerms": [
+            "million"
+          ]
+        },
+        {
+          "point": "Global measles deaths fell to about 72,000 in 2025, a 91 percent fall since 2000, which shows that vaccines work.",
+          "why": "Gives the global contrast for a balanced answer.",
+          "alts": [
+            "Worldwide measles deaths dropped by 91% since 2000 to around 72,000 in 2025.",
+            "The WHO says measles deaths are at a record low of about 72,000 thanks to vaccines."
+          ],
+          "keyTerms": [
+            "72,000"
+          ]
+        },
+        {
+          "point": "Vaccine hesitancy, poor access to health care, disrupted immunisation services and malnutrition keep children vulnerable.",
+          "why": "Lists causes that can become headings in an answer.",
+          "alts": [
+            "Children remain at risk because of vaccine hesitancy, weak health access and malnutrition.",
+            "Interrupted vaccination drives, hesitancy among parents and malnutrition explain the outbreaks."
+          ],
+          "keyTerms": [
+            "hesitancy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "climate-as-right",
+      "headline": "Experts: treat climate as a citizen's right, not only a security issue",
+      "source": "The News",
+      "url": "https://www.thenews.pk/print/1451579-take-climate-out-of-security-box-make-it-citizens-right-experts",
+      "syllabus": "Essay theme",
+      "topic": "Climate change",
+      "summary": "At an Aga Khan University conference in Karachi, experts argued that climate should be treated as a citizen's right to water, food and liveable cities, not only as a national security matter. Dr Moeed Yusuf said these issues turn into hard security problems only when states fail to provide them. Nutrition experts said Pakistan counts flood losses in crops and houses but not in the health of mothers and children; one speaker said severe food insecurity doubled from 2.5 to 5 percent after the floods. Dr Ali Tauqeer Sheikh said the real barrier to climate finance is not a shortage of money but slow, non-transparent spending, with committed funds sometimes unused for five to seven years.",
+      "whyItMatters": "Climate change is a near-certain essay topic. This story gives you a fresh angle beyond floods and emissions: climate as human rights, nutrition and governance, and why Pakistan struggles to use the money it already has.",
+      "urduNote": "ماہرین کے مطابق موسمیاتی تبدیلی کو صرف سلامتی کا مسئلہ نہیں بلکہ پانی، خوراک اور رہائش کا شہری حق سمجھا جائے۔ اصل رکاوٹ فنڈز کی کمی نہیں بلکہ شفاف خرچ نہ کر پانا ہے۔",
+      "modelPoints": [
+        {
+          "point": "Experts at an Aga Khan University conference argued that climate should be treated as a citizen's right to water, food and liveable cities, not only as a security issue.",
+          "why": "The core argument: a strong thesis line for a climate essay.",
+          "alts": [
+            "Speakers said climate is a basic right of citizens, not just a national security matter.",
+            "Experts in Karachi said water, food and liveable cities should be treated as rights linked to climate."
+          ],
+          "keyTerms": [
+            "right"
+          ]
+        },
+        {
+          "point": "Dr Moeed Yusuf said water and food become hard security problems only when the state fails to provide them.",
+          "why": "Links climate to governance and conflict.",
+          "alts": [
+            "Moeed Yusuf argued that climate issues turn into security threats when states fail citizens.",
+            "According to Moeed Yusuf, poor state delivery of water and food is what creates conflict."
+          ],
+          "keyTerms": [
+            "Moeed Yusuf"
+          ]
+        },
+        {
+          "point": "Pakistan counts climate losses in crops, bridges and houses but ignores the nutritional damage to mothers and children, including stunting.",
+          "why": "A human development angle that most students miss.",
+          "alts": [
+            "The nutritional cost of floods for women and children is rarely measured in Pakistan.",
+            "Flood losses are counted in infrastructure, not in the health and nutrition of mothers and children."
+          ],
+          "keyTerms": [
+            "nutrition"
+          ]
+        },
+        {
+          "point": "One expert said severe food insecurity doubled from 2.5 to 5 percent after the floods.",
+          "why": "A precise figure to back the nutrition argument.",
+          "alts": [
+            "Severe food insecurity rose from 2.5% to 5% after the floods.",
+            "After the floods, severe food insecurity doubled to five percent."
+          ],
+          "keyTerms": [
+            "5"
+          ]
+        },
+        {
+          "point": "Dr Ali Tauqeer Sheikh said Pakistan's main barrier to climate finance is slow, non-transparent spending, with committed money sometimes unspent for five to seven years.",
+          "why": "Turns the debate from 'more money' to governance and accountability.",
+          "alts": [
+            "Ali Tauqeer Sheikh said the problem is not getting climate funds but spending them transparently.",
+            "Committed climate funds can stay unused for five to seven years because of weak spending systems."
+          ],
+          "keyTerms": [
+            "spend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kohlu-miners",
+      "headline": "Eleven coal miners abducted and killed in Balochistan's Kohlu",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Internal security",
+      "summary": "On 29 November, armed men stopped two pickup vehicles carrying coal miners in the Hosri area of Kohlu, Balochistan, as they travelled towards Duki. Police said the attackers freed the drivers, took the 11 miners away and later killed them before escaping. The victims worked at the Chamalang coal mines. President Asif Ali Zardari, Deputy Prime Minister Ishaq Dar, Chief Minister Sarfaraz Bugti and the interior ministry condemned the attack and promised that those responsible would face justice. Dawn noted a series of similar attacks on workers in Balochistan this year, including killings of labourers in Pishin, Washuk and Chagai.",
+      "whyItMatters": "Terrorism and the Balochistan question appear regularly in Pakistan Affairs and Current Affairs. Repeated attacks on labourers show how insecurity threatens mining, investment and development in the province.",
+      "urduNote": "بلوچستان کے ضلع کوہلو میں مسلح افراد نے 11 کان کنوں کو اغوا کر کے قتل کر دیا۔ اس سال صوبے میں مزدوروں پر اس طرح کے کئی حملے ہو چکے ہیں۔",
+      "modelPoints": [
+        {
+          "point": "On 29 November 2026, armed men abducted and killed 11 coal miners in Kohlu, Balochistan.",
+          "why": "The core, dated fact.",
+          "alts": [
+            "Eleven coal miners were kidnapped and murdered by gunmen in Kohlu district of Balochistan.",
+            "Militants killed 11 miners in Kohlu after abducting them from their vehicles."
+          ],
+          "keyTerms": [
+            "11",
+            "Kohlu"
+          ]
+        },
+        {
+          "point": "The victims worked at the Chamalang coal mines and were seized from two pickup vehicles travelling towards Duki; the drivers were let go.",
+          "why": "Adds specific detail that shows careful reading.",
+          "alts": [
+            "The miners, who worked at Chamalang, were taken from two pickups on the way to Duki.",
+            "Attackers stopped the miners' vehicles, released the drivers and took the Chamalang workers."
+          ],
+          "keyTerms": [
+            "Chamalang"
+          ]
+        },
+        {
+          "point": "President Zardari, Ishaq Dar, Chief Minister Sarfaraz Bugti and the interior ministry condemned the killings and promised justice.",
+          "why": "Shows the official response.",
+          "alts": [
+            "Top leaders including the President and the Balochistan Chief Minister condemned the attack.",
+            "The federal and provincial governments vowed to bring the killers of the miners to justice."
+          ],
+          "keyTerms": [
+            "condemn"
+          ]
+        },
+        {
+          "point": "The attack is part of a pattern of killings and kidnappings of labourers in Balochistan in 2026, including in Pishin, Washuk and Chagai.",
+          "why": "Places one event in a wider trend: good for analysis.",
+          "alts": [
+            "Workers in Balochistan have been targeted repeatedly this year, for example in Chagai and Washuk.",
+            "Similar attacks on labourers took place in Pishin, Washuk and Chagai earlier in 2026."
+          ],
+          "keyTerms": [
+            "Chagai"
+          ]
+        },
+        {
+          "point": "Repeated attacks on workers and mining sites threaten investment and development in Balochistan's mineral sector.",
+          "why": "An analytical point for answers on Balochistan's economy.",
+          "alts": [
+            "Insecurity scares away investment in Balochistan's mines.",
+            "Attacks on miners and project sites undermine development in Balochistan."
+          ],
+          "keyTerms": [
+            "investment"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Prevention: the wisest public investment",
+    "passage": "Governments everywhere find it easier to respond to a disaster than to prevent one. A collapsed bridge, a flooded city or an epidemic produces dramatic pictures, urgent meetings and generous relief packages. The leader who arrives with aid is praised. The official who quietly repaired the bridge, cleaned the drains or vaccinated children ten years earlier is never thanked, because the tragedy he prevented never happened and so was never noticed.\n\nThis bias towards cure is costly. A single vaccine costs a fraction of what it takes to treat a sick child, and a well-maintained embankment is far cheaper than rebuilding a drowned village. Yet budgets in poor countries are routinely raided to meet emergencies, while the slow, unglamorous work of prevention is postponed year after year. Each postponement makes the next emergency more likely and more expensive.\n\nBreaking this cycle requires a change in how success is measured. Citizens and the media must learn to value the crisis that did not occur, and governments must protect spending on prevention from the pressures of the moment. Health workers, engineers and teachers who build resilience deserve as much recognition as rescuers. A state that invests only in response will always be running behind events; a state that invests in prevention can, at last, begin to shape them.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 215 words).",
+    "wordLimit": 72,
+    "keyIdeas": [
+      "Governments prefer responding to disasters over preventing them, because response is visible and rewarded",
+      "Those who prevent tragedies go unnoticed since the harm never happens",
+      "Prevention is far cheaper than cure, yet poor countries keep postponing it",
+      "Each delay makes future emergencies more likely and costly",
+      "Success must be measured by crises avoided, with prevention budgets protected and its workers recognised"
+    ],
+    "modelTitle": "Prevention Over Cure",
+    "modelPrecis": "Governments prefer responding to disasters over preventing them, since relief is visible and praised while those who avert tragedies go unnoticed. This bias is costly: prevention is far cheaper than cure, yet poor countries keep diverting its funds to emergencies, making future crises likelier and costlier. Society must therefore value crises avoided, protect prevention budgets and honour preventive workers, so that the state shapes events instead of chasing them."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Neither the minister nor his advisers was present at the meeting.",
+        "Neither the minister nor his advisers were present at the meeting.",
+        "Neither the minister or his advisers were present at the meeting."
+      ],
+      "answerIndex": 1,
+      "explanation": "With 'neither ... nor', the verb agrees with the subject nearer to it. 'Advisers' is plural, so 'were' is correct. 'Neither' always pairs with 'nor', never 'or'.",
+      "urdu": "Neither ... nor میں فعل قریب والے فاعل کے مطابق آتا ہے؛ advisers جمع ہے اس لیے were۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The ______ doctor warned that a measles outbreak was ______ unless children were vaccinated.",
+      "options": [
+        "imminent … eminent",
+        "eminent … imminent",
+        "eminent … eminent"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eminent means famous and respected. Imminent means about to happen very soon.",
+      "urdu": "Eminent یعنی ممتاز، Imminent یعنی سر پر آیا ہوا (جلد ہونے والا)۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "What does 'a stitch in time saves nine' mean?",
+      "options": [
+        "Sewing by hand is faster than using a machine",
+        "Fixing a small problem early prevents a much bigger one later",
+        "Doing many tasks at once saves time"
+      ],
+      "answerIndex": 1,
+      "explanation": "The idiom means that acting early on a small problem saves far more effort later, which is the whole argument for vaccination and disaster prevention.",
+      "urdu": "بروقت چھوٹا قدم بعد کی بڑی مشکل سے بچا لیتا ہے۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "The officer was found guilty ______ negligence.",
+      "options": [
+        "of",
+        "for",
+        "with"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Guilty' takes 'of': guilty of negligence, guilty of murder. 'Guilty for' is a common mistake.",
+      "urdu": "Guilty کے بعد ہمیشہ of آتا ہے۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "Choose the correct article: He is ______ European working in Karachi.",
+      "options": [
+        "a",
+        "an",
+        "no article needed"
+      ],
+      "answerIndex": 0,
+      "explanation": "'European' begins with a 'yoo' (consonant) sound, so it takes 'a', even though it is spelt with a vowel. The same rule gives 'a university' and 'a one-day match'.",
+      "urdu": "آرٹیکل کا فیصلہ آواز سے ہوتا ہے، حرف سے نہیں؛ European کی آواز 'یو' ہے اس لیے a۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "talent pipeline",
+      "pos": "phrase",
+      "meaning": "The flow of trained people coming through education and training into jobs.",
+      "urdu": "ہنرمند افراد کی فراہمی کا سلسلہ",
+      "storyId": "digital-skills-gap",
+      "inNews": "The World Bank said Pakistan's talent pipeline is weakest in AI, cloud and cybersecurity.",
+      "useIn": "Essay on youth, education or the knowledge economy: body paragraph on skills.",
+      "example": "Unless universities work with industry, Pakistan's talent pipeline will not meet the needs of a digital economy.",
+      "collocations": [
+        "strengthen the talent pipeline",
+        "a weak talent pipeline"
+      ]
+    },
+    {
+      "word": "fragmented",
+      "pos": "adjective",
+      "meaning": "Broken into separate parts that do not work together.",
+      "urdu": "بکھرا ہوا، منتشر",
+      "storyId": "digital-skills-gap",
+      "inNews": "Responsibility for digital skills is fragmented across ministries, provinces and universities.",
+      "useIn": "Essay or answer on governance: explaining why reforms fail.",
+      "example": "A fragmented system, in which no single body is responsible, rarely delivers results.",
+      "collocations": [
+        "fragmented governance",
+        "highly fragmented"
+      ]
+    },
+    {
+      "word": "upskilling",
+      "pos": "noun",
+      "meaning": "Teaching workers new or better skills for changing jobs.",
+      "urdu": "مہارت میں اضافہ",
+      "storyId": "digital-skills-gap",
+      "inNews": "The World Bank wants upskilling for rural people, women and older workers.",
+      "useIn": "Essay on unemployment or technology: way forward section.",
+      "example": "Large-scale upskilling of women and rural youth can turn a demographic burden into a dividend.",
+      "collocations": [
+        "upskilling programmes",
+        "reskilling and upskilling"
+      ],
+      "confuse": "Upskilling improves skills for the same field; reskilling trains a person for a new field."
+    },
+    {
+      "word": "resurgence",
+      "pos": "noun",
+      "meaning": "A return or rise of something after it had declined.",
+      "urdu": "دوبارہ ابھرنا",
+      "storyId": "measles-pakistan",
+      "inNews": "Measles is making a resurgence in Pakistan even as global deaths fall.",
+      "useIn": "Current Affairs answers on health or terrorism; essays on any problem that has returned.",
+      "example": "The resurgence of measles shows that health gains can be lost when vaccination slips.",
+      "collocations": [
+        "a resurgence of violence",
+        "a sharp resurgence"
+      ]
+    },
+    {
+      "word": "complacency",
+      "pos": "noun",
+      "meaning": "A feeling of being satisfied that makes people stop trying or stop being careful.",
+      "urdu": "بے فکری، لاپروائی والا اطمینان",
+      "storyId": "measles-pakistan",
+      "inNews": "WHO's chief warned that measles punishes complacency.",
+      "useIn": "Essay conclusion: warning against relaxing after early success.",
+      "example": "Past success in public health must not breed complacency.",
+      "collocations": [
+        "guard against complacency",
+        "no room for complacency"
+      ],
+      "confuse": "Do not confuse with 'compliance' (obeying rules)."
+    },
+    {
+      "word": "immunisation",
+      "pos": "noun",
+      "meaning": "Protecting people from a disease, usually by giving vaccines.",
+      "urdu": "حفاظتی ٹیکے لگانا",
+      "storyId": "measles-pakistan",
+      "inNews": "Gaps in routine immunisation have left over a million Pakistani children unprotected.",
+      "useIn": "Answers on health, child welfare or human development.",
+      "example": "Universal immunisation is the cheapest way to save children's lives.",
+      "collocations": [
+        "routine immunisation",
+        "immunisation coverage"
+      ]
+    },
+    {
+      "word": "ring-fenced",
+      "pos": "adjective",
+      "meaning": "Money kept aside for one purpose so it cannot be spent on anything else.",
+      "urdu": "مخصوص مقصد کے لیے الگ رکھی گئی (رقم)",
+      "storyId": "climate-as-right",
+      "inNews": "An expert said revenue such as the petroleum levy is not ring-fenced for climate resilience.",
+      "useIn": "Essay on the economy or climate finance: policy recommendations.",
+      "example": "A ring-fenced climate fund would protect resilience spending from political pressure.",
+      "collocations": [
+        "ring-fenced funds",
+        "ring-fenced budget"
+      ]
+    },
+    {
+      "word": "adaptation",
+      "pos": "noun",
+      "meaning": "Changing the way we live and build so we can cope with new conditions such as climate change.",
+      "urdu": "موافقت، حالات کے مطابق ڈھلنا",
+      "storyId": "climate-as-right",
+      "inNews": "Experts said adaptation must be part of long-term planning, not emergency reaction.",
+      "useIn": "Essay on climate change: distinguish adaptation from mitigation.",
+      "example": "For a low-emitting country like Pakistan, adaptation matters more than mitigation.",
+      "collocations": [
+        "climate adaptation",
+        "adaptation plan"
+      ],
+      "confuse": "Adaptation means coping with climate change; mitigation means reducing its causes (emissions)."
+    },
+    {
+      "word": "perpetrator",
+      "pos": "noun",
+      "meaning": "A person who commits a crime or a harmful act.",
+      "urdu": "مجرم، ارتکاب کرنے والا",
+      "storyId": "kohlu-miners",
+      "inNews": "Leaders promised that the perpetrators of the Kohlu killings would be brought to justice.",
+      "useIn": "Answers on terrorism, law and order or gender-based violence.",
+      "example": "Justice is denied when perpetrators of violence are never punished.",
+      "collocations": [
+        "bring perpetrators to justice",
+        "punish the perpetrators"
+      ]
+    },
+    {
+      "word": "abduction",
+      "pos": "noun",
+      "meaning": "Taking a person away by force; kidnapping.",
+      "urdu": "اغوا",
+      "storyId": "kohlu-miners",
+      "inNews": "The miners' abduction on the road to Duki ended in their killing.",
+      "useIn": "Answers on internal security, Balochistan or human rights.",
+      "example": "The abduction of workers discourages investment in Balochistan's mines.",
+      "collocations": [
+        "abduction of labourers",
+        "forced abduction"
+      ]
+    }
+  ]
+}
