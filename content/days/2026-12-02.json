@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-02",
+  "brief": [
+    {
+      "id": "pakistan-russia-summit",
+      "headline": "Shehbaz Sharif meets Putin in Moscow; both sides ask that Afghan soil not be used for terrorism",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048306",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy",
+      "summary": "Prime Minister Shehbaz Sharif met President Vladimir Putin at the Kremlin during a four-day official visit to Russia. In a joint statement, the two sides condemned terrorism, agreed to deepen counterterrorism cooperation and called for practical steps so that Afghan territory is not used by terrorist groups against neighbours. Sharif pressed for economic links in agriculture, energy, steel and engineering, and said Pakistan wants to refurbish the steel plant Russia built in 1974. The two countries signed agreements on higher education, outer space, transport, IT and other fields. Pakistan's ambassador said a 2026-2030 programme aims for $5 billion in trade by 2030, though banking restrictions on Russia still make payments difficult.",
+      "whyItMatters": "Pakistan's balancing act between the US, China and Russia is a core Current Affairs topic. This visit shows a shared Russian and Pakistani worry about Afghanistan, and the gap between big trade targets and practical hurdles such as payments.",
+      "urduNote": "وزیر اعظم شہباز شریف نے ماسکو میں صدر پیوٹن سے ملاقات کی۔ دونوں ممالک نے دہشت گردی کے خلاف تعاون بڑھانے اور 2030 تک تجارت 5 ارب ڈالر تک لے جانے کا ہدف رکھا۔",
+      "modelPoints": [
+        {
+          "point": "Shehbaz Sharif met Vladimir Putin at the Kremlin during a four-day official visit to Russia.",
+          "why": "The basic fact: a summit-level meeting.",
+          "alts": [
+            "PM Shehbaz Sharif visited Russia for four days and held talks with President Putin.",
+            "Pakistan's prime minister met the Russian president Putin in Moscow."
+          ],
+          "keyTerms": ["Putin"]
+        },
+        {
+          "point": "Both countries called for practical steps to ensure Afghan soil is not used by terrorist groups against neighbouring states.",
+          "why": "Shows a shared security concern about Afghanistan.",
+          "alts": [
+            "Pakistan and Russia want Afghanistan to stop terrorist groups from using its territory against neighbours.",
+            "The joint statement asked that Afghan territory not be used for terrorism against other countries."
+          ],
+          "keyTerms": ["Afghan"]
+        },
+        {
+          "point": "They agreed to strengthen counterterrorism cooperation, and Russia acknowledged Pakistan's sacrifices against ISKP.",
+          "why": "Useful for answers on regional security cooperation.",
+          "alts": [
+            "Russia recognised Pakistan's losses in fighting ISKP and both sides agreed to cooperate more against terrorism.",
+            "Pakistan and Russia pledged closer counterterrorism cooperation; Moscow praised Pakistan's fight against ISKP."
+          ],
+          "keyTerms": ["ISKP"]
+        },
+        {
+          "point": "A 2026-2030 economic programme targets $5 billion in bilateral trade by 2030, but banking restrictions on Russia make payments hard.",
+          "why": "Balances ambition with a real obstacle.",
+          "alts": [
+            "The two countries aim for 5 billion dollars of trade by 2030, though sanctions-related banking limits slow payments.",
+            "Trade is meant to reach $5 billion by 2030, but there is still no easy payment mechanism with Russia."
+          ],
+          "keyTerms": ["5 billion", "2030"]
+        },
+        {
+          "point": "Sharif sought cooperation in agriculture, energy, steel and engineering, including refurbishing the steel plant Russia built in 1974.",
+          "why": "Links today's ties to a historic Soviet-era project.",
+          "alts": [
+            "Pakistan wants Russian help to revive the steel mill Russia set up in 1974 and to expand energy and farm ties.",
+            "The PM asked Russia to work with Pakistan on steel, energy, engineering and agriculture."
+          ],
+          "keyTerms": ["1974", "steel"]
+        }
+      ]
+    },
+    {
+      "id": "picss-november-attacks",
+      "headline": "Terror attacks fall 12pc in November, but rise by the same margin in KP: PICSS",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Internal security",
+      "summary": "The Pakistan Institute for Conflict and Security Studies (PICSS) counted 135 terrorist attacks in November, down from 154 in October, a fall of 12 percent. Balochistan saw attacks drop from 75 to 47, but Khyber Pakhtunkhwa rose from 77 to 86. Militants killed by security forces rose 27 percent to 230, while security personnel martyred fell from 57 to 50 and civilian deaths from 46 to 39. Attacks using quadcopters nearly doubled, from 11 to 21, mostly in KP. From January to November, PICSS recorded 1,522 attacks, 53 percent more than in the same period of 2025.",
+      "whyItMatters": "Terrorism and internal security are tested in Pakistan Affairs and in essays on governance and peace. A single month's improvement can hide a worse yearly trend, and new tactics such as drones show how the threat is changing.",
+      "urduNote": "نومبر میں ملک میں دہشت گرد حملے 12 فیصد کم ہوئے مگر خیبر پختونخوا میں بڑھ گئے۔ اس سال اب تک حملے پچھلے سال سے 53 فیصد زیادہ ہیں۔",
+      "modelPoints": [
+        {
+          "point": "PICSS recorded 135 terrorist attacks in November, down 12 percent from 154 in October.",
+          "why": "The headline figure with its source.",
+          "alts": [
+            "Terrorist attacks fell from 154 in October to 135 in November, according to PICSS.",
+            "Pakistan saw a 12% drop in terror attacks in November, with 135 incidents."
+          ],
+          "keyTerms": ["135"]
+        },
+        {
+          "point": "Khyber Pakhtunkhwa went against the trend: attacks there rose from 77 to 86, while Balochistan's fell from 75 to 47.",
+          "why": "Shows that the threat is shifting between provinces.",
+          "alts": [
+            "KP saw 86 attacks, up from 77, even as attacks in Balochistan dropped to 47.",
+            "Attacks fell sharply in Balochistan but increased in Khyber Pakhtunkhwa to 86."
+          ],
+          "keyTerms": ["86"]
+        },
+        {
+          "point": "From January to November, PICSS counted 1,522 attacks, 53 percent more than in the same period of 2025.",
+          "why": "The yearly trend matters more than one month.",
+          "alts": [
+            "There were 1,522 terrorist attacks in the first eleven months of the year, a 53% rise over 2025.",
+            "Over the year so far attacks are up 53 percent, totalling 1,522."
+          ],
+          "keyTerms": ["1,522", "53"]
+        },
+        {
+          "point": "Quadcopter attacks nearly doubled from 11 to 21, most of them in KP, showing militants adopting new technology.",
+          "why": "Highlights a new tactic for a forward-looking answer.",
+          "alts": [
+            "Drone or quadcopter attacks rose to 21 from 11, mainly in Khyber Pakhtunkhwa.",
+            "Militants used quadcopters in 21 attacks in November, almost double the 11 in October."
+          ],
+          "keyTerms": ["quadcopter", "21"]
+        },
+        {
+          "point": "Security forces killed 230 militants, up 27 percent, while martyred security personnel fell from 57 to 50 and civilian deaths from 46 to 39.",
+          "why": "Gives the human cost on all sides.",
+          "alts": [
+            "Militant deaths rose to 230 while deaths of soldiers and civilians fell in November.",
+            "230 terrorists were killed; 50 security personnel and 39 civilians lost their lives."
+          ],
+          "keyTerms": ["230"]
+        }
+      ]
+    },
+    {
+      "id": "uhc-health-index",
+      "headline": "Health coverage index shows a wide gap between Islamabad and Balochistan",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048231/uhc-assessment-finds-uneven-health-coverage-across-pakistan",
+      "syllabus": "Essay theme",
+      "topic": "Health and governance",
+      "summary": "Federal Health Minister Mustafa Kamal released the 2025 Universal Health Coverage (UHC) assessment, which scores regions from 0 to 100 on mother and child care, disease prevention and treatment, and access to services. Islamabad scored highest at 69.5, followed by Punjab at 64.7, Khyber Pakhtunkhwa 62.8, Sindh 60.3, Azad Jammu and Kashmir 59.5 and Gilgit-Baltistan 56.3. Balochistan was last at 45. Kamal said reaching universal coverage needs steady investment in primary health care, prevention and financial protection, and noted that nearly 11,000 mothers die in pregnancy and childbirth in Pakistan every year. The results were shared with provincial ministers, the World Bank and UN agencies.",
+      "whyItMatters": "Health is a provincial subject after the 18th Amendment, so this index is strong evidence for essays on devolution, regional inequality and human development. The gap of almost 25 points between Islamabad and Balochistan is easy to quote.",
+      "urduNote": "صحت کی سہولیات کے جائزے میں اسلام آباد سب سے آگے اور بلوچستان سب سے پیچھے ہے۔ پاکستان میں ہر سال تقریباً گیارہ ہزار مائیں زچگی کے دوران جان سے جاتی ہیں۔",
+      "modelPoints": [
+        {
+          "point": "The 2025 UHC assessment ranks Islamabad highest with a score of 69.5 out of 100.",
+          "why": "Sets the top benchmark.",
+          "alts": [
+            "Islamabad Capital Territory scored 69.5, the best in Pakistan's universal health coverage index.",
+            "In the universal health coverage assessment, Islamabad came first at 69.5."
+          ],
+          "keyTerms": ["69.5"]
+        },
+        {
+          "point": "Balochistan scored lowest at 45, far behind every other province and region.",
+          "why": "The clearest evidence of regional inequality.",
+          "alts": [
+            "Balochistan was last in the health coverage index with only 45 points.",
+            "With a score of 45, Balochistan has the weakest health coverage in Pakistan."
+          ],
+          "keyTerms": ["45"]
+        },
+        {
+          "point": "Punjab scored 64.7, KP 62.8 and Sindh 60.3, so even the larger provinces remain well short of full coverage.",
+          "why": "Shows the problem is national, not only in one province.",
+          "alts": [
+            "Punjab (64.7), Khyber Pakhtunkhwa (62.8) and Sindh (60.3) all scored in the 60s.",
+            "The main provinces scored between 60 and 65 out of 100 on health coverage."
+          ],
+          "keyTerms": ["64.7"]
+        },
+        {
+          "point": "Nearly 11,000 mothers die in pregnancy and childbirth in Pakistan every year, the health minister said.",
+          "why": "A powerful human figure for gender and health essays.",
+          "alts": [
+            "About 11,000 women die each year in Pakistan during pregnancy or childbirth.",
+            "Pakistan loses almost 11,000 mothers annually to pregnancy-related causes."
+          ],
+          "keyTerms": ["11,000"]
+        },
+        {
+          "point": "The minister said universal coverage needs sustained investment in primary health care, prevention and financial protection for patients.",
+          "why": "The way forward, ready for a conclusion.",
+          "alts": [
+            "Mustafa Kamal called for steady spending on primary care, disease prevention and protecting people from health costs.",
+            "Reaching universal health coverage requires more investment in primary health care and prevention."
+          ],
+          "keyTerms": ["primary"]
+        }
+      ]
+    },
+    {
+      "id": "punjab-pension-protest",
+      "headline": "Punjab teachers mark a 'black day' against pension and leave reforms",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048331/teachers-in-punjab-to-observe-black-day-on-dec-2-against-pension-reforms",
+      "syllabus": "Essay theme",
+      "topic": "Economy and public finance",
+      "summary": "The Punjab Teachers Union and the Punjab Professors and Lecturers Association announced a 'black day' on December 2 against changes to pension, gratuity and leave encashment rules made by the provincial government over the past two years. Under the new rules, the share of pension that can be taken as a lump sum was cut from 50 to 25 percent, family pension for a spouse is limited to 10 years, and annual pension increases are linked to 50 percent of the relief given to serving employees. Voluntary retirement now needs 25 years of service and an age of 55. Union leaders said the cuts hurt employees already struggling on low salaries.",
+      "whyItMatters": "Rising pension bills are one of Pakistan's biggest fiscal burdens. This story lets you discuss both sides in an economy essay: the state's need to control costs and the fairness owed to public servants who planned their lives around earlier promises.",
+      "urduNote": "پنجاب کے اساتذہ نے پنشن، گریجویٹی اور چھٹیوں کے معاوضے میں کٹوتی کے خلاف یومِ سیاہ منایا۔ پنشن کا یکمشت حصہ 50 سے کم کر کے 25 فیصد کر دیا گیا ہے۔",
+      "modelPoints": [
+        {
+          "point": "Punjab's teachers' and lecturers' bodies observed a black day on December 2 against cuts to pension, gratuity and leave encashment.",
+          "why": "The basic event and who is protesting.",
+          "alts": [
+            "Teachers in Punjab protested on 2 December against reductions in their pensions and leave benefits.",
+            "The Punjab Teachers Union and lecturers' association held a black day over pension reforms."
+          ],
+          "keyTerms": ["black day"]
+        },
+        {
+          "point": "The maximum share of pension that can be commuted into a lump sum was cut from 50 to 25 percent.",
+          "why": "The most concrete change, with figures.",
+          "alts": [
+            "Retirees can now take only 25% of their pension as a lump sum instead of 50%.",
+            "Pension commutation was halved from 50 percent to 25 percent."
+          ],
+          "keyTerms": ["25"]
+        },
+        {
+          "point": "Family pension for a spouse is now limited to 10 years, and annual increases are tied to half of the relief given to serving staff.",
+          "why": "Shows how benefits for families and pensioners were reduced.",
+          "alts": [
+            "A widow or widower now gets family pension for only 10 years, and pension rises are linked to 50% of the serving employees' relief.",
+            "Spouses receive family pension for a maximum of 10 years under the new rules."
+          ],
+          "keyTerms": ["10 years"]
+        },
+        {
+          "point": "Voluntary retirement now requires 25 years of service and an age of 55, with pension cut by 2 to 10 percent for early retirement.",
+          "why": "Explains how the state is discouraging early exit.",
+          "alts": [
+            "Employees can retire voluntarily only after 25 years of service and at 55, and they face a pension reduction of up to 10%.",
+            "Early retirement now brings a pension cut of 2 to 10 percent depending on age."
+          ],
+          "keyTerms": ["55"]
+        },
+        {
+          "point": "Unions argue the cuts hurt employees already living on low salaries, showing the tension between fiscal reform and fairness to public servants.",
+          "why": "Frames the debate for a balanced essay paragraph.",
+          "alts": [
+            "Union leaders said reducing pensions is unfair when salaries are already too low.",
+            "The protest shows the conflict between controlling the pension bill and protecting workers' welfare."
+          ],
+          "keyTerms": ["salaries"]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "The promise of a pension",
+    "passage": "A pension is more than a monthly payment. For a teacher, a clerk or a nurse who accepted a modest salary for thirty years, it is the second half of a bargain: serve the public now, and the state will look after you in old age. Many public servants turned down better-paid private jobs precisely because of this promise, and they planned their families, homes and savings around it.\n\nYet a promise made without a plan to pay for it becomes a burden on the next generation. In many developing countries the pension bill grows faster than revenue, because people live longer and governments hired generously in the past. Every rupee spent on pensions is a rupee not spent on schools, hospitals or roads, and the young pay for commitments they never made.\n\nThe answer is neither to break faith with those who have already served nor to ignore the arithmetic. Fair reform protects existing retirees, changes the rules gradually for those still working, and builds funded schemes for new recruits, so that each generation saves for its own old age. Above all, it is explained honestly and negotiated openly. A state that changes the rules suddenly loses the trust of its own employees, and a state that never changes them loses the trust of its taxpayers.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 230 words).",
+    "wordLimit": 77,
+    "keyIdeas": [
+      "A pension is part of a bargain: public servants accept modest pay in return for security in old age",
+      "Many planned their lives around this promise and gave up better-paid jobs",
+      "Unfunded pensions grow faster than revenue and take money from schools, hospitals and roads, burdening the young",
+      "Fair reform protects current retirees, changes rules gradually and creates funded schemes for new recruits",
+      "Reform must be honest and negotiated, because sudden changes destroy employees' trust and no change destroys taxpayers' trust"
+    ],
+    "modelTitle": "Pensions: Keeping Faith and Balancing Books",
+    "modelPrecis": "A pension completes a bargain in which public servants accept modest pay for security in old age, often planning their lives around it. However, unfunded pensions outgrow revenue, divert money from schools and hospitals and burden the young. Fair reform should therefore protect current retirees, change rules gradually and create funded schemes for new recruits. It must be openly negotiated, since sudden change betrays employees while inaction betrays taxpayers."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The number of terrorist attacks have fallen in November.",
+        "The number of terrorist attacks has fallen in November.",
+        "A number of terrorist attacks has fallen in November."
+      ],
+      "answerIndex": 1,
+      "explanation": "'The number of' is singular, so it takes 'has'. ('A number of' means 'many' and takes a plural verb, but it does not fit the meaning here.)",
+      "urdu": "The number of واحد ہے اس لیے has آئے گا؛ A number of (بہت سے) کے ساتھ جمع فعل آتا ہے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The minister said the new rules would not ______ the pensions of those who have already ______.",
+      "options": [
+        "effect … retired",
+        "affect … retired",
+        "affect … retiring"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Affect' is the verb meaning to influence or change something. 'Effect' is usually a noun meaning result. 'Have already retired' needs the past participle 'retired'.",
+      "urdu": "Affect فعل ہے (اثر ڈالنا)، Effect عموماً اسم ہے (نتیجہ)۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "Ignoring the pension bill today will only ______ for the next generation. Choose the correct idiom.",
+      "options": [
+        "store up trouble",
+        "bury the hatchet",
+        "break the ice"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Store up trouble' means to act in a way that will cause problems later. 'Bury the hatchet' means to make peace; 'break the ice' means to start a conversation in an awkward situation.",
+      "urdu": "Store up trouble یعنی آگے چل کر مشکل پیدا کرنا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Both leaders agreed ______ the need to stop terrorist groups from using Afghan soil.",
+      "options": [
+        "with",
+        "on",
+        "to"
+      ],
+      "answerIndex": 1,
+      "explanation": "We agree on a matter or a point that both sides accept. We agree with a person, and agree to a proposal or plan.",
+      "urdu": "کسی معاملے پر اتفاق کے لیے agree on، کسی شخص سے متفق ہونے کے لیے agree with آتا ہے۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "Balochistan has ______ lowest health coverage score in ______ country.",
+      "options": [
+        "a … the",
+        "the … a",
+        "the … the"
+      ],
+      "answerIndex": 2,
+      "explanation": "Superlatives such as 'lowest' take 'the'. 'The country' is also definite here because it refers to one known country, Pakistan.",
+      "urdu": "Superlative (lowest) سے پہلے the آتا ہے، اور معلوم ملک کے لیے بھی the۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "joint statement",
+      "pos": "phrase",
+      "meaning": "An official statement agreed and issued by two or more governments together.",
+      "urdu": "مشترکہ اعلامیہ",
+      "storyId": "pakistan-russia-summit",
+      "inNews": "Pakistan and Russia issued a joint statement after the Sharif-Putin meeting.",
+      "useIn": "Current Affairs answer on Pakistan's foreign relations: citing what two states formally agreed.",
+      "example": "The joint statement issued in Moscow shows that Pakistan and Russia share concerns about terrorism from Afghanistan.",
+      "collocations": ["issue a joint statement", "according to the joint statement"]
+    },
+    {
+      "word": "aspirational",
+      "pos": "adjective",
+      "meaning": "Showing a hope or goal rather than something certain or already planned in detail.",
+      "urdu": "خواہش پر مبنی، امنگ والا",
+      "storyId": "pakistan-russia-summit",
+      "inNews": "The $5 billion trade target with Russia was described as aspirational without a payment mechanism.",
+      "useIn": "Essay on foreign policy or trade: questioning big targets.",
+      "example": "Trade targets remain aspirational unless banks can actually move payments between the two countries.",
+      "collocations": ["an aspirational target", "largely aspirational"]
+    },
+    {
+      "word": "refurbish",
+      "pos": "verb",
+      "meaning": "To repair and improve an old building, machine or plant so it works well again.",
+      "urdu": "مرمت کر کے نیا بنانا",
+      "storyId": "pakistan-russia-summit",
+      "inNews": "Pakistan wants to refurbish the steel plant that Russia built in 1974.",
+      "useIn": "Essay on the economy or state enterprises: reviving old industry.",
+      "example": "Instead of building new plants, the state could refurbish idle industrial units and put them back to work.",
+      "collocations": ["refurbish a plant", "fully refurbished"]
+    },
+    {
+      "word": "counterterrorism",
+      "pos": "noun",
+      "meaning": "Actions and policies used to prevent and fight terrorism.",
+      "urdu": "انسدادِ دہشت گردی",
+      "storyId": "pakistan-russia-summit",
+      "inNews": "Pakistan and Russia agreed to strengthen counterterrorism cooperation.",
+      "useIn": "Pakistan Affairs or Current Affairs answer on internal security and regional cooperation.",
+      "example": "Effective counterterrorism needs police reform and intelligence sharing as much as military operations.",
+      "collocations": ["counterterrorism cooperation", "counterterrorism strategy"]
+    },
+    {
+      "word": "upsurge",
+      "pos": "noun",
+      "meaning": "A sudden large increase in something, usually something bad.",
+      "urdu": "اچانک اضافہ",
+      "storyId": "picss-november-attacks",
+      "inNews": "Attacks in Khyber Pakhtunkhwa rose even as the national total fell, part of a 53 percent yearly increase.",
+      "useIn": "Answer on terrorism or security: describing a rising trend.",
+      "example": "The upsurge in attacks in Khyber Pakhtunkhwa shows that the national decline hides a regional problem.",
+      "collocations": ["an upsurge in violence", "a sharp upsurge"]
+    },
+    {
+      "word": "fatalities",
+      "pos": "noun",
+      "meaning": "Deaths caused by an accident, war, violence or disaster.",
+      "urdu": "ہلاکتیں",
+      "storyId": "picss-november-attacks",
+      "inNews": "PICSS counted 4,213 fatalities in terrorism-related violence from January to November.",
+      "useIn": "Any answer that quotes casualty figures: security, disasters, road safety.",
+      "example": "Terrorism-related fatalities have risen sharply this year, according to PICSS data.",
+      "collocations": ["civilian fatalities", "a rise in fatalities"],
+      "confuse": "Use 'fatalities' for deaths only; 'casualties' includes both dead and injured."
+    },
+    {
+      "word": "disparity",
+      "pos": "noun",
+      "meaning": "A large and unfair difference between two or more things or groups.",
+      "urdu": "عدم مساوات، فرق",
+      "storyId": "uhc-health-index",
+      "inNews": "The health coverage index showed a wide disparity between Islamabad (69.5) and Balochistan (45).",
+      "useIn": "Essay on regional inequality, federalism or health: body paragraph with evidence.",
+      "example": "The disparity in health coverage between Islamabad and Balochistan exposes the unequal reach of the state.",
+      "collocations": ["regional disparity", "widening disparity"]
+    },
+    {
+      "word": "primary health care",
+      "pos": "phrase",
+      "meaning": "Basic, first-contact health services close to where people live, such as clinics and health workers.",
+      "urdu": "بنیادی صحت کی سہولیات",
+      "storyId": "uhc-health-index",
+      "inNews": "The health minister said universal coverage needs steady investment in primary health care.",
+      "useIn": "Essay on health or human development: the way-forward section.",
+      "example": "Investing in primary health care is cheaper than treating diseases after they become serious.",
+      "collocations": ["strengthen primary health care", "primary health care facilities"]
+    },
+    {
+      "word": "fiscal burden",
+      "pos": "phrase",
+      "meaning": "A heavy cost that the government must pay from its budget.",
+      "urdu": "مالی بوجھ",
+      "storyId": "punjab-pension-protest",
+      "inNews": "Punjab has reduced pension, gratuity and leave encashment benefits for its employees.",
+      "useIn": "Essay on the economy: explaining why pension reform is debated.",
+      "example": "The growing fiscal burden of pensions leaves less money for schools and hospitals.",
+      "collocations": ["a heavy fiscal burden", "ease the fiscal burden"]
+    },
+    {
+      "word": "grievance",
+      "pos": "noun",
+      "meaning": "A complaint about something that people believe is unfair.",
+      "urdu": "شکایت، رنج",
+      "storyId": "punjab-pension-protest",
+      "inNews": "Teachers in Punjab wore black ribbons to voice their grievance over reduced pensions.",
+      "useIn": "Essay on governance or labour: explaining why protests happen and how to address them.",
+      "example": "Governments should address the grievances of public servants through dialogue rather than sudden decrees.",
+      "collocations": ["address grievances", "a genuine grievance"]
+    }
+  ]
+}
