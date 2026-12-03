@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-03",
+  "brief": [
+    {
+      "id": "hdi-medium-category",
+      "headline": "Pakistan moves back into UNDP's 'medium' human development group, but inequality cuts its score sharply",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-moves-up-two-places-in-undps-hdi-ranking",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Human development",
+      "summary": "UNDP's latest Human Development Report raised Pakistan's HDI score from 0.544 to 0.560, lifting it from the 'low' to the 'medium' category and from 168th to 166th among 193 countries. The HDI combines health, education and income on a scale of 0 to 1. Once inequality is taken into account, however, Pakistan's score falls by 33.9 per cent to 0.370. The report puts 38.3 per cent of Pakistanis in multidimensional poverty. Globally, UNDP warns that progress has slowed to a historic low: the world HDI rose by only 0.001 in 2025, and the 'very high' level may now be reached around 2060 instead of 2030.",
+      "whyItMatters": "HDI figures are standard evidence for essays and answers on poverty, education, health and governance. The gap between the headline score and the inequality-adjusted score is the real story: averages hide who is left behind.",
+      "urduNote": "اقوام متحدہ کی رپورٹ میں پاکستان کا انسانی ترقی کا اسکور 0.544 سے بڑھ کر 0.560 ہو گیا اور وہ 'درمیانے' درجے میں آ گیا، لیکن عدم مساوات کو شامل کرنے پر اسکور 33.9 فیصد کم ہو جاتا ہے۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan's HDI score rose from 0.544 to 0.560, moving it from the low to the medium human development category.",
+          "why": "The headline fact and figures.",
+          "alts": [
+            "UNDP upgraded Pakistan to medium human development after its HDI went up to 0.560 from 0.544.",
+            "Pakistan is now in the medium HDI group with a score of 0.560."
+          ],
+          "keyTerms": [
+            "0.560"
+          ]
+        },
+        {
+          "point": "Pakistan moved up two places, from 168th to 166th, out of 193 countries.",
+          "why": "Ranks are quick, quotable evidence.",
+          "alts": [
+            "Pakistan's HDI rank improved to 166 from 168 among 193 nations.",
+            "Pakistan climbed two places to 166th in the UNDP ranking."
+          ],
+          "keyTerms": [
+            "166"
+          ]
+        },
+        {
+          "point": "Adjusted for inequality, Pakistan's HDI falls by 33.9 per cent to 0.370, showing that gains are unevenly shared.",
+          "why": "Best point for essays on inequality and inclusive growth.",
+          "alts": [
+            "When inequality is counted, the score drops 33.9% to 0.370.",
+            "Inequality cuts Pakistan's HDI by about a third, to 0.370."
+          ],
+          "keyTerms": [
+            "0.370"
+          ]
+        },
+        {
+          "point": "About 38.3 per cent of Pakistan's population lives in multidimensional poverty.",
+          "why": "Poverty is more than income: health, schooling and living standards.",
+          "alts": [
+            "38.3% of Pakistanis are multidimensionally poor, according to the report.",
+            "More than a third of people, 38.3 per cent, face multidimensional poverty."
+          ],
+          "keyTerms": [
+            "38.3"
+          ]
+        },
+        {
+          "point": "Globally, human development has slowed to a historic low, with world HDI rising only 0.001 in 2025, so the very high level may now come around 2060 instead of 2030.",
+          "why": "Useful global context for essays on development and climate pressure.",
+          "alts": [
+            "UNDP says world progress has stalled: the global HDI grew just 0.001 in 2025.",
+            "The world may reach very high human development around 2060, not 2030, because progress has slowed."
+          ],
+          "keyTerms": [
+            "2060"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lahore-smog-aqi",
+      "headline": "Lahore tops world's most polluted major cities as AQI crosses 500",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048515/lahores-aqi-crosses-500-as-provincial-capital-tops-list-of-most-polluted-major-cities-worldwide",
+      "syllabus": "Essay theme",
+      "topic": "Environment",
+      "summary": "On 2 December, Lahore ranked as the most polluted major city in the world on IQAir's real-time list, with an AQI of 552, ahead of Kabul and Delhi. Some stations in the city recorded far worse, and Gujranwala, Muzaffargarh and Kasur also crossed 500. The Pakistan Air Quality Initiative (PAQI) said Punjab cities held the top seven places for average PM2.5 in November. It noted that calm winter air traps pollution near the ground, but warned against blaming the weather alone. PAQI called for steady action on pollution sources, backed by emissions data, clear targets, assigned responsibilities and dedicated funding.",
+      "whyItMatters": "Smog is a yearly public health emergency and a strong example for essays on climate, governance and urban planning. The key argument: seasonal bans treat symptoms, while lasting results need source controls, data and accountability.",
+      "urduNote": "2 دسمبر کو لاہور 552 کے اے کیو آئی کے ساتھ دنیا کا سب سے آلودہ بڑا شہر رہا۔ ماہرین کے مطابق صرف موسم کو الزام دینا درست نہیں، آلودگی کے ذرائع پر مستقل قابو ضروری ہے۔",
+      "modelPoints": [
+        {
+          "point": "Lahore topped IQAir's list of the most polluted major cities with an AQI of 552, ahead of Kabul and Delhi.",
+          "why": "The headline fact with a number.",
+          "alts": [
+            "Lahore's AQI reached 552, making it the world's most polluted major city on IQAir's ranking.",
+            "On 2 December Lahore was first in the world for air pollution, with AQI 552."
+          ],
+          "keyTerms": [
+            "552"
+          ]
+        },
+        {
+          "point": "Several other Punjab cities, including Gujranwala, Muzaffargarh and Kasur, also recorded AQI above 500.",
+          "why": "Shows smog is a provincial problem, not only Lahore's.",
+          "alts": [
+            "Smog was not limited to Lahore: Gujranwala, Muzaffargarh and Kasur also crossed 500.",
+            "Many Punjab cities such as Gujranwala and Kasur had hazardous air above 500 AQI."
+          ],
+          "keyTerms": [
+            "Gujranwala"
+          ]
+        },
+        {
+          "point": "PAQI found that Punjab cities held the top seven places for average PM2.5 pollution in November.",
+          "why": "A monthly pattern, stronger evidence than a single day's reading.",
+          "alts": [
+            "In November the seven most polluted cities by PM2.5 were all in Punjab, says PAQI.",
+            "According to the Pakistan Air Quality Initiative, Punjab had the seven worst cities for PM2.5 last month."
+          ],
+          "keyTerms": [
+            "seven"
+          ]
+        },
+        {
+          "point": "Weak winter winds trap pollutants near the ground, but experts warn the crisis cannot be blamed on weather alone.",
+          "why": "Separates the trigger (weather) from the cause (emissions).",
+          "alts": [
+            "Winter weather traps smog, yet PAQI says weather is not the only cause.",
+            "Cold, still air holds pollution low, but the real problem is the sources of emissions, not just the weather."
+          ]
+        },
+        {
+          "point": "PAQI called for sustained source controls based on emissions data, with clear targets, responsibilities and dedicated funding.",
+          "why": "Ready-made policy recommendations for an essay conclusion.",
+          "alts": [
+            "Experts want long-term action on pollution sources, backed by data, targets, clear duties and funds.",
+            "The solution suggested is steady source control with emission inventories, set targets and proper funding."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imf-trade-liberalisation",
+      "headline": "IMF and big business clash over cutting import tariffs",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048496/imf-industry-clash-over-trade-liberalisation",
+      "syllabus": "Current Affairs",
+      "topic": "Economy",
+      "summary": "At a Pakistan Business Council forum in Islamabad, IMF resident representative Dr Mahir Binici argued that Pakistan needs lower tariffs and genuine competition to raise productivity. He cited Vietnam, which cut its average tariff on manufactured goods from almost 20 per cent to 2 per cent. Lucky Group chairman Muhammad Ali Tabba disagreed, warning that cutting tariffs to 5 per cent or zero would collapse local manufacturing, which already faces costs about 10 per cent higher than in India, China and Vietnam. Binici said investors need a predictable, rule-based system with credible dispute resolution. PBC chairman Ziad Bashir warned that Pakistan cannot rely on remittances forever to pay for imports.",
+      "whyItMatters": "Free trade versus protection is a classic economics and essay debate. This story gives both sides in Pakistan's own context: efficiency and investment on one side, jobs and high energy costs on the other.",
+      "urduNote": "آئی ایم ایف کا کہنا ہے کہ درآمدی محصولات کم کر کے مقابلہ بڑھایا جائے، جبکہ صنعت کاروں کے مطابق مہنگی بجلی اور زیادہ لاگت کے باعث ٹیرف کم کرنے سے مقامی صنعت تباہ ہو جائے گی۔",
+      "modelPoints": [
+        {
+          "point": "The IMF's resident representative, Dr Mahir Binici, said Pakistan needs trade liberalisation and genuine competition to raise productivity.",
+          "why": "States the IMF's position.",
+          "alts": [
+            "The IMF wants Pakistan to cut tariffs and open trade so that firms become more productive.",
+            "Mahir Binici of the IMF called for more competition and lower trade barriers in Pakistan."
+          ],
+          "keyTerms": [
+            "Binici"
+          ]
+        },
+        {
+          "point": "He cited Vietnam, which cut its average tariff on manufactured goods from almost 20 per cent to 2 per cent.",
+          "why": "A concrete comparison example for answers.",
+          "alts": [
+            "Vietnam reduced its tariffs on manufactured products from about 20% to 2%.",
+            "The IMF gave Vietnam as an example: tariffs fell from nearly 20 per cent to just 2 per cent."
+          ],
+          "keyTerms": [
+            "Vietnam"
+          ]
+        },
+        {
+          "point": "Industry leaders such as Muhammad Ali Tabba warned that cutting tariffs to 5 per cent or zero would collapse local manufacturing.",
+          "why": "The other side of the debate.",
+          "alts": [
+            "Business leaders said lowering tariffs to zero or 5% would destroy Pakistan's manufacturing sector.",
+            "Lucky Group's chairman Tabba argued that tariff cuts would hurt local industry badly."
+          ],
+          "keyTerms": [
+            "manufactur"
+          ]
+        },
+        {
+          "point": "Manufacturers say high energy and other costs leave them about 10 per cent less competitive than rivals in India, China and Vietnam.",
+          "why": "Explains why industry resists: the cost of doing business.",
+          "alts": [
+            "Pakistani industry faces roughly 10% higher costs than competitors in India, China and Vietnam, mainly because of energy.",
+            "High electricity and business costs put Pakistani factories at a disadvantage of around 10 per cent."
+          ],
+          "keyTerms": [
+            "10"
+          ]
+        },
+        {
+          "point": "The IMF said investors need a predictable, rule-based system with credible dispute resolution to bring in more FDI.",
+          "why": "Governance link: policy stability attracts investment.",
+          "alts": [
+            "To attract foreign investment Pakistan needs stable, predictable rules and fair settlement of disputes.",
+            "Binici said FDI will come only with consistent rules and a credible way to resolve disputes."
+          ],
+          "keyTerms": [
+            "predictable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qau-funding-crisis",
+      "headline": "Quaid-i-Azam University warns it may not be able to pay December salaries",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048425/cash-starved-qauid-i-azam-university-may-not-be-able-to-pay-salaries-next-month",
+      "syllabus": "Essay theme",
+      "topic": "Education",
+      "summary": "Quaid-i-Azam University (QAU) in Islamabad paid its November salaries without house rent and medical allowances, and gave pensioners only half their pension. Staff associations say the university has no money for December salaries. Faculty have asked HEC chairman Dr Niaz Ahmad Akhtar and the education ministry to step in. A faculty member said that even after a bailout of Rs2 billion in recent years, about Rs700 million in liabilities remain unpaid. Acting vice chancellor Dr Zafar Nawaz Jaspal said the university has cut utility bills and increased admissions, but only a higher recurring grant from the government would be a permanent solution.",
+      "whyItMatters": "Higher education funding is a frequent essay and Pakistan Affairs theme. One of the country's top public universities struggling to pay staff shows how short-term bailouts fail without stable, adequate funding.",
+      "urduNote": "قائداعظم یونیورسٹی شدید مالی بحران کا شکار ہے؛ نومبر میں تنخواہیں الاؤنسز کے بغیر اور پنشن آدھی دی گئی، اور دسمبر کی تنخواہوں کے لیے فنڈز موجود نہیں۔",
+      "modelPoints": [
+        {
+          "point": "QAU paid November salaries without house rent and medical allowances, and pensioners received only half their pension.",
+          "why": "Shows how the crisis is already hurting staff.",
+          "alts": [
+            "Quaid-i-Azam University gave only basic salaries in November and half pensions to retirees.",
+            "Staff did not get house rent or medical bills in November, and pensions were cut in half."
+          ],
+          "keyTerms": [
+            "half"
+          ]
+        },
+        {
+          "point": "Staff associations say the university has no funds to pay December salaries.",
+          "why": "The immediate risk.",
+          "alts": [
+            "QAU may not be able to pay its employees in December.",
+            "There is no money for next month's salaries at QAU, employees say."
+          ],
+          "keyTerms": [
+            "December"
+          ]
+        },
+        {
+          "point": "Despite a Rs2 billion bailout in recent years, about Rs700 million in liabilities are still unpaid.",
+          "why": "Shows bailouts are a temporary fix for a chronic problem.",
+          "alts": [
+            "Even after Rs2 billion in bailout money, QAU still owes around Rs700 million.",
+            "Liabilities of Rs700 million remain pending although the university received a Rs2bn package."
+          ],
+          "keyTerms": [
+            "700"
+          ]
+        },
+        {
+          "point": "The acting VC says cost cuts and more admissions have not been enough; a higher recurring grant is the only permanent solution.",
+          "why": "Links the problem to public funding policy.",
+          "alts": [
+            "The vice chancellor says only an increase in the government's recurring grant can solve the problem for good.",
+            "Cutting utility bills and admitting more students helped, but QAU needs a bigger regular grant."
+          ],
+          "keyTerms": [
+            "grant"
+          ]
+        },
+        {
+          "point": "Faculty have asked the HEC chairman and the Ministry of Education to intervene.",
+          "why": "Names the responsible institutions for a governance answer.",
+          "alts": [
+            "Teachers appealed to the HEC and the education ministry to solve the funding crisis.",
+            "QAU faculty want the Higher Education Commission and the ministry to step in."
+          ],
+          "keyTerms": [
+            "HEC"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Open trade or protection?",
+    "passage": "Few debates in economics are as old as the one between open trade and protection. Supporters of open trade argue that when a country lowers its tariffs, its firms must compete with the best in the world. Competition forces them to cut waste, adopt new technology and improve quality, while consumers enjoy cheaper and better goods. Countries that opened their markets steadily, they point out, have often grown faster than those that sheltered their industries for decades.\n\nCritics reply that the timing and conditions of opening matter as much as the principle. A factory that pays more for electricity, borrows at high interest rates and waits weeks at a congested port cannot compete fairly with rivals who enjoy cheap power and efficient logistics. If such a factory is suddenly exposed to imports, it may close, and the jobs and skills it supported may be lost for good.\n\nThe sensible path lies between these positions. Protection should be temporary, linked to clear targets, and gradually reduced so that firms know they must become efficient. At the same time, the state must fix the costs it controls: energy, taxation, infrastructure and policy stability. Openness without these reforms invites deindustrialisation, while protection without a deadline breeds lazy, uncompetitive firms. Trade policy works only when it is part of a wider plan for productivity.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 220 words).",
+    "wordLimit": 73,
+    "keyIdeas": [
+      "Open trade forces firms to compete, improving efficiency, technology and quality, and benefits consumers",
+      "Countries that opened steadily have often grown faster than those that protected industry for long",
+      "Opening must suit conditions: firms burdened by high energy, interest and logistics costs cannot compete fairly and may close, losing jobs and skills",
+      "Protection should be temporary, target-linked and gradually reduced",
+      "The state must cut the costs it controls; trade policy succeeds only within a wider productivity plan"
+    ],
+    "modelTitle": "Trade Policy: Between Openness and Protection",
+    "modelPrecis": "Open trade compels firms to compete, raising efficiency and quality and benefiting consumers; steadily opened economies have often grown faster. Yet timing matters: firms burdened by costly energy, credit and logistics may collapse under sudden imports, destroying jobs and skills. The answer is temporary, target-linked protection that is gradually withdrawn, while the state reduces energy, tax and infrastructure costs. Trade policy succeeds only as part of a wider productivity plan."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Neither the IMF nor the business leaders was ready to change their view.",
+        "Neither the IMF nor the business leaders were ready to change their view.",
+        "Neither the IMF or the business leaders were ready to change their view."
+      ],
+      "answerIndex": 1,
+      "explanation": "With 'neither … nor', the verb agrees with the nearer subject. 'Business leaders' is plural, so 'were' is correct. 'Neither' pairs with 'nor', not 'or'.",
+      "urdu": "Neither … nor میں فعل قریب والے فاعل کے مطابق آتا ہے؛ یہاں leaders جمع ہے اس لیے were۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The smog crisis cannot be solved by one department alone; it needs the ______ of all provinces, and the ______ of the problem keeps growing.",
+      "options": [
+        "co-operation … magnitude",
+        "corporation … magnitude",
+        "co-operation … magnificence"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Co-operation' means working together; 'corporation' is a company or body. 'Magnitude' means size or scale; 'magnificence' means grandeur.",
+      "urdu": "Co-operation = تعاون، Corporation = کمپنی/ادارہ؛ Magnitude = حجم/شدت۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "Paying salaries through one-time bailouts only ______; the university needs a permanent solution.",
+      "options": [
+        "papers over the cracks",
+        "breaks the ice",
+        "burns the midnight oil"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Paper over the cracks' means hiding a problem for a while without solving it. 'Break the ice' means start a conversation; 'burn the midnight oil' means work late.",
+      "urdu": "Paper over the cracks = مسئلہ حل کیے بغیر وقتی طور پر چھپا دینا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Pakistan's progress depends ______ how fairly its gains are shared.",
+      "options": [
+        "upon",
+        "from",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "The verb 'depend' always takes 'on' or 'upon'. 'Depend from' and 'depend at' are wrong.",
+      "urdu": "Depend کے بعد ہمیشہ on یا upon آتا ہے۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "Lahore was ______ most polluted major city in the world on 2 December.",
+      "options": [
+        "a",
+        "the",
+        "no article"
+      ],
+      "answerIndex": 1,
+      "explanation": "A superlative such as 'most polluted' takes the definite article 'the'.",
+      "urdu": "Superlative (سب سے زیادہ) کے ساتھ the آتا ہے۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "tariff",
+      "pos": "noun",
+      "meaning": "A tax that a government charges on goods coming into the country.",
+      "urdu": "درآمدی محصول",
+      "storyId": "imf-trade-liberalisation",
+      "inNews": "Industry warned that cutting tariffs to 5 per cent or zero would hurt local factories.",
+      "useIn": "Economics or Current Affairs answer on trade policy and the IMF.",
+      "example": "High tariffs may protect local industry, but they also raise prices for consumers.",
+      "collocations": [
+        "cut tariffs",
+        "import tariff",
+        "tariff rationalisation"
+      ]
+    },
+    {
+      "word": "liberalisation",
+      "pos": "noun",
+      "meaning": "Removing government limits and barriers so that trade or markets become more open.",
+      "urdu": "آزادانہ تجارت کی پالیسی، پابندیوں میں نرمی",
+      "storyId": "imf-trade-liberalisation",
+      "inNews": "The IMF called for trade liberalisation to bring genuine competition.",
+      "useIn": "Essay on globalisation or the economy: body paragraph on reform.",
+      "example": "Trade liberalisation succeeds only when local firms are given time and support to become competitive.",
+      "collocations": [
+        "trade liberalisation",
+        "economic liberalisation",
+        "gradual liberalisation"
+      ],
+      "confuse": "British spelling is 'liberalisation'; American is 'liberalization'. Use one style throughout your paper."
+    },
+    {
+      "word": "predictable",
+      "pos": "adjective",
+      "meaning": "Able to be known in advance; not changing suddenly.",
+      "urdu": "قابلِ پیش گوئی، مستحکم",
+      "storyId": "imf-trade-liberalisation",
+      "inNews": "The IMF said investors need a predictable, rule-based system.",
+      "useIn": "Essay on governance or investment: arguing for policy stability.",
+      "example": "Foreign investors prefer a predictable policy environment to short-term incentives.",
+      "collocations": [
+        "predictable policies",
+        "a predictable environment",
+        "highly predictable"
+      ]
+    },
+    {
+      "word": "stall",
+      "pos": "verb",
+      "meaning": "To stop making progress.",
+      "urdu": "رک جانا، جمود کا شکار ہونا",
+      "storyId": "hdi-medium-category",
+      "inNews": "UNDP warned that global human development is stalling at a historic low.",
+      "useIn": "Essay on development or climate: describing slowing progress.",
+      "example": "Human development has stalled in many countries as debt and climate pressures grow.",
+      "collocations": [
+        "progress stalls",
+        "stalled reforms",
+        "talks stalled"
+      ]
+    },
+    {
+      "word": "multidimensional poverty",
+      "pos": "phrase",
+      "meaning": "Poverty measured not only by income but also by lack of health, education and a decent standard of living.",
+      "urdu": "کثیر جہتی غربت",
+      "storyId": "hdi-medium-category",
+      "inNews": "The report says 38.3 per cent of Pakistanis live in multidimensional poverty.",
+      "useIn": "Essay on poverty or social justice: defining poverty beyond income.",
+      "example": "Multidimensional poverty shows that a family may earn some income yet still lack schooling and clean water.",
+      "collocations": [
+        "reduce multidimensional poverty",
+        "live in multidimensional poverty",
+        "multidimensional poverty index"
+      ]
+    },
+    {
+      "word": "stewardship",
+      "pos": "noun",
+      "meaning": "Responsible care and management of something valuable, such as the environment.",
+      "urdu": "نگہداشت، ذمہ دارانہ انتظام",
+      "storyId": "hdi-medium-category",
+      "inNews": "UNDP's country head said development and environmental stewardship cannot be separate agendas.",
+      "useIn": "Essay on climate change or Islam and environment: conclusion.",
+      "example": "Environmental stewardship must become part of every development plan, not an afterthought.",
+      "collocations": [
+        "environmental stewardship",
+        "responsible stewardship",
+        "stewardship of resources"
+      ]
+    },
+    {
+      "word": "hazardous",
+      "pos": "adjective",
+      "meaning": "Dangerous, especially to health or safety.",
+      "urdu": "مضر، خطرناک",
+      "storyId": "lahore-smog-aqi",
+      "inNews": "Lahore's air quality stayed in the hazardous category with an AQI above 500.",
+      "useIn": "Essay on environment or public health: describing the scale of smog.",
+      "example": "Hazardous air in Punjab's cities forces schools to close and fills hospitals every winter.",
+      "collocations": [
+        "hazardous levels",
+        "hazardous air",
+        "hazardous waste"
+      ],
+      "confuse": "'Hazardous' (dangerous) is not 'haphazard' (careless, without order)."
+    },
+    {
+      "word": "mitigation",
+      "pos": "noun",
+      "meaning": "Action taken to reduce how serious or harmful something is.",
+      "urdu": "تخفیف، شدت میں کمی",
+      "storyId": "lahore-smog-aqi",
+      "inNews": "Punjab's chief minister mentioned a 10-year Smog Mitigation Plan.",
+      "useIn": "Essay on climate change: policy section on mitigation and adaptation.",
+      "example": "Smog mitigation requires cleaner fuel, fewer crop fires and stronger enforcement, not seasonal bans.",
+      "collocations": [
+        "climate mitigation",
+        "mitigation measures",
+        "mitigation plan"
+      ],
+      "confuse": "Do not confuse 'mitigate' (reduce harm) with 'militate' (act against)."
+    },
+    {
+      "word": "recurring grant",
+      "pos": "phrase",
+      "meaning": "Money given regularly, usually every year, to cover running costs such as salaries.",
+      "urdu": "سالانہ جاری گرانٹ",
+      "storyId": "qau-funding-crisis",
+      "inNews": "QAU's acting VC said only a higher recurring grant would permanently fix its finances.",
+      "useIn": "Essay on higher education: arguing for stable public funding.",
+      "example": "Public universities need an adequate recurring grant rather than occasional bailouts.",
+      "collocations": [
+        "increase the recurring grant",
+        "annual recurring grant",
+        "recurring expenditure"
+      ]
+    },
+    {
+      "word": "chronic",
+      "pos": "adjective",
+      "meaning": "Lasting for a long time or happening again and again.",
+      "urdu": "دائمی، پرانا (مسئلہ)",
+      "storyId": "qau-funding-crisis",
+      "inNews": "A faculty member called QAU's funding shortage a chronic issue.",
+      "useIn": "Any essay on Pakistan's structural problems: describing long-running issues.",
+      "example": "Chronic underfunding has weakened research and teaching at many public universities.",
+      "collocations": [
+        "chronic shortage",
+        "chronic problem",
+        "chronic underfunding"
+      ]
+    }
+  ]
+}
