@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-04",
+  "brief": [
+    {
+      "id": "trade-deficit-july-nov",
+      "headline": "Trade deficit widens 22 per cent to $18.9bn in the first five months of the fiscal year",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048689/trade-gap-swells-22pc-in-july-nov",
+      "syllabus": "Current Affairs",
+      "topic": "Economy",
+      "summary": "Figures from the Pakistan Bureau of Statistics show that the trade deficit grew by 22.14 per cent to $18.92 billion in July to November of 2026-27, compared with $15.49 billion a year earlier. Imports rose 17.13 per cent to $33.32 billion, while exports grew more slowly, by 11.17 per cent, to $14.31 billion. November alone was worse: the monthly gap jumped 44.56 per cent to $4.17 billion from $2.88 billion, as imports climbed to $6.99 billion and exports reached $2.83 billion. Because imports are growing faster than exports from a much bigger base, the gap keeps widening even when exports improve.",
+      "whyItMatters": "A widening trade gap puts pressure on foreign exchange reserves and the rupee, and is the classic trigger for Pakistan's boom-and-bust cycle. It is core evidence for essays on economic self-reliance, exports and the balance of payments.",
+      "urduNote": "جولائی تا نومبر تجارتی خسارہ 22 فیصد بڑھ کر 18.92 ارب ڈالر ہو گیا۔ درآمدات 17 فیصد جبکہ برآمدات صرف 11 فیصد بڑھیں، اس لیے خسارہ بڑھتا جا رہا ہے۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan's trade deficit rose 22.14 per cent to $18.92 billion in July-November of FY27, up from $15.49 billion a year earlier.",
+          "why": "The headline figure, from official PBS data.",
+          "alts": [
+            "The trade gap widened by about 22% to nearly $19 billion in the first five months of the fiscal year.",
+            "In five months the trade deficit grew to $18.92bn from $15.49bn last year."
+          ],
+          "keyTerms": ["18.92"]
+        },
+        {
+          "point": "Imports grew 17.13 per cent to $33.32 billion, faster than exports.",
+          "why": "Explains the main driver of the gap.",
+          "alts": [
+            "The import bill rose by about 17% to $33.32bn in July-November.",
+            "Imports climbed to $33.3 billion, growing faster than exports."
+          ],
+          "keyTerms": ["33.32"]
+        },
+        {
+          "point": "Exports rose 11.17 per cent to $14.31 billion, but this was not enough to keep pace with imports.",
+          "why": "Shows exports are improving, just not fast enough.",
+          "alts": [
+            "Exports increased by about 11% to $14.31bn, slower than imports.",
+            "Merchandise exports reached $14.31 billion, up 11.17 per cent."
+          ],
+          "keyTerms": ["14.31"]
+        },
+        {
+          "point": "In November alone, the deficit jumped 44.56 per cent to $4.17 billion from $2.88 billion.",
+          "why": "Monthly data show the pressure is getting worse, not easing.",
+          "alts": [
+            "The November trade gap grew by about 45% to $4.17bn.",
+            "November's deficit was $4.17 billion, compared with $2.88 billion a year ago."
+          ],
+          "keyTerms": ["4.17"]
+        },
+        {
+          "point": "Because imports are much larger than exports, even faster export growth in percentage terms cannot close the gap without structural reform.",
+          "why": "The analytical point examiners reward: the base effect behind Pakistan's trade gap.",
+          "alts": [
+            "Pakistan imports more than twice what it exports, so the gap widens even when exports grow.",
+            "Without a big rise in exports, the large import base keeps the trade deficit growing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "punjab-local-polls",
+      "headline": "ECP fixes 7 February for the first phase of Punjab's local government elections",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2048550/polling-for-first-phase-of-punjab-local-govt-elections-to-be-held-on-feb-7",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Governance",
+      "summary": "The Election Commission of Pakistan has announced that the first phase of local government elections in Punjab will be held on 7 February 2027. Polling will cover 21 districts, including Lahore, Rawalpindi, Sialkot and Bahawalpur, and 3,161 union councils. The ECP cited Article 140-A of the Constitution and the Punjab Local Government Act, 2025. Nomination papers will be filed from 14 to 18 December, and results will be declared from 8 to 10 February. Until results are out, the ECP has barred the announcement of development schemes, the use of state resources to influence voters, and transfers or postings of officials without its approval.",
+      "whyItMatters": "Local government is the level of the state that citizens meet every day, yet Pakistan's provinces have often delayed these polls. Article 140-A, devolution and grassroots democracy are regular CSS themes in Pakistan Affairs and governance essays.",
+      "urduNote": "الیکشن کمیشن نے پنجاب میں بلدیاتی انتخابات کے پہلے مرحلے کے لیے 7 فروری 2027 کی تاریخ مقرر کی ہے، جس میں 21 اضلاع اور 3161 یونین کونسلیں شامل ہیں۔",
+      "modelPoints": [
+        {
+          "point": "The ECP will hold the first phase of Punjab's local government elections on 7 February 2027.",
+          "why": "The core fact: date and body responsible.",
+          "alts": [
+            "Punjab's local body polls, phase one, are scheduled for February 7, 2027.",
+            "The Election Commission announced 7 Feb as polling day for Punjab local elections."
+          ],
+          "keyTerms": ["February"]
+        },
+        {
+          "point": "The first phase covers 21 districts, including Lahore and Rawalpindi, and 3,161 union councils.",
+          "why": "Shows the scale of the exercise.",
+          "alts": [
+            "Polling will take place in 21 districts and 3161 union councils.",
+            "Phase one includes 21 Punjab districts such as Lahore, with 3,161 UCs."
+          ],
+          "keyTerms": ["21"]
+        },
+        {
+          "point": "The polls are held under Article 140-A of the Constitution, which requires provinces to set up elected local governments.",
+          "why": "The constitutional basis, useful in any devolution answer.",
+          "alts": [
+            "Article 140-A obliges provinces to establish a local government system.",
+            "The ECP based the schedule on Article 140-A and the Punjab Local Government Act, 2025."
+          ],
+          "keyTerms": ["140-A"]
+        },
+        {
+          "point": "Until results are announced, the ECP has banned new development schemes, the use of state resources and transfers or postings of officials without its approval.",
+          "why": "Shows how electoral rules try to keep incumbents from gaining an unfair advantage.",
+          "alts": [
+            "Officials cannot announce development projects or use government resources to sway voters before results.",
+            "The ECP stopped transfers and postings without its permission during the election period."
+          ],
+          "keyTerms": ["development"]
+        },
+        {
+          "point": "Nominations will be filed from 14 to 18 December, and results will be declared from 8 to 10 February.",
+          "why": "The timeline shows the process is already under way.",
+          "alts": [
+            "Candidates can submit nomination papers between December 14 and 18.",
+            "Results of the first phase will come out between 8 and 10 February."
+          ],
+          "keyTerms": ["nomination"]
+        }
+      ]
+    },
+    {
+      "id": "fbr-ai-wealthy",
+      "headline": "FBR uses AI to send notices to 1,000 wealthy taxpayers",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2643583/fbr-uses-ai-to-target-the-wealthy",
+      "syllabus": "Current Affairs",
+      "topic": "Taxation and technology",
+      "summary": "FBR Chairman Rashid Langrial said the tax authority is using artificial intelligence to send income tax notices to 1,000 high-net-worth individuals, who have two months to revise their returns. The FBR also plans to monitor 16 more sectors virtually from next month, adding to four already watched: sugar, cement, fertiliser and tobacco. The aim is to narrow a sales tax gap estimated at about Rs3.5 trillion. Officials said Rs1.3 trillion of the Rs3.8 trillion in extra revenue raised over two years came from enforcement. Customs will also begin faceless import clearance next month and has hired 280 evaluators from the market.",
+      "whyItMatters": "Pakistan's tax base is narrow and the salaried class carries much of the burden. Using data and AI to reach under-taxed wealth is a strong example for essays on taxation, governance reform and technology in the public sector.",
+      "urduNote": "ایف بی آر مصنوعی ذہانت کی مدد سے 1000 امیر افراد کو نوٹس بھیج رہا ہے کہ وہ دو ماہ میں اپنے ٹیکس گوشوارے درست کریں۔ اگلے ماہ سے مزید 16 شعبوں کی ڈیجیٹل نگرانی ہو گی۔",
+      "modelPoints": [
+        {
+          "point": "The FBR is using AI to send income tax notices to 1,000 high-net-worth individuals, asking them to revise their returns within two months.",
+          "why": "The headline fact: technology aimed at under-taxed wealth.",
+          "alts": [
+            "Using artificial intelligence, the FBR has identified 1,000 rich taxpayers and told them to correct their returns in two months.",
+            "AI-based notices have gone to 1000 wealthy individuals to revise tax returns."
+          ],
+          "keyTerms": ["1,000"]
+        },
+        {
+          "point": "Sixteen more sectors will be monitored virtually from next month, adding to sugar, cement, fertiliser and tobacco.",
+          "why": "Shows digital monitoring is expanding across the economy.",
+          "alts": [
+            "The FBR plans digital monitoring of 16 additional sectors from next month.",
+            "Four sectors such as sugar and cement are already monitored; 16 more will be added."
+          ],
+          "keyTerms": ["16"]
+        },
+        {
+          "point": "The goal is to narrow a sales tax gap estimated at about Rs3.5 trillion.",
+          "why": "Shows the scale of tax that goes uncollected.",
+          "alts": [
+            "Pakistan loses around Rs3.5tr in uncollected sales tax, which the FBR wants to reduce.",
+            "The sales tax gap is roughly Rs3.5 trillion."
+          ],
+          "keyTerms": ["3.5"]
+        },
+        {
+          "point": "Of Rs3.8 trillion in additional revenue raised over two years, Rs1.3 trillion came from enforcement.",
+          "why": "Evidence that enforcement, not only new taxes, can raise revenue.",
+          "alts": [
+            "Enforcement brought in Rs1.3tr out of the Rs3.8tr of extra revenue in two years.",
+            "About a third of the new revenue in the last two years, Rs1.3 trillion, came from better enforcement."
+          ],
+          "keyTerms": ["1.3"]
+        },
+        {
+          "point": "Customs will start faceless import clearance next month and has hired 280 evaluators from the market.",
+          "why": "Reducing face-to-face contact is a standard anti-corruption reform.",
+          "alts": [
+            "Faceless clearance of imports begins next month, with 280 new evaluators.",
+            "Customs is moving to faceless assessment to cut human discretion in clearing imports."
+          ],
+          "keyTerms": ["280"]
+        }
+      ]
+    },
+    {
+      "id": "fcc-workplace-harassment",
+      "headline": "Federal Constitutional Court rules workplace harassment need not be sexual",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2643597/workplace-harassment-not-just-sexual-fcc",
+      "syllabus": "Essay theme",
+      "topic": "Gender and law",
+      "summary": "A three-judge bench of the Federal Constitutional Court, headed by Justice Aamir Farooq, has ruled that workplace harassment is not limited to physical advances or sexual propositions. In a 14-page judgment, the court said that discrimination based on gender can count as actionable harassment even when the conduct itself is not sexual. The bench rejected an appeal filed by PASSCO, the state-owned Pakistan Agricultural Storage and Services Corporation. The ruling follows criticism of an earlier judgment in September, which lawyers had called restrictive. Legal experts welcomed the new decision as protection for workers facing gender-based hostility.",
+      "whyItMatters": "Women's safety at work affects whether they join and stay in the workforce. This ruling widens what counts as harassment, a useful example for essays on gender equality, women's economic participation and the role of courts in protecting rights.",
+      "urduNote": "وفاقی آئینی عدالت نے فیصلہ دیا ہے کہ کام کی جگہ پر ہراسانی صرف جنسی نوعیت کی نہیں ہوتی؛ صنف کی بنیاد پر امتیازی سلوک بھی ہراسانی شمار ہو سکتا ہے۔",
+      "modelPoints": [
+        {
+          "point": "A three-judge FCC bench headed by Justice Aamir Farooq ruled that workplace harassment is not limited to physical advances or sexual propositions.",
+          "why": "The core legal holding.",
+          "alts": [
+            "The Federal Constitutional Court said harassment at work is not only sexual advances.",
+            "Justice Aamir Farooq's bench held that harassment can go beyond sexual conduct."
+          ],
+          "keyTerms": ["Constitutional"]
+        },
+        {
+          "point": "Gender-based discrimination can be actionable harassment even when the conduct is not sexual.",
+          "why": "The new principle that widens protection for workers.",
+          "alts": [
+            "Treating someone badly because of their gender can count as harassment, even without sexual behaviour.",
+            "Non-sexual hostility based on gender can now be treated as harassment."
+          ],
+          "keyTerms": ["discrimination"]
+        },
+        {
+          "point": "In a 14-page judgment, the court rejected an appeal by the state-owned PASSCO.",
+          "why": "Specific detail showing the ruling went against a public employer.",
+          "alts": [
+            "The FCC dismissed PASSCO's appeal in a 14-page decision.",
+            "The Pakistan Agricultural Storage and Services Corporation lost its appeal."
+          ],
+          "keyTerms": ["PASSCO"]
+        },
+        {
+          "point": "The ruling follows an earlier September judgment that lawyers criticised as too restrictive.",
+          "why": "Shows how courts refine the law and respond to legal debate.",
+          "alts": [
+            "A September judgment had taken a narrow view of harassment and was criticised by lawyers.",
+            "The new decision moves away from an earlier, more restrictive reading of harassment."
+          ],
+          "keyTerms": ["September"]
+        },
+        {
+          "point": "A broader definition of harassment can make workplaces safer and help women stay in the workforce.",
+          "why": "Links the ruling to the essay theme of women's economic participation.",
+          "alts": [
+            "Wider protection against harassment can encourage more women to work.",
+            "Safer workplaces are essential for raising women's participation in the economy."
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Democracy begins in the street",
+    "passage": "Democracy is often judged by what happens in parliament, but most citizens never meet a legislator. They meet the state in the street outside their homes: in a blocked drain, an unlit road, a school without teachers or a clinic without medicines. These are local problems, and they are best solved by people who live close to them and can be held to account by their neighbours. This is the simple case for elected local government.\n\nWhen local councils are strong, citizens learn the habits of democracy at the level where its results are visible. A councillor who fails to repair a road cannot hide behind distance; the people who use it every day can confront that councillor directly. Local bodies also train a new generation of political workers, who may later serve in provincial and national assemblies with real experience of public service.\n\nYet in many countries, local governments are created reluctantly and dissolved easily. Provincial leaders fear losing control over funds and patronage, so elections are delayed and councils are given duties without money. Such bodies disappoint citizens and seem to prove that devolution does not work. The lesson is clear: local democracy needs regular elections, a guaranteed share of resources and protection from arbitrary dissolution. Without these, it remains a promise on paper rather than a service in the street.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 225 words).",
+    "wordLimit": 75,
+    "keyIdeas": [
+      "Citizens experience the state mainly through local services, not parliament",
+      "Local problems are best solved by nearby, accountable representatives",
+      "Strong councils teach democratic habits, ensure visible accountability and train future politicians",
+      "Provincial leaders delay elections and starve councils of funds to keep control and patronage",
+      "Local democracy needs regular elections, assured resources and protection from arbitrary dissolution"
+    ],
+    "modelTitle": "Local Government: Democracy Where People Live",
+    "modelPrecis": "Citizens experience the state not in parliament but through local services, which nearby, accountable representatives manage best. Strong councils teach democratic habits, make accountability visible and train future legislators. Yet provincial leaders, fearing loss of funds and patronage, often delay elections and give councils duties without money, making devolution appear to fail. Local democracy therefore needs regular elections, guaranteed resources and protection from arbitrary dissolution; otherwise it remains merely a promise."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The number of tax notices sent to wealthy individuals have increased this year.",
+        "The number of tax notices sent to wealthy individuals has increased this year.",
+        "The number of tax notices sent to wealthy individuals are increasing this year."
+      ],
+      "answerIndex": 1,
+      "explanation": "'The number of' is singular, so it takes a singular verb: 'has'. (By contrast, 'a number of' means 'many' and takes a plural verb.)",
+      "urdu": "The number of کے ساتھ واحد فعل (has/is) آتا ہے، جبکہ a number of کے ساتھ جمع فعل۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The ______ aim of the court's ruling is to uphold the ______ that every worker deserves dignity.",
+      "options": [
+        "principal … principle",
+        "principle … principal",
+        "principle … principle"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Principal' (adjective) means main or most important. 'Principle' (noun) means a basic rule or belief.",
+      "urdu": "Principal = سب سے اہم/بنیادی؛ Principle = اصول۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "With AI tools tracking hidden wealth, the FBR says rich tax evaders will no longer ______.",
+      "options": [
+        "get off scot-free",
+        "beat around the bush",
+        "bite the bullet"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Get off scot-free' means escape without any punishment. 'Beat around the bush' means avoid the main point; 'bite the bullet' means face something unpleasant bravely.",
+      "urdu": "Get off scot-free = بغیر کسی سزا کے بچ نکلنا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "All candidates in the local elections must comply ______ the ECP's code of conduct.",
+      "options": [
+        "with",
+        "to",
+        "by"
+      ],
+      "answerIndex": 0,
+      "explanation": "The verb 'comply' always takes 'with'. 'Comply to' and 'comply by' are wrong (but note 'abide by').",
+      "urdu": "Comply کے بعد ہمیشہ with آتا ہے۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "A trade deficit that grows by 22 per cent in five months is ______ unwelcome sign for the rupee.",
+      "options": [
+        "a",
+        "an",
+        "no article"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Unwelcome' begins with a vowel sound, so it takes 'an'. A singular countable noun ('sign') needs an article.",
+      "urdu": "Vowel کی آواز سے شروع ہونے والے لفظ سے پہلے an آتا ہے۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "widen",
+      "pos": "verb",
+      "meaning": "To become larger or wider; used for gaps, deficits and differences.",
+      "urdu": "بڑھنا، وسیع ہونا",
+      "storyId": "trade-deficit-july-nov",
+      "inNews": "Pakistan's trade deficit widened by 22 per cent in five months.",
+      "useIn": "Essay on the economy: describing the balance-of-payments problem.",
+      "example": "The trade deficit widens whenever growth picks up, because industry depends on imported inputs.",
+      "collocations": ["the gap widens", "a widening deficit", "widen inequality"]
+    },
+    {
+      "word": "import bill",
+      "pos": "phrase",
+      "meaning": "The total amount a country pays for goods it buys from abroad.",
+      "urdu": "درآمدی بل، درآمدات پر کل خرچ",
+      "storyId": "trade-deficit-july-nov",
+      "inNews": "The import bill rose 17 per cent to over $33 billion in July-November.",
+      "useIn": "Essay on energy or economy: arguing for local substitutes to imported fuel and food.",
+      "example": "A rising import bill for fuel drains foreign exchange reserves and weakens the rupee.",
+      "collocations": ["a rising import bill", "cut the import bill", "oil import bill"]
+    },
+    {
+      "word": "grassroots",
+      "pos": "adjective",
+      "meaning": "Relating to ordinary people at the local level rather than leaders at the top.",
+      "urdu": "نچلی سطح کا، عوامی سطح کا",
+      "storyId": "punjab-local-polls",
+      "inNews": "Local polls in 21 Punjab districts will elect representatives at the grassroots level.",
+      "useIn": "Essay on democracy or governance: arguing for local government.",
+      "example": "Grassroots democracy gives citizens a direct voice in decisions about their streets and schools.",
+      "collocations": ["grassroots democracy", "grassroots level", "grassroots support"]
+    },
+    {
+      "word": "devolution",
+      "pos": "noun",
+      "meaning": "Passing power and resources from a central government to lower levels of government.",
+      "urdu": "اختیارات کی منتقلی",
+      "storyId": "punjab-local-polls",
+      "inNews": "The polls are held under Article 140-A, which asks provinces to devolve power to elected local governments.",
+      "useIn": "Pakistan Affairs answer on the 18th Amendment or local government: main body.",
+      "example": "Devolution will fail if provinces give councils duties but keep the money.",
+      "collocations": ["devolution of power", "fiscal devolution", "genuine devolution"],
+      "confuse": "'Devolution' (passing power down) is not 'evolution' (gradual development)."
+    },
+    {
+      "word": "level playing field",
+      "pos": "phrase",
+      "meaning": "A situation where everyone competes under the same fair rules.",
+      "urdu": "سب کے لیے یکساں مواقع",
+      "storyId": "punjab-local-polls",
+      "inNews": "The ECP banned new development schemes and transfers during the election period to stop the use of state power.",
+      "useIn": "Essay on elections, democracy or trade: arguing for fair competition.",
+      "example": "Free elections need a level playing field, where no party can use state resources to win votes.",
+      "collocations": ["ensure a level playing field", "create a level playing field", "lack of a level playing field"]
+    },
+    {
+      "word": "enforcement",
+      "pos": "noun",
+      "meaning": "Making sure that laws and rules are actually obeyed.",
+      "urdu": "نفاذ، عمل درآمد",
+      "storyId": "fbr-ai-wealthy",
+      "inNews": "The FBR said Rs1.3 trillion of its extra revenue in two years came from enforcement.",
+      "useIn": "Essay on taxation or rule of law: arguing that better enforcement matters more than new laws.",
+      "example": "Pakistan does not lack tax laws; it lacks consistent enforcement against the powerful.",
+      "collocations": ["strict enforcement", "law enforcement", "weak enforcement"]
+    },
+    {
+      "word": "tax gap",
+      "pos": "phrase",
+      "meaning": "The difference between the tax that should be paid and the tax actually collected.",
+      "urdu": "ٹیکس خلا، واجب اور وصول شدہ ٹیکس کا فرق",
+      "storyId": "fbr-ai-wealthy",
+      "inNews": "The FBR wants to narrow a sales tax gap of about Rs3.5 trillion.",
+      "useIn": "Essay on the economy or fiscal reform: explaining low tax-to-GDP.",
+      "example": "Closing the tax gap would raise revenue without burdening honest taxpayers further.",
+      "collocations": ["close the tax gap", "narrow the tax gap", "a huge tax gap"]
+    },
+    {
+      "word": "compliance",
+      "pos": "noun",
+      "meaning": "The act of obeying a rule, law or request.",
+      "urdu": "تعمیل، قانون کی پاسداری",
+      "storyId": "fbr-ai-wealthy",
+      "inNews": "AI-based notices ask 1,000 wealthy people to revise their tax returns, a push for better compliance.",
+      "useIn": "Essay on taxation or governance: discussing voluntary versus forced obedience to law.",
+      "example": "Tax compliance rises when citizens trust that their money is spent well.",
+      "collocations": ["tax compliance", "ensure compliance", "in compliance with"]
+    },
+    {
+      "word": "actionable",
+      "pos": "adjective",
+      "meaning": "Serious enough to be the basis of a legal case or complaint.",
+      "urdu": "قابلِ کارروائی",
+      "storyId": "fcc-workplace-harassment",
+      "inNews": "The FCC said gender-based discrimination can be actionable harassment even if it is not sexual.",
+      "useIn": "Essay on gender equality or women's rights: describing legal protection at work.",
+      "example": "Once hostile treatment is recognised as actionable, women can seek justice instead of staying silent.",
+      "collocations": ["actionable harassment", "legally actionable", "actionable claim"]
+    },
+    {
+      "word": "regressive",
+      "pos": "adjective",
+      "meaning": "Moving backwards; making things worse or less fair. In tax, falling more heavily on the poor.",
+      "urdu": "رجعت پسندانہ؛ (ٹیکس میں) غریب پر زیادہ بوجھ ڈالنے والا",
+      "storyId": "fcc-workplace-harassment",
+      "inNews": "A lawyer had called an earlier, narrower harassment judgment restrictive and regressive.",
+      "useIn": "Essay on taxation (regressive taxes) or on social reform: criticising backward steps.",
+      "example": "Sales tax is regressive because the poor spend a larger share of their income on taxed goods.",
+      "collocations": ["regressive taxation", "a regressive step", "regressive policies"],
+      "confuse": "Opposite: 'progressive', which in tax means the rich pay a higher rate."
+    }
+  ]
+}
