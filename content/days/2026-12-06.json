@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-06",
+  "brief": [
+    {
+      "id": "sc-death-sentence-delay",
+      "headline": "Supreme Court: long delay alone is no reason to commute a death sentence",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2049342/prolonged-delay-alone-no-grounds-to-commute-death-sentence-sc",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Justice system and rule of law",
+      "summary": "A three-judge Supreme Court bench led by Justice Muhammad Ali Mazhar has ruled that a long delay or long imprisonment cannot, on its own, justify reducing a death sentence. Courts must also weigh how serious the crime was and what the victim's family has suffered, and check whether the convict deliberately stalled the case. The bench dismissed two review petitions and upheld the death sentences of two men convicted over a 2012 double murder of a police constable and a taxi driver. Noting that the family had waited about 14 years, the court said victims should not pay for system failures such as backlogs, and called for a proper case management system to curb adjournments.",
+      "whyItMatters": "Slow justice is one of Pakistan's most serious governance problems. The judgment shows the courts themselves naming backlogs and adjournments as the cause, which makes it useful evidence for essays on judicial reform, rule of law and the rights of victims.",
+      "urduNote": "سپریم کورٹ نے فیصلہ دیا کہ صرف مقدمے میں طویل تاخیر سزائے موت کو کم کرنے کی بنیاد نہیں بن سکتی۔ عدالت نے کہا کہ مقدمات کو التوا سے بچانے کے لیے کیس مینجمنٹ کا مؤثر نظام ہونا چاہیے۔",
+      "modelPoints": [
+        {
+          "point": "The Supreme Court ruled that a long delay or long imprisonment alone cannot justify commuting a death sentence.",
+          "why": "The core legal principle of the judgment.",
+          "alts": [
+            "According to the Supreme Court, delay by itself is not enough to convert a death sentence into a lighter one.",
+            "Long years in jail do not automatically entitle a convict to have the death penalty reduced, the apex court said."
+          ],
+          "keyTerms": ["delay"]
+        },
+        {
+          "point": "Courts must weigh delay together with the gravity of the crime, the suffering of the victim's family and whether the convict stalled the case.",
+          "why": "Shows delay is one factor to balance, not an automatic right.",
+          "alts": [
+            "Judges should consider how serious the crime was and the pain of the victim's family, not just the delay.",
+            "The court said delay must be balanced with other mitigating factors and with whether the convict caused it."
+          ],
+          "keyTerms": ["family"]
+        },
+        {
+          "point": "A three-judge bench led by Justice Muhammad Ali Mazhar dismissed two review petitions and upheld the death sentences in a 2012 double murder case.",
+          "why": "The case behind the principle.",
+          "alts": [
+            "The bench headed by Justice Mazhar rejected the review petitions of two men convicted of a double murder in 2012.",
+            "Two convicts lost their review petitions, and their death sentences for the 2012 killings were upheld."
+          ],
+          "keyTerms": ["2012", "Mazhar"]
+        },
+        {
+          "point": "The victim's family had waited about 14 years, and the court said victims should not bear the cost of backlogs and adjournments.",
+          "why": "Puts the rights of victims at the centre of the debate on delay.",
+          "alts": [
+            "After waiting nearly 14 years for justice, the family should not suffer for the system's failures, the court said.",
+            "Victims should not pay for slow courts, case backlogs and adjournments sought by the defence."
+          ],
+          "keyTerms": ["14"]
+        },
+        {
+          "point": "The court called for a proper case management system to stop adjournments being used to stall cases, and for trials and appeals to be decided within a reasonable time.",
+          "why": "The reform the judgment recommends: a ready solution for a judicial reform essay.",
+          "alts": [
+            "The Supreme Court urged a case management system so that adjournments cannot be misused to delay justice.",
+            "Trials and appeals should be decided on merit within a reasonable time, the court said."
+          ],
+          "keyTerms": ["case management"]
+        }
+      ]
+    },
+    {
+      "id": "un-global-governance",
+      "headline": "Pakistan's UN envoy calls for fairer representation for developing countries in global institutions",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2049337/pakistans-un-envoy-urges-more-inclusive-global-governance",
+      "syllabus": "Current Affairs",
+      "topic": "Global governance and UN reform",
+      "summary": "Speaking at an event on global governance in New York, Pakistan's Permanent Representative to the UN, Ambassador Syed Haider Shah, said voting power in international institutions should match today's economic realities and give developing countries a bigger voice. Institutions built in 1945, when the UN had 51 founding members, must adapt to a body of 193 states. On the Security Council, Pakistan backs more non-permanent seats but opposes new permanent members. He named four gaps in the current system: representation, effectiveness, accountability and financing, and called for debt relief, stronger development banks and full operation of the Loss and Damage Fund. He also warned against judging multilateralism only by its failures.",
+      "whyItMatters": "UN Security Council reform and a fairer global financial system are standard CSS questions. This speech gives Pakistan's official position in one place, with clear points on representation, climate finance and debt.",
+      "urduNote": "اقوام متحدہ میں پاکستان کے مستقل مندوب نے کہا کہ عالمی اداروں میں ترقی پذیر ممالک کو زیادہ نمائندگی ملنی چاہیے۔ پاکستان سلامتی کونسل میں نئی مستقل نشستوں کا مخالف ہے۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan wants voting power in international institutions realigned to today's economic realities, with more representation for developing countries.",
+          "why": "The central demand of the speech.",
+          "alts": [
+            "Developing countries should get a bigger say in global bodies, Pakistan's UN envoy said.",
+            "Pakistan called for reforming voting shares in world institutions so they reflect the current economy."
+          ],
+          "keyTerms": ["developing"]
+        },
+        {
+          "point": "Institutions created in 1945, when the UN had 51 members, must adapt to a UN of 193 member states.",
+          "why": "A strong historical comparison for an introduction on UN reform.",
+          "alts": [
+            "The UN began with 51 members in 1945 but now has 193, so its structures need to change.",
+            "Global institutions designed for 51 countries in 1945 are outdated for today's 193 states."
+          ],
+          "keyTerms": ["1945", "193"]
+        },
+        {
+          "point": "Pakistan supports more non-permanent seats in the Security Council but opposes new permanent seats, which it says would entrench inequality.",
+          "why": "Pakistan's position on UNSC reform, a frequent exam question.",
+          "alts": [
+            "Pakistan is against adding permanent members to the UNSC but backs expanding non-permanent membership.",
+            "New permanent seats would deepen existing inequalities, so Pakistan only wants more elected seats."
+          ],
+          "keyTerms": ["non-permanent"]
+        },
+        {
+          "point": "Ambassador Syed Haider Shah named four gaps in global governance: representation, effectiveness, accountability and financing.",
+          "why": "A ready four-part structure for an answer on reforming the world order.",
+          "alts": [
+            "The envoy said the global system suffers from gaps in representation, effectiveness, accountability and finance.",
+            "Four weaknesses were identified: small states are sidelined, action is slow, follow-through is weak and finance is lacking."
+          ],
+          "keyTerms": ["accountability"]
+        },
+        {
+          "point": "He called for debt relief, stronger multilateral development banks and predictable climate finance, including full operation of the Loss and Damage Fund.",
+          "why": "Links global governance to Pakistan's own needs on debt and climate.",
+          "alts": [
+            "Pakistan asked for meaningful debt relief and for the Loss and Damage Fund to be fully operational.",
+            "The envoy wants accessible climate finance and stronger development banks for poorer countries."
+          ],
+          "keyTerms": ["Loss and Damage"]
+        }
+      ]
+    },
+    {
+      "id": "adb-agrifood-chains",
+      "headline": "ADB to help Pakistan prepare investments in farm-to-market value chains",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2049324/adb-to-help-pakistan-build-agrifood-chains",
+      "syllabus": "Essay theme",
+      "topic": "Agriculture and food security",
+      "summary": "The Asian Development Bank will give Pakistan technical assistance to build a pipeline of investments in agrifood value chains, supporting the government's aim of a more export-oriented, higher-value farm sector. The work will study value chains in Balochistan, Khyber Pakhtunkhwa, Punjab and Sindh, looking at climate risk, gender and poverty, and prepare climate-resilient projects with more private investment and digital technology. The Japan Fund for Prosperous and Resilient Asia and the Pacific will contribute $2 million, and approval is expected in January 2027. Agriculture provides 24 per cent of GDP and 37.4 per cent of jobs, but still relies on traditional staple crops, and a recent study warns that warming could cut crop yields by 8 to 10 per cent by 2040.",
+      "whyItMatters": "Agriculture employs more Pakistanis than any other sector, yet most farmers sell raw crops with little value added. Value chains, climate-smart farming and water use are key points for essays on the economy, food security and climate change.",
+      "urduNote": "ایشیائی ترقیاتی بینک پاکستان کو زرعی ویلیو چینز میں سرمایہ کاری کے منصوبے تیار کرنے کے لیے تکنیکی مدد دے گا۔ زراعت ملکی معیشت کا 24 فیصد اور روزگار کا 37.4 فیصد ہے۔",
+      "modelPoints": [
+        {
+          "point": "The ADB will provide technical assistance to help Pakistan develop a pipeline of agrifood value-chain investments.",
+          "why": "The core announcement.",
+          "alts": [
+            "The Asian Development Bank is helping Pakistan prepare investment projects in farm value chains.",
+            "ADB support will help Pakistan plan investments that link farms to processing and markets."
+          ],
+          "keyTerms": ["ADB"]
+        },
+        {
+          "point": "The aim is a more export-oriented, higher-value agriculture sector instead of one based mainly on traditional staple crops.",
+          "why": "Explains the shift from raw crops to value addition.",
+          "alts": [
+            "Pakistan wants farming to earn more from exports and value addition, not just staple crops.",
+            "The goal is to move agriculture towards higher-value products for export markets."
+          ],
+          "keyTerms": ["export"]
+        },
+        {
+          "point": "Agriculture contributes 24 per cent of GDP and 37.4 per cent of employment in Pakistan.",
+          "why": "The two figures every economy essay on agriculture needs.",
+          "alts": [
+            "Farming makes up 24% of Pakistan's GDP and provides 37.4% of jobs.",
+            "About a quarter of the economy (24pc) and 37.4pc of employment come from agriculture."
+          ],
+          "keyTerms": ["24", "37.4"]
+        },
+        {
+          "point": "A recent study projects that warming of 0.5 to 2 degrees Celsius by 2040 could cut crop yields by 8 to 10 per cent.",
+          "why": "Shows why farming must become climate-resilient.",
+          "alts": [
+            "Rising temperatures could reduce crop yields by 8-10% by 2040, according to a study.",
+            "Climate change threatens to lower Pakistan's crop yields by up to 10 per cent by 2040."
+          ],
+          "keyTerms": ["2040"]
+        },
+        {
+          "point": "Irrigated farming covers about 75 per cent of cultivated land and uses about 95 per cent of water withdrawals; wheat, rice, sugarcane and cotton take about 80 per cent of farm water.",
+          "why": "Links agriculture to Pakistan's water crisis.",
+          "alts": [
+            "Around 95% of water withdrawals go to irrigated agriculture, which covers three-quarters of farmland.",
+            "Four crops, wheat, rice, sugarcane and cotton, use about 80% of agricultural water."
+          ],
+          "keyTerms": ["95"]
+        }
+      ]
+    },
+    {
+      "id": "polio-bannu-12th-case",
+      "headline": "Pakistan reports its 12th polio case of 2026, the fourth from Bannu",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2049091/fourth-polio-case-from-bannu-takes-countrywide-tally-to-12",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Health and polio eradication",
+      "summary": "A five-year-old boy from Bannu in Khyber Pakhtunkhwa has become Pakistan's 12th polio case of 2026, and the fourth from Bannu district this year. The National Emergency Operations Centre for Polio Eradication said security-related access problems have left children there without oral polio vaccine. Transmission of wild poliovirus has fallen across the country since 2025, but southern KP, especially Bannu Division, still sees intense spread. Ten of this year's 12 cases are from KP and two from Sindh. The year's third and final national campaign runs from 12 to 18 December in 167 districts and aims to vaccinate 45 million children. Pakistan and Afghanistan are the only countries where polio is still endemic.",
+      "whyItMatters": "Polio shows how insecurity and weak trust in the state can block even a free, proven vaccine. It is a strong example for essays on public health, governance in the tribal districts and Pakistan's international image.",
+      "urduNote": "بنوں سے پولیو کا ایک اور کیس سامنے آیا ہے، جس کے بعد 2026 میں ملک میں کیسز کی تعداد 12 ہو گئی ہے۔ سکیورٹی مسائل کی وجہ سے بچوں تک ویکسین نہیں پہنچ پا رہی۔",
+      "modelPoints": [
+        {
+          "point": "A five-year-old boy from Bannu became Pakistan's 12th polio case of 2026 and the fourth from Bannu this year.",
+          "why": "The core fact and this year's tally.",
+          "alts": [
+            "Pakistan's polio count for 2026 reached 12 with a new case in Bannu, Khyber Pakhtunkhwa.",
+            "Bannu district has now reported four of the country's 12 polio cases this year."
+          ],
+          "keyTerms": ["12", "Bannu"]
+        },
+        {
+          "point": "The NEOC said security-related access problems have left children in Bannu without oral polio vaccine.",
+          "why": "The main cause: insecurity blocks vaccination teams.",
+          "alts": [
+            "Because of insecurity, vaccinators cannot reach many children in Bannu.",
+            "Security issues have stopped children in the area from getting polio drops, said the polio centre."
+          ],
+          "keyTerms": ["security"]
+        },
+        {
+          "point": "Ten of the 12 cases are from Khyber Pakhtunkhwa and two from Sindh, with southern KP still seeing intense transmission.",
+          "why": "Shows the virus is concentrated in one region.",
+          "alts": [
+            "Most of this year's polio cases, 10 out of 12, were reported in KP.",
+            "Southern KP, especially Bannu Division, remains the main hotspot of the virus."
+          ],
+          "keyTerms": ["10"]
+        },
+        {
+          "point": "Wild poliovirus transmission has declined across Pakistan since 2025.",
+          "why": "Balances the bad news: overall progress is real.",
+          "alts": [
+            "Nationally, the spread of wild poliovirus has fallen since 2025.",
+            "Polio transmission across the country has gone down compared with 2025."
+          ],
+          "keyTerms": ["2025"]
+        },
+        {
+          "point": "The final national campaign of the year, from 12 to 18 December in 167 districts, aims to vaccinate 45 million children.",
+          "why": "The state's response and its scale.",
+          "alts": [
+            "A nationwide anti-polio drive in December will target 45 million children.",
+            "From December 12 to 18, vaccinators will cover 167 districts in the year's last campaign."
+          ],
+          "keyTerms": ["45 million"]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Justice that arrives too late",
+    "passage": "A court case in Pakistan can outlive the patience of everyone involved. Witnesses move away or forget, documents are lost, and families travel to the same courtroom year after year only to hear that the hearing has been adjourned again. When a verdict finally comes, it often feels less like justice than like the closing of an old file.\n\nDelay does not hurt only the victims. An accused person who is innocent may spend years in prison waiting for a trial that would have freed him. Businesses avoid signing contracts when they know that a dispute could take a decade to settle. Most dangerously, citizens who lose faith in the courts begin to look for other ways to settle their quarrels, through local strongmen, through private deals or through violence.\n\nThe causes are well known. There are too few judges for too many cases, adjournments are granted far too easily, and much of the system still runs on paper. None of these problems needs a miracle to solve. Courts can set firm timelines for each stage of a case, refuse adjournments that serve no real purpose, and track every file through a digital case management system. Justice must be fair, but it must also be timely, because a right that cannot be enforced in time is hardly a right at all.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 235 words).",
+    "wordLimit": 78,
+    "keyIdeas": [
+      "Court cases drag on for years through repeated adjournments, so verdicts lose meaning",
+      "Delay harms innocent accused people and discourages business, not only victims",
+      "Loss of faith in courts pushes people towards strongmen, private deals or violence",
+      "Causes: too few judges, easy adjournments and paper-based systems",
+      "Remedies: firm timelines, fewer adjournments and digital case management; justice must be timely as well as fair"
+    ],
+    "modelTitle": "Delayed Justice: Causes and Cures",
+    "modelPrecis": "In Pakistan, court cases drag on for years through repeated adjournments, so verdicts often come too late to mean much. Delay harms innocent prisoners awaiting trial, discourages business and, worst of all, drives citizens who lose faith in courts towards strongmen, private deals or violence. Its causes are a shortage of judges, easy adjournments and paper-based systems. Firm timelines, fewer adjournments and digital case management can fix this, because a right enforced too late is hardly a right."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The number of polio cases have risen to twelve this year.",
+        "The number of polio cases has risen to twelve this year.",
+        "The numbers of polio case has risen to twelve this year."
+      ],
+      "answerIndex": 1,
+      "explanation": "'The number of' is singular, so it takes a singular verb: 'The number of cases has risen'. (Compare: 'A number of cases have been reported', where 'a number of' means 'many' and takes a plural verb.)",
+      "urdu": "The number of کے ساتھ واحد فعل (has) آتا ہے، جبکہ a number of کے ساتھ جمع فعل (have)۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The court refused to ______ the death sentence, and its ruling will ______ how lower courts treat delay.",
+      "options": [
+        "commute … affect",
+        "commute … effect",
+        "compute … affect"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Commute' a sentence means to change it to a lighter one; 'compute' means to calculate. 'Affect' is the verb meaning to influence; 'effect' is usually a noun (the result).",
+      "urdu": "Commute = سزا کم کرنا؛ Affect = اثر ڈالنا (فعل)، Effect = نتیجہ/اثر (اسم)۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "Victims who wait fourteen years for a verdict know that justice delayed is ______.",
+      "options": [
+        "justice denied",
+        "justice served",
+        "a blessing in disguise"
+      ],
+      "answerIndex": 0,
+      "explanation": "The saying is 'justice delayed is justice denied': if justice comes too late, it is as good as not coming at all.",
+      "urdu": "Justice delayed is justice denied = دیر سے ملنے والا انصاف، انصاف نہ ملنے کے برابر ہے۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Pakistan insists ______ a greater role for developing countries in global institutions.",
+      "options": [
+        "on",
+        "for",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "The verb 'insist' takes the preposition 'on': 'insist on something'.",
+      "urdu": "Insist کے بعد ہمیشہ on آتا ہے۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "Pakistan and Afghanistan are the only countries where polio is still endemic, so ______ eradication of the virus remains ______ global priority.",
+      "options": [
+        "the … a",
+        "an … the",
+        "a … an"
+      ],
+      "answerIndex": 0,
+      "explanation": "'The eradication of the virus' is specific (defined by 'of the virus'), so it takes 'the'. 'A global priority' means one priority among several, so it takes 'a'.",
+      "urdu": "مخصوص چیز کے لیے the، اور کئی میں سے ایک کے لیے a آتا ہے۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "commute",
+      "pos": "verb",
+      "meaning": "To change a punishment to a less severe one, for example from death to life imprisonment.",
+      "urdu": "سزا میں تخفیف کرنا",
+      "storyId": "sc-death-sentence-delay",
+      "inNews": "The Supreme Court said long delay alone is not a reason to commute a death sentence.",
+      "useIn": "Criminal law or human rights answers: discussing the death penalty.",
+      "example": "The President may commute a death sentence, but this power should be used with care and clear reasons.",
+      "collocations": ["commute a sentence", "commute to life imprisonment", "commuted sentence"],
+      "confuse": "In law, 'commute' means to reduce a sentence; in daily use it means to travel to work."
+    },
+    {
+      "word": "mitigating",
+      "pos": "adjective",
+      "meaning": "Making something (such as a crime or its punishment) seem less serious.",
+      "urdu": "تخفیفی، شدت کم کرنے والا",
+      "storyId": "sc-death-sentence-delay",
+      "inNews": "The court said delay must be weighed with other mitigating factors, not treated as automatic.",
+      "useIn": "Essay on criminal justice: discussing fair sentencing.",
+      "example": "Youth and the absence of a criminal record are often treated as mitigating circumstances.",
+      "collocations": ["mitigating factors", "mitigating circumstances", "mitigating evidence"],
+      "confuse": "Do not confuse with 'militating against' (working against something)."
+    },
+    {
+      "word": "backlog",
+      "pos": "noun",
+      "meaning": "A large amount of work, such as pending court cases, that has built up and is still waiting to be done.",
+      "urdu": "زیر التوا کام یا مقدمات کا انبار",
+      "storyId": "sc-death-sentence-delay",
+      "inNews": "The court said victims' families should not suffer because of case backlogs.",
+      "useIn": "Essay on judicial reform or governance: describing the problem with figures.",
+      "example": "A huge backlog of cases means that many litigants wait years for a first hearing.",
+      "collocations": ["case backlog", "clear the backlog", "reduce the backlog"]
+    },
+    {
+      "word": "multilateralism",
+      "pos": "noun",
+      "meaning": "Countries working together through shared institutions and rules, such as the UN, to solve common problems.",
+      "urdu": "کثیر الجہتی تعاون",
+      "storyId": "un-global-governance",
+      "inNews": "Pakistan's UN envoy warned against judging multilateralism only by its failures.",
+      "useIn": "Current Affairs answer on the UN or world order: arguing for collective solutions.",
+      "example": "Climate change and pandemics cannot be solved without effective multilateralism.",
+      "collocations": ["commitment to multilateralism", "revive multilateralism", "effective multilateralism"]
+    },
+    {
+      "word": "marginalised",
+      "pos": "adjective",
+      "meaning": "Pushed to the edge of a group or system and given little power or attention.",
+      "urdu": "پسماندہ، نظر انداز کیا گیا",
+      "storyId": "un-global-governance",
+      "inNews": "The envoy said developing and smaller states are marginalised in key global decision-making bodies.",
+      "useIn": "Essays on global governance, gender or inequality: describing who is left out.",
+      "example": "Reform of the Security Council must give a voice to marginalised regions such as Africa.",
+      "collocations": ["marginalised groups", "marginalised communities", "feel marginalised"]
+    },
+    {
+      "word": "value chain",
+      "pos": "phrase",
+      "meaning": "All the steps a product goes through, from producing raw material to processing, packaging and selling it.",
+      "urdu": "پیداوار سے فروخت تک کا مربوط سلسلہ",
+      "storyId": "adb-agrifood-chains",
+      "inNews": "The ADB will help Pakistan prepare investments in agrifood value chains.",
+      "useIn": "Essay on the economy or agriculture: suggesting how farmers can earn more.",
+      "example": "Pakistan's farmers earn little because they sit at the bottom of the value chain, selling raw crops.",
+      "collocations": ["agrifood value chain", "move up the value chain", "global value chains"]
+    },
+    {
+      "word": "value addition",
+      "pos": "phrase",
+      "meaning": "Processing a raw product so that it is worth more, for example turning cotton into garments.",
+      "urdu": "قدر میں اضافہ (خام مال کو بہتر بنا کر)",
+      "storyId": "adb-agrifood-chains",
+      "inNews": "Pakistan's farming has limited value addition and still relies on traditional staple crops.",
+      "useIn": "Essay on exports or industry: proposing solutions in the main body.",
+      "example": "Value addition in agriculture could raise export earnings without growing a single extra acre of wheat.",
+      "collocations": ["value addition in agriculture", "promote value addition", "low value addition"]
+    },
+    {
+      "word": "climate-resilient",
+      "pos": "adjective",
+      "meaning": "Able to withstand or recover quickly from the effects of climate change, such as heat, drought or floods.",
+      "urdu": "موسمیاتی تبدیلی کا مقابلہ کرنے کے قابل",
+      "storyId": "adb-agrifood-chains",
+      "inNews": "The ADB work will prepare climate-resilient, market-oriented farm projects.",
+      "useIn": "Essay on climate change: conclusion or policy recommendations.",
+      "example": "Pakistan needs climate-resilient crops and infrastructure, not just relief after each flood.",
+      "collocations": ["climate-resilient agriculture", "climate-resilient infrastructure", "climate-resilient development"]
+    },
+    {
+      "word": "endemic",
+      "pos": "adjective",
+      "meaning": "Regularly found in a particular place or among a particular group, and hard to get rid of.",
+      "urdu": "مقامی طور پر مستقل موجود (بیماری یا مسئلہ)",
+      "storyId": "polio-bannu-12th-case",
+      "inNews": "Pakistan and Afghanistan remain the only countries where polio is endemic.",
+      "useIn": "Essays on public health or corruption: describing a deep-rooted problem.",
+      "example": "As long as polio remains endemic in Pakistan, the world cannot declare it eradicated.",
+      "collocations": ["polio-endemic countries", "endemic corruption", "remain endemic"],
+      "confuse": "Endemic = always present in one place; epidemic = a sudden spread; pandemic = spread across the world."
+    },
+    {
+      "word": "transmission",
+      "pos": "noun",
+      "meaning": "The passing of a disease from one person to another.",
+      "urdu": "منتقلی، پھیلاؤ",
+      "storyId": "polio-bannu-12th-case",
+      "inNews": "Southern KP still sees intense transmission of wild poliovirus.",
+      "useIn": "Answers on public health or pandemics: explaining how a disease spreads.",
+      "example": "Clean water and vaccination together can break the chain of transmission.",
+      "collocations": ["virus transmission", "break the chain of transmission", "community transmission"]
+    }
+  ]
+}
