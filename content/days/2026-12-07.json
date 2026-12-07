@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-07",
+  "brief": [
+    {
+      "id": "us-pakistan-dialogue",
+      "headline": "Pakistan and the US to resume political dialogue after nearly a decade",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2049530/us-pakistan-to-resume-dialogue-after-a-decade",
+      "syllabus": "Current Affairs",
+      "topic": "Pakistan-US relations",
+      "summary": "Pakistan and the United States will hold face-to-face political talks in Islamabad on December 10, their first such dialogue in nearly ten years. US Under Secretary of State Allison Hooker and Foreign Secretary Asim Iftikhar Ahmad will lead the two sides, covering strategic ties, regional security and the economy, with the Reko Diq mining project expected to feature. Relations had cooled after the US left Afghanistan in August 2021, but cooperation has since widened into critical minerals, energy and investment. Pakistan has also acted as a go-between for Washington and Tehran. Analyst Michael Kugelman warns that the new warmth depends heavily on President Trump personally and may not outlast him.",
+      "whyItMatters": "Pakistan-US relations are a fixture of the Current Affairs paper. This story gives a clear before-and-after: the post-2021 chill, the shift to minerals and investment, and the risk that a personality-driven relationship will not last.",
+      "urduNote": "پاکستان اور امریکہ تقریباً دس سال بعد 10 دسمبر کو اسلام آباد میں براہ راست سیاسی مذاکرات کریں گے۔ تعاون اب معدنیات، توانائی اور سرمایہ کاری تک پھیل چکا ہے۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan and the US will resume face-to-face political dialogue in Islamabad on December 10, the first such talks in nearly a decade.",
+          "why": "The news itself: a formal channel reopening after a long gap.",
+          "alts": [
+            "After almost ten years, Pakistan and America are restarting direct political talks, to be held in Islamabad on December 10.",
+            "The first Pakistan-US political dialogue in about a decade is due on December 10 in Islamabad."
+          ],
+          "keyTerms": [
+            "December 10"
+          ]
+        },
+        {
+          "point": "The talks will be led by US Under Secretary of State Allison Hooker and Pakistan's Foreign Secretary Asim Iftikhar Ahmad.",
+          "why": "Names the officials, which makes an answer specific.",
+          "alts": [
+            "Allison Hooker of the State Department and Foreign Secretary Asim Iftikhar Ahmad will head the two delegations.",
+            "Foreign Secretary Asim Iftikhar Ahmad will lead Pakistan's side, and Allison Hooker the American side."
+          ],
+          "keyTerms": [
+            "Hooker"
+          ]
+        },
+        {
+          "point": "Relations soured after the US withdrawal from Afghanistan in August 2021.",
+          "why": "The background every answer on Pakistan-US ties should mention.",
+          "alts": [
+            "Ties between the two countries cooled once America pulled out of Afghanistan in August 2021.",
+            "The 2021 US exit from Afghanistan left Pakistan-US relations at a low point."
+          ],
+          "keyTerms": [
+            "2021"
+          ]
+        },
+        {
+          "point": "Cooperation has widened into critical minerals, energy, cryptocurrency and investment, and the Reko Diq project is expected to feature in the talks.",
+          "why": "Shows the shift from a security-only relationship to an economic one.",
+          "alts": [
+            "The relationship now covers minerals, energy and investment, not only security, with Reko Diq likely on the agenda.",
+            "Business links such as critical minerals and the Reko Diq mine are now central to Pakistan-US ties."
+          ],
+          "keyTerms": [
+            "minerals"
+          ]
+        },
+        {
+          "point": "Analyst Michael Kugelman warns the improved ties depend heavily on Trump personally and may be hard to sustain after his presidency.",
+          "why": "A balanced critical point for the conclusion of an answer.",
+          "alts": [
+            "Kugelman says the new warmth rests on Trump's personal interest and could fade when he leaves office.",
+            "The better relationship may not last beyond the Trump presidency, according to Michael Kugelman."
+          ],
+          "keyTerms": [
+            "Kugelman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reko-diq-attack",
+      "headline": "Eight killed, including three foreigners, in attack on Reko Diq mining camp",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2049174",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Security and investment in Balochistan",
+      "summary": "On the night of December 4, militants attacked the workers' camp of the Reko Diq copper and gold project in Chagai district, Balochistan, trying to take staff hostage. According to the government, eight people were killed: three foreign employees, one Australian and two South Africans, and five Pakistanis. The army's Special Service Group carried out the rescue, and the government said seven attackers were killed and blamed India-backed militants. The project's estimated cost has risen to about $9.1bn over two phases, and it is expected to create about 4,000 permanent jobs. PPP chairman Bilawal Bhutto-Zardari called it a conspiracy against Balochistan's development.",
+      "whyItMatters": "Reko Diq is Pakistan's biggest bet on minerals-led growth. An attack on foreign staff tests whether Balochistan can offer the security that large investors need, a core theme for essays on terrorism, the economy and Balochistan.",
+      "urduNote": "بلوچستان کے ضلع چاغی میں ریکوڈک منصوبے کے کیمپ پر حملے میں تین غیر ملکیوں سمیت آٹھ افراد جاں بحق ہوئے۔ یہ واقعہ سرمایہ کاروں کے اعتماد کے لیے ایک بڑا امتحان ہے۔",
+      "modelPoints": [
+        {
+          "point": "Militants attacked the Reko Diq workers' camp in Chagai, Balochistan, on the night of December 4 and tried to take employees, especially foreigners, hostage.",
+          "why": "The basic facts of the incident.",
+          "alts": [
+            "Attackers raided the Reko Diq mining camp in Chagai district and tried to seize foreign staff as hostages.",
+            "A militant assault on the Reko Diq camp in Balochistan aimed to take workers hostage."
+          ],
+          "keyTerms": [
+            "Chagai"
+          ]
+        },
+        {
+          "point": "The government said eight people were killed: three foreigners (one Australian and two South Africans) and five Pakistanis.",
+          "why": "The human cost, with the nationalities that made it an international story.",
+          "alts": [
+            "Eight people died, among them an Australian, two South Africans and five Pakistanis, officials said.",
+            "Three foreign employees and five Pakistanis lost their lives, eight in total."
+          ],
+          "keyTerms": [
+            "eight"
+          ]
+        },
+        {
+          "point": "The army's Special Service Group led the rescue, and the government said seven attackers were killed and blamed India-backed militants.",
+          "why": "The state's response and its official claim, which should be cited as a claim.",
+          "alts": [
+            "SSG commandos cleared the camp; officials said seven militants died and accused India of sponsoring them.",
+            "According to the government, the Special Service Group killed seven terrorists, whom it linked to India."
+          ],
+          "keyTerms": [
+            "seven"
+          ]
+        },
+        {
+          "point": "The project's total cost is now estimated at about $9.1bn over two phases, with about 4,000 permanent jobs once it is running.",
+          "why": "Shows how much is at stake economically.",
+          "alts": [
+            "Reko Diq is expected to cost roughly $9.1bn in two phases and offer around 4,000 permanent jobs.",
+            "With an estimated $9.1bn investment, the mine is one of Pakistan's largest projects and should employ about 4,000 people permanently."
+          ],
+          "keyTerms": [
+            "9.1bn"
+          ]
+        },
+        {
+          "point": "Bilawal Bhutto-Zardari called the attack a conspiracy against Balochistan's economic development and urged a new anti-terrorism action plan.",
+          "why": "Links security to development, the key argument for an essay on Balochistan.",
+          "alts": [
+            "The PPP chairman said the attack targeted Balochistan's economic progress and called for a fresh counterterrorism plan.",
+            "Bilawal saw the attack as a plot against development in Balochistan and asked for a new anti-terrorism action plan."
+          ],
+          "keyTerms": [
+            "action plan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wheat-crisis",
+      "headline": "Policy missteps and delayed imports behind the wheat and flour price crisis",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2049353",
+      "syllabus": "Essay theme",
+      "topic": "Food security",
+      "summary": "A Dawn analysis argues that Pakistan's wheat crisis was caused by policy errors, not a poor harvest. Wheat rose from Rs98 a kilo in May to Rs164 in December, and a roti in Lahore now costs Rs25. Early in 2026 the government stopped large-scale procurement to cut spending, but private buyers did not fill the gap, leaving official stocks at only 15 to 20 per cent of annual needs. In May, millers asked for 2.5 to 3 million tonnes of imports while world prices were low; the government refused. On November 27 it raised the import limit to 2.5 million tonnes, by when world prices had gone up.",
+      "whyItMatters": "Food security, inflation and the role of the state versus the market are frequent essay and Current Affairs topics. This case shows how a policy shift without a backup plan can hurt the poorest households.",
+      "urduNote": "گندم کا بحران فصل کی ناکامی سے نہیں بلکہ پالیسی کی غلطیوں سے پیدا ہوا۔ حکومت نے سرکاری خریداری روک دی اور درآمد کا فیصلہ دیر سے کیا، جس سے آٹا مہنگا ہو گیا۔",
+      "modelPoints": [
+        {
+          "point": "Wheat prices rose about 67 per cent, from Rs98 a kilo in May to Rs164 in December, and a roti in Lahore now costs Rs25.",
+          "why": "Concrete figures that show the scale of the crisis.",
+          "alts": [
+            "The price of wheat climbed from Rs98/kg in May to Rs164/kg in December, roughly 67pc higher.",
+            "Wheat went up by about 67pc since May, and a Lahore roti has risen to Rs25."
+          ],
+          "keyTerms": [
+            "67"
+          ]
+        },
+        {
+          "point": "The crisis comes from policy mistakes rather than crop failure: output was 29.61 million tonnes against consumption of 31 to 32 million tonnes.",
+          "why": "Separates a management failure from a production failure.",
+          "alts": [
+            "It is not a harvest problem; Pakistan produced 29.61 million tonnes but needs 31-32 million, and the gap was not planned for.",
+            "Poor policy, not a bad crop, caused the shortage, with a production of 29.61 million tonnes."
+          ],
+          "keyTerms": [
+            "29.61"
+          ]
+        },
+        {
+          "point": "The government halted large-scale wheat procurement early in 2026 to cut spending, but private buyers did not fill the gap, leaving official stocks at only 15 to 20 per cent of needs.",
+          "why": "The central cause: the state stepped back and the market did not step in.",
+          "alts": [
+            "When the state stopped buying wheat from farmers, the private sector failed to build enough stocks.",
+            "Ending government procurement left official reserves covering just 15-20pc of annual demand."
+          ],
+          "keyTerms": [
+            "procurement"
+          ]
+        },
+        {
+          "point": "In May, millers urged imports of 2.5 to 3 million tonnes while world prices were low, but the government only raised the import limit to 2.5 million tonnes on November 27, when prices were higher.",
+          "why": "Shows how delay made the solution more expensive.",
+          "alts": [
+            "Imports were refused in May and approved only on November 27, after world wheat prices had risen.",
+            "The ECC lifted the import ceiling to 2.5 million tonnes late, in November, months after millers had warned of a shortfall."
+          ],
+          "keyTerms": [
+            "November 27"
+          ]
+        },
+        {
+          "point": "Experts recommend timely imports, strict stock monitoring, action against hoarding and a procurement system that is fair to farmers and consumers.",
+          "why": "Ready policy recommendations for the conclusion of an essay.",
+          "alts": [
+            "The fix is predictable policy: import on time, watch stocks closely, stop hoarding and protect both growers and buyers.",
+            "A stable wheat policy needs early imports, monitoring of stocks and a fair return for farmers without costly bread."
+          ],
+          "keyTerms": [
+            "hoarding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-governor-rule",
+      "headline": "Joint sitting of parliament called on December 8 to extend governor's rule in KP",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2049356",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Constitution and federalism",
+      "summary": "President Asif Ali Zardari has summoned a joint sitting of parliament on December 8 to approve a two-month extension of governor's rule in Khyber Pakhtunkhwa. Governor's rule and an emergency were imposed on October 11, with the government citing rising terrorism and saying the PTI-led provincial government lacked the will to fight it. Chief Minister Sohail Afridi and his cabinet left office, and Governor Faisal Karim Kundi now runs the province. Under Article 234, each extension needs parliament's approval, is limited to two months, and the total cannot exceed six months, so the latest possible end is April 11, 2027. The PTI has challenged the move in court.",
+      "whyItMatters": "Articles 232 and 234 are standard questions in Pakistan Affairs and constitutional law. This case shows how emergency powers work in practice and raises the wider debate on federalism and provincial autonomy.",
+      "urduNote": "خیبر پختونخوا میں گورنر راج میں دو ماہ کی توسیع کے لیے 8 دسمبر کو پارلیمنٹ کا مشترکہ اجلاس طلب کیا گیا ہے۔ آئین کے آرٹیکل 234 کے تحت گورنر راج زیادہ سے زیادہ چھ ماہ رہ سکتا ہے۔",
+      "modelPoints": [
+        {
+          "point": "A joint sitting of parliament has been called on December 8 to extend governor's rule in Khyber Pakhtunkhwa by two months.",
+          "why": "The news itself.",
+          "alts": [
+            "Parliament will meet jointly on December 8 to approve two more months of governor's rule in KP.",
+            "President Zardari summoned a joint session for December 8 with one item: extending governor's rule in KP."
+          ],
+          "keyTerms": [
+            "December 8"
+          ]
+        },
+        {
+          "point": "Governor's rule and an emergency were imposed on October 11, with the government citing a sharp rise in terrorism and saying the provincial government lacked the will to fight it.",
+          "why": "The reason given for federal intervention.",
+          "alts": [
+            "The Centre imposed an emergency and governor's rule in KP on October 11, pointing to growing terrorism.",
+            "Rising terrorist attacks and the provincial government's alleged lack of will to act led to governor's rule on October 11."
+          ],
+          "keyTerms": [
+            "October 11"
+          ]
+        },
+        {
+          "point": "Chief Minister Sohail Afridi and his cabinet ceased to hold office, and Governor Faisal Karim Kundi now exercises executive authority.",
+          "why": "Shows what governor's rule means in practice.",
+          "alts": [
+            "The elected PTI cabinet under Sohail Afridi was removed from office and Governor Kundi took charge.",
+            "Executive power in KP passed from CM Afridi to Governor Faisal Karim Kundi."
+          ],
+          "keyTerms": [
+            "Kundi"
+          ]
+        },
+        {
+          "point": "Under Article 234, each extension needs parliament's approval and is capped at two months, and the total cannot exceed six months.",
+          "why": "The constitutional limits, a likely exam question.",
+          "alts": [
+            "Article 234 allows governor's rule for at most six months, extended two months at a time with parliamentary approval.",
+            "Parliament must approve every two-month extension, and governor's rule under Article 234 cannot last beyond six months."
+          ],
+          "keyTerms": [
+            "234"
+          ]
+        },
+        {
+          "point": "Unlike governor's rule, the emergency under Article 232 has no fixed end date, according to the government, and the PTI has challenged the move in court.",
+          "why": "Distinguishes the two provisions and notes the legal dispute.",
+          "alts": [
+            "The government says the Article 232 emergency will stay until peace returns, while the PTI is contesting the measures in court.",
+            "The emergency under Article 232 can continue after governor's rule ends, the government says; PTI has gone to court against it."
+          ],
+          "keyTerms": [
+            "232"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Bread and the state",
+    "passage": "Bread is the most political food in Pakistan. When the price of flour rises, the poorest families feel it first, because they spend the largest share of their income on what they eat. A labourer can put off buying clothes or medicine for a while, but he cannot put off feeding his children. That is why a sudden jump in the price of wheat quickly turns into anger against the state.\n\nFood security does not mean only growing enough grain. A country can harvest a good crop and still face shortages if it has no reserves, no reliable data and no plan for bad years. Markets play a useful role, but they cannot be expected to store grain for the public good when storage earns them nothing. Some buyers may even hold back stock in the hope of higher prices, which makes a small gap look like a crisis.\n\nThe answer is neither total state control nor blind trust in the market. Governments should keep a reserve large enough to calm prices, publish honest figures on stocks and demand, and import early, while world prices are still low, whenever a shortfall is predicted. Farmers need a fair and predictable return, or they will turn to other crops. Consumers need stable prices. A sensible policy serves both, and remembers that a nation which cannot feed itself calmly cannot plan calmly for anything else.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 230 words).",
+    "wordLimit": 77,
+    "keyIdeas": [
+      "Rising flour prices hit the poor first, because food takes most of their income, and quickly turn into anger at the state",
+      "Food security needs reserves, reliable data and planning, not only a good harvest",
+      "Markets will not store grain for the public good, and hoarding can turn a small gap into a crisis",
+      "The state should keep reserves, publish honest data and import early when a shortfall is expected",
+      "Policy must balance a fair return for farmers with stable prices for consumers"
+    ],
+    "modelTitle": "Food Security: Between State and Market",
+    "modelPrecis": "When flour becomes costly, the poor suffer first, since food takes most of their income, and their hardship becomes anger at the state. Food security requires reserves, reliable data and planning, not merely a harvest, because markets will not store grain for the public good and hoarding can turn a small gap into a crisis. The state should keep reserves, publish honest figures and import early, balancing fair returns for farmers with stable prices for consumers."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Neither the Centre nor the province were ready to compromise.",
+        "Neither the Centre nor the province was ready to compromise.",
+        "Neither the Centre or the province was ready to compromise."
+      ],
+      "answerIndex": 1,
+      "explanation": "When two singular subjects are joined by 'neither ... nor', the verb is singular: 'was'. 'Neither' always pairs with 'nor', not 'or'.",
+      "urdu": "Neither ... nor سے جڑے دو واحد اسموں کے ساتھ واحد فعل (was) آتا ہے، اور neither کے ساتھ ہمیشہ nor آتا ہے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The governor is assisted by an advisory ______, and the ______ of federalism requires such rule to be temporary.",
+      "options": [
+        "council … principle",
+        "counsel … principle",
+        "council … principal"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 'council' is a body of people who advise or decide; 'counsel' is advice or a lawyer. A 'principle' is a basic rule or belief; a 'principal' is the head of a school or the main sum of a loan.",
+      "urdu": "Council = مجلس/کونسل، Counsel = مشورہ یا وکیل؛ Principle = اصول، Principal = سربراہ یا اصل رقم۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "The wheat shortage did not come out of the blue; millers had warned about it months earlier. What does 'out of the blue' mean?",
+      "options": [
+        "Completely unexpectedly",
+        "From a foreign country",
+        "After careful planning"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Out of the blue' means suddenly and without any warning. The sentence says the shortage was not a surprise, because warnings had been given.",
+      "urdu": "Out of the blue = اچانک، بغیر کسی پیشگی اطلاع کے۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "In a good year Pakistan should be self-sufficient ______ wheat, yet it now has to import it.",
+      "options": [
+        "in",
+        "of",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "The fixed phrase is 'self-sufficient in' something: 'self-sufficient in wheat', 'self-sufficient in energy'.",
+      "urdu": "Self-sufficient کے بعد in آتا ہے، جیسے self-sufficient in wheat (گندم میں خود کفیل)۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "KP was placed under governor's rule for ______ initial period of two months.",
+      "options": [
+        "a",
+        "an",
+        "no article"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Initial' begins with a vowel sound, so it takes 'an'. A singular countable noun such as 'period' cannot stand without an article here.",
+      "urdu": "Initial حرفِ علت کی آواز سے شروع ہوتا ہے، اس لیے an آئے گا۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "rapprochement",
+      "pos": "noun",
+      "meaning": "The return of friendly relations between two countries after a period of tension.",
+      "urdu": "تعلقات کی بحالی",
+      "storyId": "us-pakistan-dialogue",
+      "inNews": "Pakistan and the US are restarting political talks after years of cool relations.",
+      "useIn": "Current Affairs: Pakistan-US relations or Pakistan's foreign policy since 2021.",
+      "example": "The rapprochement between Islamabad and Washington rests more on minerals and investment than on security alone.",
+      "collocations": [
+        "a rapprochement between",
+        "diplomatic rapprochement",
+        "seek a rapprochement"
+      ],
+      "confuse": "Pronounced 'ra-PROSH-mon'. It describes improving relations, not a full alliance."
+    },
+    {
+      "word": "intermediary",
+      "pos": "noun",
+      "meaning": "A person or country that helps two sides talk or reach an agreement.",
+      "urdu": "ثالث، درمیانی رابطہ کار",
+      "storyId": "us-pakistan-dialogue",
+      "inNews": "Pakistan has acted as a go-between for Washington and Tehran.",
+      "useIn": "Current Affairs: Pakistan's role in the Middle East; essay on diplomacy.",
+      "example": "Pakistan's value as an intermediary depends on keeping the trust of both sides.",
+      "collocations": [
+        "act as an intermediary",
+        "trusted intermediary",
+        "through an intermediary"
+      ],
+      "confuse": "An intermediary passes messages and builds trust; a 'mediator' more formally proposes solutions."
+    },
+    {
+      "word": "investor confidence",
+      "pos": "phrase",
+      "meaning": "How safe and profitable investors believe a country or project is.",
+      "urdu": "سرمایہ کاروں کا اعتماد",
+      "storyId": "reko-diq-attack",
+      "inNews": "The attack on foreign staff at Reko Diq raises questions about security for big investors.",
+      "useIn": "Essay on Pakistan's economy or Balochistan: the link between security and investment.",
+      "example": "Without lasting security in Balochistan, investor confidence in mega projects such as Reko Diq will remain fragile.",
+      "collocations": [
+        "boost investor confidence",
+        "erode investor confidence",
+        "restore investor confidence"
+      ]
+    },
+    {
+      "word": "condemn",
+      "pos": "verb",
+      "meaning": "To say publicly and strongly that something is wrong.",
+      "urdu": "مذمت کرنا",
+      "storyId": "reko-diq-attack",
+      "inNews": "President Zardari and other leaders publicly denounced the attack on the mining camp.",
+      "useIn": "Current Affairs: international reactions to terrorism; essay on counterterrorism.",
+      "example": "The international community was quick to condemn the attack, but condemnation must be followed by cooperation.",
+      "collocations": [
+        "strongly condemn",
+        "condemn an attack",
+        "widely condemned"
+      ],
+      "confuse": "Do not confuse with 'contemn' (to treat with contempt), which is rare."
+    },
+    {
+      "word": "procurement",
+      "pos": "noun",
+      "meaning": "The buying of goods by a government or organisation, such as wheat bought from farmers.",
+      "urdu": "سرکاری خریداری",
+      "storyId": "wheat-crisis",
+      "inNews": "The government stopped buying wheat from farmers on a large scale early in 2026.",
+      "useIn": "Essay on food security or agriculture: the role of the state in markets.",
+      "example": "Ending wheat procurement without a backup plan left the country with thin reserves.",
+      "collocations": [
+        "wheat procurement",
+        "procurement price",
+        "public procurement"
+      ]
+    },
+    {
+      "word": "shortfall",
+      "pos": "noun",
+      "meaning": "The amount by which supply is less than what is needed.",
+      "urdu": "کمی، قلت",
+      "storyId": "wheat-crisis",
+      "inNews": "Millers warned of a gap of up to 3 million tonnes before the next harvest.",
+      "useIn": "Economy answers: food, energy or revenue gaps.",
+      "example": "Early imports could have covered the wheat shortfall at a much lower cost.",
+      "collocations": [
+        "a shortfall of",
+        "revenue shortfall",
+        "meet a shortfall"
+      ],
+      "confuse": "'Shortfall' is a gap in amount; 'shortcoming' is a fault or weakness."
+    },
+    {
+      "word": "hoarding",
+      "pos": "noun",
+      "meaning": "Secretly storing large amounts of goods to sell later at higher prices.",
+      "urdu": "ذخیرہ اندوزی",
+      "storyId": "wheat-crisis",
+      "inNews": "Action against hoarding is one of the steps suggested to calm wheat prices.",
+      "useIn": "Essay on inflation or governance: market failures and weak enforcement.",
+      "example": "Hoarding turns a small supply gap into a crisis when the state fails to monitor stocks.",
+      "collocations": [
+        "crack down on hoarding",
+        "hoarding and profiteering",
+        "prevent hoarding"
+      ]
+    },
+    {
+      "word": "food security",
+      "pos": "phrase",
+      "meaning": "A situation in which all people can reliably get enough safe and affordable food.",
+      "urdu": "غذائی تحفظ",
+      "storyId": "wheat-crisis",
+      "inNews": "Rising flour prices are described as a direct threat to households and food security.",
+      "useIn": "Essay on food security, climate change or poverty: introduction and definition.",
+      "example": "Food security is not only about production; it also depends on reserves, prices and access.",
+      "collocations": [
+        "ensure food security",
+        "threat to food security",
+        "national food security"
+      ]
+    },
+    {
+      "word": "proclamation",
+      "pos": "noun",
+      "meaning": "An official public announcement, especially one by a head of state.",
+      "urdu": "سرکاری اعلان، فرمان",
+      "storyId": "kp-governor-rule",
+      "inNews": "Governor's rule in KP began with a presidential order on October 11.",
+      "useIn": "Pakistan Affairs or constitutional law: emergency provisions under Articles 232 and 234.",
+      "example": "Under Article 234, the President issues a proclamation when a provincial government cannot function under the Constitution.",
+      "collocations": [
+        "issue a proclamation",
+        "proclamation of emergency",
+        "revoke a proclamation"
+      ]
+    },
+    {
+      "word": "lapse",
+      "pos": "verb",
+      "meaning": "To end or stop being valid because it was not renewed in time.",
+      "urdu": "ختم ہو جانا، کالعدم ہونا",
+      "storyId": "kp-governor-rule",
+      "inNews": "If parliament does not approve the extension in time, governor's rule will end on its own.",
+      "useIn": "Constitutional law answers: time limits on emergency powers and ordinances.",
+      "example": "An ordinance will lapse unless parliament approves it within the time the Constitution allows.",
+      "collocations": [
+        "allowed to lapse",
+        "lapse automatically",
+        "the proclamation lapses"
+      ],
+      "confuse": "As a noun, 'lapse' also means a small mistake: 'a lapse in judgement'."
+    }
+  ]
+}
