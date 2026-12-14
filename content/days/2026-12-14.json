@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-14",
+  "brief": [
+    {
+      "id": "national-health-compact-2030",
+      "headline": "Pakistan pledges to raise public health spending by 2030 under a new National Health Compact",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2050907/pakistan-pledges-higher-health-spending-by-2030",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Health: financing and universal coverage",
+      "summary": "At the second Universal Health Coverage High-Level Forum in Tokyo on Saturday, Pakistan announced a new National Health Compact and pledged to increase public health spending by 2030. The goal is wider coverage and less out-of-pocket spending by patients. Federal and provincial governments will strengthen primary healthcare, invest in frontline health workers, expand digital health systems and work with private providers. The compact accepts that health is a devolved subject and that each province has different needs. Health Minister Syed Mustafa Kamal stressed stronger domestic financing for health. A World Bank report released the same day said health aid given outside government budgets fell 17 per cent in low-income countries and 26 per cent in lower-middle-income countries in 2025.",
+      "whyItMatters": "Health financing, universal health coverage and the effects of devolution are standard topics in Pakistan Affairs and in essays on governance and human development. The story links a domestic pledge to a global trend: as foreign aid shrinks, countries must pay for health from their own budgets.",
+      "urduNote": "پاکستان نے ٹوکیو میں نیا قومی ہیلتھ کمپیکٹ پیش کیا اور 2030 تک صحت پر سرکاری اخراجات بڑھانے کا وعدہ کیا تاکہ مریضوں کو اپنی جیب سے کم خرچ کرنا پڑے۔",
+      "modelPoints": [
+        {
+          "point": "At the second UHC High-Level Forum in Tokyo, Pakistan announced a National Health Compact and pledged to raise public health spending by 2030.",
+          "why": "The core news, with place and target year.",
+          "alts": [
+            "Pakistan promised in Tokyo to increase government spending on health by 2030 through a new National Health Compact.",
+            "A National Health Compact unveiled at a Tokyo forum commits Pakistan to higher public health spending by 2030."
+          ],
+          "keyTerms": [
+            "2030"
+          ]
+        },
+        {
+          "point": "The aim is to expand health coverage and reduce out-of-pocket expenditure, the money patients pay from their own pockets.",
+          "why": "Explains why the pledge matters to ordinary citizens.",
+          "alts": [
+            "The compact seeks to cover more people and cut what families spend from their own pockets on treatment.",
+            "Higher public spending is meant to lower out-of-pocket costs and widen health coverage."
+          ],
+          "keyTerms": [
+            "out-of-pocket"
+          ]
+        },
+        {
+          "point": "Federal and provincial governments will strengthen primary healthcare, invest in frontline health workers, expand digital health and engage private providers.",
+          "why": "The four practical measures, useful for a solutions paragraph.",
+          "alts": [
+            "The plan focuses on primary healthcare, frontline health workers, digital health systems and partnership with the private sector.",
+            "Both tiers of government will invest in primary care, health workers and digital health, and bring in private providers."
+          ],
+          "keyTerms": [
+            "primary healthcare"
+          ]
+        },
+        {
+          "point": "The compact recognises that health is devolved in Pakistan and that each province has different needs, so ownership is shared.",
+          "why": "Links the story to the 18th Amendment and federalism.",
+          "alts": [
+            "Because health is a provincial subject after devolution, the compact is jointly owned by the Centre and the provinces.",
+            "The compact accepts Pakistan's devolved health system and the different needs of each province."
+          ],
+          "keyTerms": [
+            "devolved"
+          ]
+        },
+        {
+          "point": "A World Bank report said health aid outside government budgets fell 17 per cent in low-income and 26 per cent in lower-middle-income countries in 2025.",
+          "why": "Global evidence that countries must rely more on domestic financing.",
+          "alts": [
+            "Off-budget health aid dropped by 17pc in low-income countries and 26pc in lower-middle-income countries in 2025, the World Bank found.",
+            "According to the World Bank, aid cuts reduced health aid by 26 per cent in lower-middle-income countries like Pakistan in 2025."
+          ],
+          "keyTerms": [
+            "26 per cent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kp-unsafe-school-buildings",
+      "headline": "Survey finds over 1,000 school buildings in Khyber Pakhtunkhwa unsafe",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2050817/over-1000-school-buildings-in-kp-declared-hazardous",
+      "syllabus": "Essay theme",
+      "topic": "Education: school safety and regulation",
+      "summary": "A survey in Khyber Pakhtunkhwa has found 1,075 school buildings unsafe, 700 private and 375 government, and another 7,216 that need repairs. The private school data was gathered after 31 students died when a roof collapsed at a private school in Dir Colony, Peshawar, in October. The Education Monitoring Authority inspected 10,592 of the province's 12,123 private schools. Unsafe government schools have been closed and their pupils moved to nearby schools; an official estimated that rebuilding government school buildings would cost about Rs15 billion. The Private Schools Regulatory Authority has suspended the registration of unsafe private schools and given owners two months to submit a building fitness certificate.",
+      "whyItMatters": "Essays on education usually discuss enrolment and quality, but this story adds a basic point: children cannot learn in buildings that may fall on them. It is also a case study in reactive governance, where inspection and rules came only after a tragedy, and in regulating the private sector.",
+      "urduNote": "خیبر پختونخوا کے سروے میں 1,075 اسکول عمارتیں غیر محفوظ قرار پائیں؛ پشاور میں چھت گرنے سے 31 طلبہ کی موت کے بعد نجی اسکولوں کو دو ماہ میں عمارت کا فٹنس سرٹیفکیٹ جمع کرانے کا حکم دیا گیا ہے۔",
+      "modelPoints": [
+        {
+          "point": "A survey in Khyber Pakhtunkhwa declared 1,075 school buildings unsafe, 700 private and 375 government, and found 7,216 more needing repairs.",
+          "why": "The scale of the problem in one line.",
+          "alts": [
+            "Over a thousand KP school buildings, 1,075 in all, were found unsafe, and 7,216 need repairs.",
+            "In KP, 700 private and 375 government school buildings were declared unsafe in a survey."
+          ],
+          "keyTerms": [
+            "1,075"
+          ]
+        },
+        {
+          "point": "The inspection of private schools followed the death of 31 students in a roof collapse at a private school in Peshawar's Dir Colony.",
+          "why": "Shows the tragedy that triggered action.",
+          "alts": [
+            "The survey came after a school roof collapsed in Dir Colony, Peshawar, killing 31 students.",
+            "Thirty-one students died when a private school roof fell in Peshawar, which led to the checks."
+          ],
+          "keyTerms": [
+            "31"
+          ]
+        },
+        {
+          "point": "The Education Monitoring Authority inspected 10,592 of KP's 12,123 private schools.",
+          "why": "Shows how wide the check was.",
+          "alts": [
+            "KP's Education Monitoring Authority checked 10,592 private schools out of 12,123.",
+            "Inspectors from the EMA visited 10,592 private schools, most of the province's 12,123."
+          ],
+          "keyTerms": [
+            "10,592"
+          ]
+        },
+        {
+          "point": "Unsafe government schools were closed and their students shifted, while rebuilding government school buildings would cost about Rs15 billion.",
+          "why": "The public sector's response and its cost.",
+          "alts": [
+            "The education department closed unsafe government schools and says rebuilding them will need around Rs15 billion.",
+            "Students of unsafe state schools were moved to nearby schools; reconstruction is estimated at Rs15bn."
+          ],
+          "keyTerms": [
+            "Rs15"
+          ]
+        },
+        {
+          "point": "The Private Schools Regulatory Authority suspended the registration of unsafe private schools and gave owners two months to submit a fitness certificate.",
+          "why": "The regulatory response, useful for a solutions paragraph.",
+          "alts": [
+            "Unsafe private schools lost their registration and must show a building fitness certificate within two months.",
+            "PSRA suspended unsafe private schools and set a two-month deadline for a fitness certificate."
+          ],
+          "keyTerms": [
+            "fitness certificate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pakistan-russia-outreach",
+      "headline": "Five reasons Pakistan is reaching out to Russia, and why progress will be slow",
+      "source": "Dawn (opinion, Khurram Abbas)",
+      "url": "https://www.dawn.com/news/2050874/islamabads-moscow-outreach",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy: Pakistan and Russia",
+      "summary": "In a Dawn column, Khurram Abbas explains why Pakistan, a Cold War rival of Moscow, now wants closer ties, pointing to the recent Moscow visit of PM Shehbaz Sharif and Field Marshal Asim Munir. He gives five reasons: hedging between Washington and Beijing in a multipolar world; Russian support in Eurasian bodies, such as the SCO, which Pakistan fully joined in 2017; connectivity, with Pakistan offering access to the Arabian Sea and seeking discounted oil, LNG and wheat; Russia's positive public image in Pakistan; and Afghanistan, as Russia in July 2025 became the only country to formally recognise the Taliban government. He warns that sanctions, IMF dependence, Russia's ties with India and different threat perceptions will keep progress slow.",
+      "whyItMatters": "Pakistan's relations with major powers are a core Current Affairs topic, and questions often ask about a 'balanced' or 'multi-aligned' foreign policy. This column gives a ready structure: reasons for the outreach followed by its limits, which is exactly how a good exam answer should be organised.",
+      "urduNote": "خرم عباس کے مطابق پاکستان توازن، یوریشیائی اداروں، رابطہ کاری، عوامی رائے اور افغانستان کی وجہ سے روس کے قریب جا رہا ہے، مگر پابندیاں اور روس کے بھارت سے تعلقات پیش رفت کو سست رکھیں گے۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan is seeking closer ties with Russia, its Cold War rival, as shown by the recent Moscow visit of PM Shehbaz Sharif and Field Marshal Asim Munir.",
+          "why": "The development and the evidence for it.",
+          "alts": [
+            "Shehbaz Sharif and Asim Munir recently visited Moscow, showing Pakistan wants a working partnership with Russia.",
+            "Once on opposite sides in the Cold War, Pakistan and Russia are now moving closer, marked by a high-level visit to Moscow."
+          ],
+          "keyTerms": [
+            "Moscow"
+          ]
+        },
+        {
+          "point": "Pakistan wants to hedge between the US and China and pursue a balanced, multi-aligned foreign policy in a multipolar world.",
+          "why": "The first and broadest reason.",
+          "alts": [
+            "Islamabad sees Russia as a way to balance its reliance on Washington and Beijing in a multipolar order.",
+            "Hedging is a key motive: Pakistan does not want to depend only on the US or China."
+          ],
+          "keyTerms": [
+            "multipolar"
+          ]
+        },
+        {
+          "point": "Russia backed Pakistan's full SCO membership in 2017, and Pakistan now wants its support for BRICS Plus and Nuclear Suppliers Group membership.",
+          "why": "The institutional reason, with a date.",
+          "alts": [
+            "With Russian and Chinese support Pakistan became a full SCO member in 2017; it now seeks Moscow's help to join BRICS Plus and the NSG.",
+            "Pakistan hopes Russia will back its bids for BRICS Plus and the Nuclear Suppliers Group, as it did for the SCO in 2017."
+          ],
+          "keyTerms": [
+            "SCO"
+          ]
+        },
+        {
+          "point": "Russia became the first and only country to formally recognise the Taliban government in July 2025, giving it leverage that Pakistan wants on Afghanistan and the TTP.",
+          "why": "Links the outreach to Pakistan's security concerns.",
+          "alts": [
+            "Since July 2025 Russia is the only state to recognise the Taliban, so Pakistan wants its help on the TTP problem.",
+            "Pakistan hopes Moscow, which formally recognised the Taliban government, can help press Kabul over the TTP."
+          ],
+          "keyTerms": [
+            "Taliban"
+          ]
+        },
+        {
+          "point": "Western sanctions, Pakistan's IMF dependence, Russia's close ties with India and different threat perceptions will keep the relationship slow-moving.",
+          "why": "The limits, needed for a balanced answer.",
+          "alts": [
+            "Sanctions on Russia and Pakistan's reliance on the IMF limit how far ties can go, along with Moscow's links to India.",
+            "Progress will be slow because of sanctions, India's influence in Moscow and different views on the Taliban and TTP."
+          ],
+          "keyTerms": [
+            "sanctions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pakistan-open-data-ranking",
+      "headline": "Pakistan climbs 33 places in a global ranking of open official data",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2050904/pakistan-climbs-33-places-in-global-open-data-rankings",
+      "syllabus": "Essay theme",
+      "topic": "Governance: data, transparency and technology",
+      "summary": "Pakistan has risen 33 places to 116th in the Open Data Inventory (ODIN) 2026-27, compiled by Open Data Watch, which measures how much official data countries publish and how accessible it is. In 2024 Pakistan was 149th and last in South Asia; it is now joint third in the region, sharing a score of 54 with Nepal, Maldives and Sri Lanka. India leads South Asia, ranking 63rd with 69. Pakistan scored 55 on openness, second in the region, but only 53 on coverage, sixth of eight. The Pakistan Bureau of Statistics welcomed the result, citing better online access, wider release of census and survey data, and data literacy work through DataFest.",
+      "whyItMatters": "Good policy needs good data. This story is useful for essays on governance, transparency, the right to information and evidence-based policymaking, and it gives a specific figure to show both progress and the remaining gap.",
+      "urduNote": "اوپن ڈیٹا انوینٹری میں پاکستان 33 درجے بہتری کے ساتھ 116ویں نمبر پر آ گیا؛ ڈیٹا تک رسائی بہتر ہوئی ہے مگر مختلف شعبوں کا ڈیٹا جمع کرنے میں پاکستان اب بھی پیچھے ہے۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan rose 33 places to 116th in the Open Data Inventory (ODIN) 2026-27 compiled by Open Data Watch.",
+          "why": "The headline fact with the index name.",
+          "alts": [
+            "In ODIN 2026-27 Pakistan jumped 33 places and now ranks 116th.",
+            "Open Data Watch's Open Data Inventory places Pakistan 116th, up 33 places."
+          ],
+          "keyTerms": [
+            "116th"
+          ]
+        },
+        {
+          "point": "In 2024 Pakistan was 149th and last in South Asia; it is now joint third in the region with a score of 54.",
+          "why": "Shows the size of the improvement.",
+          "alts": [
+            "Pakistan moved from 149th and bottom of South Asia in 2024 to joint third in the region.",
+            "With a score of 54, Pakistan now shares third place in South Asia, up from last place and 149th in 2024."
+          ],
+          "keyTerms": [
+            "149th"
+          ]
+        },
+        {
+          "point": "India leads South Asia, ranking 63rd globally with a score of 69.",
+          "why": "A regional comparison examiners value.",
+          "alts": [
+            "India is the region's best performer at 63rd with 69 points.",
+            "South Asia is led by India, which ranks 63rd and scores 69."
+          ],
+          "keyTerms": [
+            "63rd"
+          ]
+        },
+        {
+          "point": "Pakistan scored 55 on openness, second in South Asia, but only 53 on coverage, sixth of eight, so it needs to collect a wider range of data.",
+          "why": "Identifies the weak area, which makes an answer analytical.",
+          "alts": [
+            "Pakistan does well on openness (55) but poorly on data coverage (53), ranking sixth of eight in South Asia on coverage.",
+            "The gap between openness and coverage shows Pakistan publishes data more openly than it collects it."
+          ],
+          "keyTerms": [
+            "coverage"
+          ]
+        },
+        {
+          "point": "The Pakistan Bureau of Statistics credited better online access, wider release of census and survey data, and data literacy efforts such as DataFest.",
+          "why": "Shows what reforms produced the result.",
+          "alts": [
+            "PBS said improved online access and the release of census and survey data helped Pakistan's ranking.",
+            "The PBS welcomed the ranking and pointed to open data for research, dashboards and its DataFest data literacy drive."
+          ],
+          "keyTerms": [
+            "Pakistan Bureau of Statistics"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Counting what counts",
+    "passage": "A government that does not know its people cannot serve them well. Before a ruler can decide where to build a school, how many doctors to train or which families need help, someone must first count, measure and record. Statistics, often dismissed as dull tables of figures, are in fact the eyes of the state.\n\nYet data has value only when it is accurate, timely and open. Numbers collected carefully but locked away in offices help nobody. When official figures are published in a form that citizens, journalists and researchers can use, they become a tool of accountability. People can check whether promises were kept, whether funds reached the poor and whether a policy actually worked.\n\nOpenness alone, however, is not enough. A country may publish everything it collects and still know very little, because it has never measured the things that matter most, such as learning in classrooms, the health of mothers or the work done by women at home. What is not counted is easily ignored, and those who are ignored are usually the weakest.\n\nGood data therefore requires more than modern websites. It requires trained statisticians, independence from political pressure, and citizens who can read a chart without being misled by it. A nation that invests in honest numbers is investing in honest decisions, and in the trust between rulers and the ruled.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 230 words).",
+    "wordLimit": 75,
+    "keyIdeas": [
+      "A state needs accurate data to plan and serve its people",
+      "Data is useful only when it is accurate, timely and open",
+      "Open data lets citizens hold the government accountable",
+      "Openness is not enough if important things such as learning, maternal health and women's work are never measured",
+      "Good data needs skilled statisticians, independence and data-literate citizens, and it builds trust"
+    ],
+    "modelTitle": "Honest Numbers, Honest Government",
+    "modelPrecis": "A state cannot serve its people without accurate information about them. Data helps only when reliable, timely and public; open figures let citizens check promises, spending and results. Yet openness is insufficient if vital matters such as learning, maternal health and women's domestic work are never measured, for the uncounted, usually the weakest, are neglected. Reliable data needs skilled statisticians, political independence and data-literate citizens, and it builds public trust."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "If the buildings were inspected earlier, the tragedy could have been avoided.",
+        "If the buildings had been inspected earlier, the tragedy could have been avoided.",
+        "If the buildings would have been inspected earlier, the tragedy could have been avoided."
+      ],
+      "answerIndex": 1,
+      "explanation": "This is a third conditional, about an unreal past. The 'if' clause takes the past perfect ('had been inspected') and the main clause takes 'could/would have' + past participle. Never use 'would have' in the 'if' clause.",
+      "urdu": "ماضی کی غیر حقیقی شرط میں if کے بعد had + تیسری فارم آتی ہے، would have نہیں۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "Official surveys and open data should ______ each other, not compete.",
+      "options": [
+        "compliment",
+        "complement",
+        "complimentary"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Complement' means to complete or go well with something. 'Compliment' means to praise. 'Complimentary' means free of charge or expressing praise.",
+      "urdu": "Complement = تکمیل کرنا؛ Compliment = تعریف کرنا؛ Complimentary = مفت یا تعریفی۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "\"By reaching out to Moscow, Pakistan shows it does not want to put all its eggs in one basket.\" What does the idiom mean?",
+      "options": [
+        "To depend completely on a single option or partner",
+        "To waste resources on a risky plan",
+        "To hide one's real intentions from allies"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Put all your eggs in one basket' means to rely entirely on one thing, so that if it fails you lose everything. Not doing so means spreading risk, which is what hedging in foreign policy is about.",
+      "urdu": "Put all eggs in one basket = سارا انحصار ایک ہی چیز پر کر دینا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "The health minister reaffirmed the government's commitment ______ universal health coverage.",
+      "options": [
+        "to",
+        "for",
+        "with"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Commitment' takes 'to': commitment to reform, commitment to peace. The verb works the same way: 'committed to' + noun or -ing form.",
+      "urdu": "Commitment اور committed کے بعد to آتا ہے، جیسے commitment to reform۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "Pakistan became ______ full member of the Shanghai Cooperation Organisation in 2017.",
+      "options": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answerIndex": 0,
+      "explanation": "The SCO has many full members, so Pakistan is one of them: 'a full member'. 'An' is wrong because 'full' begins with a consonant sound, and 'the' would wrongly suggest Pakistan is the only full member.",
+      "urdu": "کئی اراکین میں سے ایک ہو تو a آتا ہے؛ full کی آواز حرفِ صحیح سے شروع ہوتی ہے، اس لیے an نہیں۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "out-of-pocket",
+      "pos": "adjective",
+      "meaning": "Paid directly by a person from their own money, not by the state or insurance.",
+      "urdu": "اپنی جیب سے ادا کیا گیا",
+      "storyId": "national-health-compact-2030",
+      "inNews": "Pakistan's health pledge aims to cut what patients pay from their own pockets.",
+      "useIn": "Essay on health or poverty: problems section; Pakistan Affairs answer on social sector.",
+      "example": "High out-of-pocket spending on treatment pushes many Pakistani families below the poverty line.",
+      "collocations": [
+        "out-of-pocket expenditure",
+        "out-of-pocket costs",
+        "reduce out-of-pocket spending"
+      ]
+    },
+    {
+      "word": "universal health coverage",
+      "pos": "noun phrase",
+      "meaning": "A system where everyone can get the health care they need without facing financial hardship.",
+      "urdu": "سب کے لیے صحت کی سہولت",
+      "storyId": "national-health-compact-2030",
+      "inNews": "Pakistan made its health pledge at a forum on universal health coverage in Tokyo.",
+      "useIn": "Essay on human development or the SDGs: solutions section.",
+      "example": "Universal health coverage cannot be achieved while public spending on health remains so low.",
+      "collocations": [
+        "achieve universal health coverage",
+        "progress towards universal health coverage"
+      ],
+      "confuse": "Often shortened to UHC; write it in full the first time in an exam answer."
+    },
+    {
+      "word": "dilapidated",
+      "pos": "adjective",
+      "meaning": "Old and in very bad condition because nobody has repaired it.",
+      "urdu": "خستہ حال، بوسیدہ",
+      "storyId": "kp-unsafe-school-buildings",
+      "inNews": "Over 1,000 school buildings in KP were found unsafe and thousands more need repairs.",
+      "useIn": "Essay on education: body paragraph on infrastructure and learning environment.",
+      "example": "No reform of the curriculum will help children who study in dilapidated classrooms.",
+      "collocations": [
+        "dilapidated building",
+        "dilapidated condition",
+        "dilapidated infrastructure"
+      ]
+    },
+    {
+      "word": "oversight",
+      "pos": "noun",
+      "meaning": "The job of watching and checking that rules are followed. (It can also mean a mistake made by not noticing something.)",
+      "urdu": "نگرانی",
+      "storyId": "kp-unsafe-school-buildings",
+      "inNews": "Private school buildings were checked only after a deadly roof collapse in Peshawar.",
+      "useIn": "Essay on governance or regulation: problems section.",
+      "example": "Weak oversight of private schools allowed unsafe buildings to remain open for years.",
+      "collocations": [
+        "regulatory oversight",
+        "lack of oversight",
+        "parliamentary oversight"
+      ],
+      "confuse": "'Oversight' (checking) is the opposite of 'overlook' (fail to notice), even though an 'oversight' can also mean a careless mistake."
+    },
+    {
+      "word": "hedging",
+      "pos": "noun",
+      "meaning": "Reducing risk by keeping good relations with several sides instead of depending on one.",
+      "urdu": "خطرات سے بچاؤ کے لیے توازن رکھنا",
+      "storyId": "pakistan-russia-outreach",
+      "inNews": "Pakistan's outreach to Russia is partly a way to balance its ties with the US and China.",
+      "useIn": "Current Affairs answer on Pakistan's foreign policy or great-power rivalry.",
+      "example": "For a middle power like Pakistan, hedging between rival powers is safer than joining one bloc.",
+      "collocations": [
+        "strategic hedging",
+        "hedging strategy",
+        "hedge against risk"
+      ]
+    },
+    {
+      "word": "multipolar",
+      "pos": "adjective",
+      "meaning": "Having several centres of power rather than one or two.",
+      "urdu": "کثیر قطبی",
+      "storyId": "pakistan-russia-outreach",
+      "inNews": "The column says Pakistan sees Russia as a partner in a multipolar world.",
+      "useIn": "Essay on the changing world order; International Relations answer on the post-Cold War system.",
+      "example": "A multipolar world gives smaller states more room to bargain, but also more uncertainty.",
+      "collocations": [
+        "multipolar world",
+        "multipolar order",
+        "emerging multipolar system"
+      ],
+      "confuse": "Unipolar = one power; bipolar = two powers (as in the Cold War); multipolar = several."
+    },
+    {
+      "word": "leverage",
+      "pos": "noun",
+      "meaning": "Influence that helps you get what you want from someone else.",
+      "urdu": "اثر و رسوخ، دباؤ ڈالنے کی صلاحیت",
+      "storyId": "pakistan-russia-outreach",
+      "inNews": "Russia's recognition of the Taliban gives it influence that Pakistan hopes to use on the TTP.",
+      "useIn": "Current Affairs answer on Afghanistan or diplomacy: analysis paragraph.",
+      "example": "Pakistan has limited leverage over Kabul unless regional powers act together.",
+      "collocations": [
+        "diplomatic leverage",
+        "use leverage",
+        "gain leverage over"
+      ]
+    },
+    {
+      "word": "scepticism",
+      "pos": "noun",
+      "meaning": "Doubt about whether something is true, good or trustworthy.",
+      "urdu": "شک، بے اعتمادی",
+      "storyId": "pakistan-russia-outreach",
+      "inNews": "The column says many Pakistanis view the US with doubt because of past experiences.",
+      "useIn": "Essay on Pakistan-US relations or public opinion and foreign policy.",
+      "example": "Public scepticism about the United States has deep roots in Pakistan's Cold War experience.",
+      "collocations": [
+        "widespread scepticism",
+        "view with scepticism",
+        "healthy scepticism"
+      ],
+      "confuse": "British spelling is 'scepticism', American is 'skepticism'; use one spelling throughout your paper."
+    },
+    {
+      "word": "evidence-based",
+      "pos": "adjective",
+      "meaning": "Based on facts and data, not on guesses or opinions.",
+      "urdu": "شواہد پر مبنی",
+      "storyId": "pakistan-open-data-ranking",
+      "inNews": "Pakistan's statistics bureau says open data supports better policymaking and research.",
+      "useIn": "Essay on governance: solutions section or conclusion.",
+      "example": "Evidence-based policymaking is impossible when the state does not collect reliable data.",
+      "collocations": [
+        "evidence-based policy",
+        "evidence-based decisions",
+        "evidence-based approach"
+      ]
+    },
+    {
+      "word": "data literacy",
+      "pos": "noun phrase",
+      "meaning": "The ability to read, understand and question data, charts and figures.",
+      "urdu": "اعداد و شمار سمجھنے کی صلاحیت",
+      "storyId": "pakistan-open-data-ranking",
+      "inNews": "The PBS listed data literacy events such as DataFest among its efforts.",
+      "useIn": "Essay on education for the digital age or on fake news.",
+      "example": "Without data literacy, citizens can be misled by a single misleading chart on social media.",
+      "collocations": [
+        "promote data literacy",
+        "improve data literacy",
+        "data literacy skills"
+      ]
+    }
+  ]
+}
