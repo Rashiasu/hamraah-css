@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-15",
+  "brief": [
+    {
+      "id": "sbp-policy-rate-held-12pc",
+      "headline": "State Bank keeps the policy rate unchanged at 12 per cent",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Economy: monetary policy and inflation",
+      "summary": "On Monday the State Bank of Pakistan left its policy rate at 12 per cent. At its previous meeting it had raised the rate by 50 basis points from 11.5 per cent, a move analysts called precautionary in the face of a global oil shock. The IMF, when it approved a disbursement of about $1.2 billion the week before, advised the SBP to stay ready to tighten further if needed so that inflation expectations stay anchored. Since mid-2024 the SBP has cut rates by a total of 1,050 basis points from a record 22 per cent in June 2023. In a Topline Securities poll, 92 per cent of market participants expected no change.",
+      "whyItMatters": "Interest rates, inflation and the IMF programme are central to any Pakistan economy question. The story shows how a central bank balances two goals: keeping prices stable when oil is costly, and not choking growth and borrowing with rates that are too high.",
+      "urduNote": "اسٹیٹ بینک نے شرحِ سود 12 فیصد پر برقرار رکھی؛ آئی ایم ایف نے مشورہ دیا ہے کہ مہنگائی کی توقعات قابو میں رکھنے کے لیے ضرورت پڑنے پر شرح مزید بڑھانے کو تیار رہیں۔",
+      "modelPoints": [
+        {
+          "point": "The State Bank of Pakistan kept its policy rate unchanged at 12 per cent.",
+          "why": "The core decision.",
+          "alts": [
+            "The SBP held the interest rate steady at 12pc.",
+            "Pakistan's central bank decided not to change the key rate, which stays at 12 per cent."
+          ],
+          "keyTerms": [
+            "12"
+          ]
+        },
+        {
+          "point": "At its previous meeting the SBP had raised the rate by 50 basis points from 11.5 per cent, a hike analysts saw as a precaution against the global oil shock.",
+          "why": "Gives the recent direction of policy and the reason behind it.",
+          "alts": [
+            "The rate was increased from 11.5pc to 12pc last time as a precautionary step because of high oil prices.",
+            "Before this hold, the SBP made a 50 bps hike to guard against an oil price shock."
+          ],
+          "keyTerms": [
+            "11.5"
+          ]
+        },
+        {
+          "point": "While approving about $1.2 billion, the IMF told the SBP to be ready to tighten further if needed to keep inflation expectations anchored.",
+          "why": "Links monetary policy to the IMF programme.",
+          "alts": [
+            "The IMF, releasing around $1.2bn, asked the State Bank to stay prepared to raise rates again to control inflation expectations.",
+            "IMF advice is that the SBP should be willing to tighten policy further so people do not expect high inflation."
+          ],
+          "keyTerms": [
+            "IMF"
+          ]
+        },
+        {
+          "point": "Since mid-2024 the SBP has cut rates by a total of 1,050 basis points from a record high of 22 per cent in June 2023.",
+          "why": "Puts today's rate in historical context.",
+          "alts": [
+            "The policy rate has come down from a record 22pc in June 2023 after cuts of 1,050 bps in total.",
+            "Rates were slashed from the 22 per cent peak of 2023 as inflation eased sharply."
+          ],
+          "keyTerms": [
+            "22"
+          ]
+        },
+        {
+          "point": "The decision matched market expectations: 92 per cent of participants in a Topline Securities poll expected no change.",
+          "why": "Shows the decision was predictable, which supports market stability.",
+          "alts": [
+            "Most analysts, 92pc in Topline's survey, had predicted the rate would stay the same.",
+            "A Topline poll found 92 per cent of respondents expected the SBP to hold the rate."
+          ],
+          "keyTerms": [
+            "92"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afghanistan-women-doctors-crisis",
+      "headline": "Afghanistan faces a future with too few women doctors to treat women",
+      "source": "Dawn (AFP)",
+      "url": "https://www.dawn.com/news/2051169/its-not-possible-without-them-nightmare-of-afghanistan-with-no-women-doctors-looms",
+      "syllabus": "Essay theme",
+      "topic": "Gender: women's education and health care",
+      "summary": "An AFP investigation finds Afghanistan heading towards a health disaster for women. Male doctors may treat women only in essential cases, while women medics are leaving or being pushed out by Taliban restrictions. Medical schools are closed to women and girls cannot study beyond primary level, so replacements cannot be trained. The UN estimates the country will have lost 5,400 women health workers by 2030 and expects 40 per cent of primary health facilities to shut by the end of the year because of a funding shortfall. Women need a male relative to travel more than 78 km. Doctors warn of disaster within five years. The health ministry denies any clinic lacks a female doctor.",
+      "whyItMatters": "This is a strong case study for essays on women's education, gender equality and human development. It shows that denying girls schooling is not only a rights issue: it destroys the supply of future doctors and nurses and puts the lives of mothers and children at risk.",
+      "urduNote": "افغانستان میں طالبان کی پابندیوں کی وجہ سے خواتین ڈاکٹر کم ہو رہی ہیں اور لڑکیوں کے لیے میڈیکل تعلیم بند ہے؛ اقوامِ متحدہ کے مطابق 2030 تک 5,400 خواتین طبی عملہ کم ہو جائے گا۔",
+      "modelPoints": [
+        {
+          "point": "In Afghanistan male doctors may treat women only in essential cases, while women medics are leaving or being pushed out by Taliban restrictions.",
+          "why": "Explains why the shortage of women doctors is so serious.",
+          "alts": [
+            "Women patients largely depend on female medics, but Taliban rules are driving women health workers out.",
+            "Since men may treat women only when essential, the loss of women doctors leaves many women without care."
+          ],
+          "keyTerms": [
+            "Taliban"
+          ]
+        },
+        {
+          "point": "The UN estimates Afghanistan will have lost 5,400 women healthcare workers by 2030.",
+          "why": "The key figure showing the scale of the crisis.",
+          "alts": [
+            "By 2030 the country is expected to lose 5,400 female health workers, according to the UN.",
+            "UN estimates say 5,400 women in the health workforce will be gone by 2030."
+          ],
+          "keyTerms": [
+            "5,400"
+          ]
+        },
+        {
+          "point": "Medical schools are closed to women and girls are barred from education beyond primary level, so no replacements can be trained.",
+          "why": "Links the education ban to the future health system.",
+          "alts": [
+            "Because girls cannot study after primary school and women cannot attend medical school, new women doctors cannot be produced.",
+            "The ban on girls' secondary and medical education cuts off the supply of future female medics."
+          ],
+          "keyTerms": [
+            "medical schools"
+          ]
+        },
+        {
+          "point": "The UN expects 40 per cent of primary health facilities to close by the end of the year because of a major funding shortfall.",
+          "why": "Shows that the crisis is also financial.",
+          "alts": [
+            "A funding gap may force 40pc of Afghanistan's primary health centres to shut this year, the UN says.",
+            "Two in five primary health facilities could close due to lack of money."
+          ],
+          "keyTerms": [
+            "40"
+          ]
+        },
+        {
+          "point": "Women must travel with a close male relative beyond 78 km, which limits access to care, though the health ministry denies any clinic lacks a female doctor.",
+          "why": "Adds the movement restriction and the official denial for a balanced answer.",
+          "alts": [
+            "Travel rules requiring a male guardian for trips over 78 km make it harder for women to reach doctors.",
+            "The Taliban health ministry says there is no shortage, but women cannot travel more than 78 km without a mahram."
+          ],
+          "keyTerms": [
+            "78"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diamer-bhasha-dam-bond",
+      "headline": "Wapda plans another $500m bond as the cost of Diamer-Bhasha dam more than doubles",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2051117",
+      "syllabus": "Essay theme",
+      "topic": "Water: storage, scarcity and financing",
+      "summary": "Wapda is preparing a second $500 million international bond for the Diamer-Bhasha dam, after a first $500m green bond in 2021. In a written reply to the National Assembly, Water Resources Minister Muhammad Moeen Wattoo said the dam's cost had risen 134 per cent, from Rs479.686 billion to Rs1.122 trillion, because of rupee devaluation, interest during construction and extra security. Main civil works are now targeted for December 2030. Per capita water availability fell from about 5,260 cubic metres in 1951 to about 899 in 2025, making Pakistan water scarce. Pakistan can store water for only about 30 days, against 170 for India. The dam will add about 6.4 million acre-feet of live storage.",
+      "whyItMatters": "Water scarcity and dams are frequent essay and Pakistan Affairs topics. The story gives hard figures on falling water availability and storage, and shows a common governance problem: delays that make big projects far more expensive.",
+      "urduNote": "دیامر بھاشا ڈیم کی لاگت 134 فیصد بڑھ کر 1.122 کھرب روپے ہو گئی ہے؛ پاکستان میں فی کس پانی 899 مکعب میٹر رہ گیا ہے اور ملک صرف تقریباً 30 دن کا پانی ذخیرہ کر سکتا ہے۔",
+      "modelPoints": [
+        {
+          "point": "Wapda is processing a second $500 million international bond for the Diamer-Bhasha dam, after raising $500m through a green bond in 2021.",
+          "why": "The news and how the dam is being financed.",
+          "alts": [
+            "To fund Diamer-Bhasha, Wapda plans another $500m Eurobond, following its 2021 green bond.",
+            "Wapda wants to raise a further $500 million from international markets for the dam."
+          ],
+          "keyTerms": [
+            "$500"
+          ]
+        },
+        {
+          "point": "The dam's cost has risen 134 per cent, from Rs479.686 billion to Rs1.122 trillion, due to rupee devaluation, interest during construction and extra security.",
+          "why": "Shows the cost of delay, useful for a governance argument.",
+          "alts": [
+            "Diamer-Bhasha now costs Rs1.122 trillion, up 134pc, mainly because of the weaker rupee, interest costs and security needs.",
+            "The project's cost more than doubled to over Rs1.1 trillion."
+          ],
+          "keyTerms": [
+            "134"
+          ]
+        },
+        {
+          "point": "Per capita water availability fell from about 5,260 cubic metres in 1951 to about 899 in 2025, moving Pakistan from water stressed to water scarce.",
+          "why": "The strongest statistic for any water essay.",
+          "alts": [
+            "Each Pakistani now has about 899 cubic metres of water a year, compared with 5,260 in 1951.",
+            "Falling per capita water below 900 cubic metres has made Pakistan a water-scarce country."
+          ],
+          "keyTerms": [
+            "899"
+          ]
+        },
+        {
+          "point": "Pakistan's carry-over storage is only about 30 days, compared with 170 days for India.",
+          "why": "A comparison that shows why more storage is needed.",
+          "alts": [
+            "Pakistan can store just around 30 days of water while India can store 170.",
+            "Storage capacity in Pakistan covers about 30 days of river flow, far below India's 170 days."
+          ],
+          "keyTerms": [
+            "30 days"
+          ]
+        },
+        {
+          "point": "Main civil works are targeted for December 2030, and the dam will add about 6.4 million acre-feet of live storage.",
+          "why": "Gives the timeline and the benefit.",
+          "alts": [
+            "Once complete, around December 2030, Diamer-Bhasha will store about 6.4 MAF of water.",
+            "The dam's main works should finish by December 2030 and provide 6.4 million acre-feet of storage."
+          ],
+          "keyTerms": [
+            "6.4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vance-globalism-over-g20",
+      "headline": "At G20 business meeting, US Vice President Vance says the era of globalism is over",
+      "source": "Dawn (Reuters)",
+      "url": "https://www.dawn.com/news/2051097/era-of-globalism-is-over-vance-tells-ceos-at-g20",
+      "syllabus": "Current Affairs",
+      "topic": "World order: globalisation, populism and AI",
+      "summary": "Speaking to business leaders at the G20 Business Roundtable in Doral, Florida, ahead of the G20 leaders' summit, US Vice President JD Vance declared that the era of globalism is over. He called for a new economic populism in which companies share prosperity with workers, including by giving ordinary employees, not just executives, a share in company stock. He warned that artificial intelligence was threatening jobs, and that if higher productivity did not lift wages the US would have a very productive economy alongside a very angry population. He also said few lawmakers would now defend moving factories abroad, crediting Donald Trump's agenda for winning that argument.",
+      "whyItMatters": "Questions on globalisation, protectionism and the future of the world economy are common in Current Affairs and essays. A statement like this from the host of the G20 shows how far the largest economy has moved away from free trade, which affects export-dependent countries such as Pakistan.",
+      "urduNote": "امریکی نائب صدر جے ڈی وینس نے جی 20 کاروباری اجلاس میں کہا کہ عالمگیریت کا دور ختم ہو گیا؛ انہوں نے کمپنیوں سے کہا کہ منافع مزدوروں کے ساتھ بانٹیں اور خبردار کیا کہ اے آئی نوکریوں کے لیے خطرہ ہے۔",
+      "modelPoints": [
+        {
+          "point": "At the G20 Business Roundtable in Doral, Florida, US Vice President JD Vance declared that the era of globalism is over.",
+          "why": "The core statement and its setting.",
+          "alts": [
+            "JD Vance told CEOs at a G20 business event in Florida that globalism has ended.",
+            "Speaking before the G20 summit, the US vice president said the age of globalisation is finished."
+          ],
+          "keyTerms": [
+            "globalism"
+          ]
+        },
+        {
+          "point": "He called for economic populism in which companies share prosperity with workers, including giving ordinary employees stock, not just executives.",
+          "why": "Shows the alternative he proposes.",
+          "alts": [
+            "Vance urged firms to give workers a share of ownership and profits, warning otherwise of a turn to socialism.",
+            "Companies should give equity to workers on the line and at the counter, not only to bosses, Vance said."
+          ],
+          "keyTerms": [
+            "populism"
+          ]
+        },
+        {
+          "point": "He warned that AI threatens jobs and that productivity gains without higher wages would create a productive economy with an angry population.",
+          "why": "Links technology to inequality and political stability.",
+          "alts": [
+            "Vance said if AI raises productivity but not wages, America will have the angriest population alongside its most productive economy.",
+            "Artificial intelligence is encroaching on jobs, he said, and gains must reach workers' pay."
+          ],
+          "keyTerms": [
+            "AI"
+          ]
+        },
+        {
+          "point": "He said few lawmakers now support moving factories abroad and credited Trump's agenda for winning the case for bringing manufacturing home.",
+          "why": "Shows the shift against offshoring and free trade.",
+          "alts": [
+            "Offshoring factories has lost political support in the US, Vance said, crediting Trump's MAGA agenda.",
+            "Even some Democrats now back returning manufacturing to the US, according to Vance."
+          ],
+          "keyTerms": [
+            "manufacturing"
+          ]
+        },
+        {
+          "point": "The speech came from the host of the G20, signalling that the world's largest economy has moved away from open-market globalisation.",
+          "why": "The analytical point that lifts an answer above description.",
+          "alts": [
+            "Coming from the G20 host, the remark shows the US retreat from free trade and globalisation.",
+            "The US, hosting the G20, is now openly questioning the globalisation it once led."
+          ],
+          "keyTerms": [
+            "G20"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Who heals the women?",
+    "passage": "No society can be healthier than its women, and no woman can be fully cared for if those who could heal her are kept away from her. In many traditional communities, a woman will not show her wound or describe her pain to a male stranger, however skilled he may be. For such women, a female doctor, nurse or midwife is not a preference but the only door to medical care.\n\nIt follows that educating girls is not merely a matter of personal ambition. Every girl who is denied schooling today is a nurse, a surgeon or a vaccinator the nation will lack tomorrow. A health system takes decades to build: a doctor needs years of study and years more of practice before she can train others. When that pipeline is cut, the damage does not appear at once. It shows itself slowly, in mothers who die in childbirth, in children who miss their vaccines and in patients who suffer quietly at home.\n\nThe cost, moreover, falls hardest on the poor. Wealthy families can travel abroad or pay for private care; the village woman cannot. Thus restrictions defended in the name of tradition end up punishing the very women they claim to protect.\n\nA wise state therefore treats the education and employment of women as an investment in public health, not as a concession. Societies that allow women to learn and to heal are not abandoning their values; they are protecting the lives of their mothers, sisters and daughters.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 250 words).",
+    "wordLimit": 83,
+    "keyIdeas": [
+      "In traditional communities many women accept treatment only from women health workers",
+      "Denying girls education deprives the nation of future nurses, doctors and vaccinators",
+      "Health systems take decades to build, so the harm appears slowly: maternal deaths, missed vaccines, untreated illness",
+      "The poor suffer most, so such restrictions hurt the very women they claim to protect",
+      "Women's education and work should be seen as a public health investment, consistent with a society's values"
+    ],
+    "modelTitle": "Women Healers, Healthy Societies",
+    "modelPrecis": "In conservative communities many women will not consult male doctors, so female health workers are their only access to care. Denying girls education deprives the nation of future nurses, doctors and vaccinators. As training takes years, harm emerges slowly, through maternal deaths, missed vaccinations and untreated illness. The poor suffer most, as the rich can buy care elsewhere; such restrictions harm the women they claim to protect. Women's education and employment are a public health investment, not a betrayal of values."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The cost of the new dams have risen sharply.",
+        "The cost of the new dams has risen sharply.",
+        "The cost of the new dams have rose sharply."
+      ],
+      "answerIndex": 1,
+      "explanation": "The subject is 'the cost', which is singular, so the verb is 'has risen'. 'Of the new dams' only describes the cost; it does not change the subject. 'Have rose' is also wrong because the past participle of 'rise' is 'risen'.",
+      "urdu": "اصل فاعل 'the cost' واحد ہے، اس لیے 'has risen' آئے گا؛ درمیان کے 'of the dams' سے فعل نہیں بدلتا۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The ______ aim of monetary policy is to keep prices stable.",
+      "options": [
+        "principle",
+        "principal",
+        "principled"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Principal' as an adjective means main or most important. 'Principle' is a noun meaning a basic rule or belief. 'Principled' means having strong moral rules, which does not describe an aim.",
+      "urdu": "Principal = سب سے اہم، بنیادی؛ Principle = اصول؛ Principled = اصول پسند۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "\"Critics warn that a dam left half-built for years can turn into a white elephant.\" What does the idiom mean?",
+      "options": [
+        "A costly project whose expense is far greater than its usefulness",
+        "A rare and valuable national asset",
+        "A project finished ahead of schedule"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 'white elephant' is something that costs a great deal to build or keep but gives little benefit in return. It is often used for expensive public projects that are delayed or never used properly.",
+      "urdu": "White elephant = ایسی مہنگی چیز جس کا خرچ فائدے سے کہیں زیادہ ہو۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Millions of Afghan women are being deprived ______ basic health care.",
+      "options": [
+        "from",
+        "of",
+        "off"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Deprive' always takes 'of': deprive someone of something. 'Deprived from' is a common mistake in Pakistani English.",
+      "urdu": "Deprive کے بعد ہمیشہ of آتا ہے، from نہیں۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "______ Indus River System Authority has projected a water shortage for the Rabi season.",
+      "options": [
+        "A",
+        "An",
+        "The"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is only one Indus River System Authority, and names of specific organisations of this kind, like names of rivers, take 'the': the Indus, the State Bank, the Indus River System Authority.",
+      "urdu": "مخصوص ادارے اور دریا کے نام سے پہلے the آتا ہے، جیسے the Indus، the State Bank۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "precautionary",
+      "pos": "adjective",
+      "meaning": "Done in advance to prevent a possible problem or danger.",
+      "urdu": "احتیاطی",
+      "storyId": "sbp-policy-rate-held-12pc",
+      "inNews": "Analysts described the SBP's last rate hike as a step taken in advance against the oil shock.",
+      "useIn": "Essay on economy or climate: solutions section; any answer on risk management.",
+      "example": "A precautionary rise in interest rates can stop a temporary oil shock from turning into lasting inflation.",
+      "collocations": [
+        "precautionary measure",
+        "precautionary step",
+        "precautionary principle"
+      ]
+    },
+    {
+      "word": "inflation expectations",
+      "pos": "noun phrase",
+      "meaning": "What people and businesses believe prices will do in the future, which affects how they set wages and prices today.",
+      "urdu": "مہنگائی کی متوقع شرح کے بارے میں عوامی تاثر",
+      "storyId": "sbp-policy-rate-held-12pc",
+      "inNews": "The IMF wants the SBP to keep people's expectations of future inflation under control.",
+      "useIn": "Pakistan Affairs or Current Affairs answer on the economy and the IMF programme.",
+      "example": "Once inflation expectations rise, shopkeepers raise prices in advance and inflation feeds on itself.",
+      "collocations": [
+        "anchor inflation expectations",
+        "rising inflation expectations",
+        "manage inflation expectations"
+      ]
+    },
+    {
+      "word": "basis point",
+      "pos": "noun",
+      "meaning": "One hundredth of one per cent (0.01%), used to describe changes in interest rates.",
+      "urdu": "ایک فیصد کا سوواں حصہ",
+      "storyId": "sbp-policy-rate-held-12pc",
+      "inNews": "The SBP's last hike was 50 basis points, from 11.5 to 12 per cent.",
+      "useIn": "Any economy answer that quotes interest rate changes precisely.",
+      "example": "A cut of 100 basis points lowers the policy rate by one full percentage point.",
+      "collocations": [
+        "50 basis points",
+        "cut by basis points",
+        "a basis point increase"
+      ],
+      "confuse": "100 basis points = 1 percentage point. Do not write '50 per cent' when you mean 50 basis points."
+    },
+    {
+      "word": "cost overrun",
+      "pos": "noun",
+      "meaning": "The amount by which a project ends up costing more than was planned.",
+      "urdu": "منصوبے کی لاگت میں طے شدہ حد سے زیادہ اضافہ",
+      "storyId": "diamer-bhasha-dam-bond",
+      "inNews": "Delays and a weaker rupee have pushed the dam's cost up by 134 per cent.",
+      "useIn": "Essay on governance or public finance: problems section on project delays.",
+      "example": "Every year of delay adds to the cost overrun of mega projects and the burden on taxpayers.",
+      "collocations": [
+        "huge cost overrun",
+        "avoid cost overruns",
+        "time and cost overruns"
+      ]
+    },
+    {
+      "word": "water-scarce",
+      "pos": "adjective",
+      "meaning": "Having so little water per person that daily needs, farming and industry are seriously limited (usually below 1,000 cubic metres per person a year).",
+      "urdu": "پانی کی شدید قلت والا",
+      "storyId": "diamer-bhasha-dam-bond",
+      "inNews": "With under 900 cubic metres per person, Pakistan has moved from water stressed to water scarce.",
+      "useIn": "Essay on water crisis or climate change: introduction with a figure.",
+      "example": "Pakistan, once rich in rivers, is now a water-scarce country with under 900 cubic metres per person.",
+      "collocations": [
+        "water-scarce country",
+        "water-scarce region",
+        "become water-scarce"
+      ],
+      "confuse": "Water-stressed (below 1,700 cubic metres) is a milder stage than water-scarce (below 1,000)."
+    },
+    {
+      "word": "storage capacity",
+      "pos": "noun phrase",
+      "meaning": "The amount of something, such as water, that can be held and kept for later use.",
+      "urdu": "ذخیرہ کرنے کی گنجائش",
+      "storyId": "diamer-bhasha-dam-bond",
+      "inNews": "Pakistan can store only about 30 days of water, compared with 170 for India.",
+      "useIn": "Essay on water security or Pakistan Affairs answer on dams: problems section.",
+      "example": "Without new storage capacity, floodwater that could irrigate fields flows straight into the sea.",
+      "collocations": [
+        "water storage capacity",
+        "increase storage capacity",
+        "limited storage capacity"
+      ]
+    },
+    {
+      "word": "maternal mortality",
+      "pos": "noun phrase",
+      "meaning": "The death of women during pregnancy, childbirth or shortly after.",
+      "urdu": "زچگی کے دوران ماؤں کی اموات",
+      "storyId": "afghanistan-women-doctors-crisis",
+      "inNews": "Afghanistan, already among the worst for mothers' deaths, is losing its women doctors.",
+      "useIn": "Essay on women's health, gender or human development: problems section.",
+      "example": "Maternal mortality falls fastest where trained women health workers reach villages.",
+      "collocations": [
+        "maternal mortality rate",
+        "reduce maternal mortality",
+        "high maternal mortality"
+      ]
+    },
+    {
+      "word": "segregation",
+      "pos": "noun",
+      "meaning": "Keeping groups of people apart, for example men and women, in separate places or services.",
+      "urdu": "علیحدگی، الگ رکھنا",
+      "storyId": "afghanistan-women-doctors-crisis",
+      "inNews": "Separate treatment of men and women in Afghan hospitals means women patients need women medics.",
+      "useIn": "Essay on gender equality: analysis of social norms.",
+      "example": "Where gender segregation is strict, a shortage of women doctors becomes a crisis for every woman patient.",
+      "collocations": [
+        "gender segregation",
+        "strict segregation",
+        "social segregation"
+      ]
+    },
+    {
+      "word": "populism",
+      "pos": "noun",
+      "meaning": "Politics that claims to speak for ordinary people against elites or big business.",
+      "urdu": "عوامیت پسندی",
+      "storyId": "vance-globalism-over-g20",
+      "inNews": "Vance urged business leaders to accept an economic populism that shares wealth with workers.",
+      "useIn": "Essay on democracy or the changing world order; Current Affairs answer on US politics.",
+      "example": "Economic populism grows when workers feel that globalisation enriched elites and left them behind.",
+      "collocations": [
+        "economic populism",
+        "rise of populism",
+        "right-wing populism"
+      ]
+    },
+    {
+      "word": "offshoring",
+      "pos": "noun",
+      "meaning": "Moving factories or jobs to another country where costs are lower.",
+      "urdu": "کاروبار یا کارخانے بیرونِ ملک منتقل کرنا",
+      "storyId": "vance-globalism-over-g20",
+      "inNews": "Vance said few US lawmakers would now defend moving factories abroad.",
+      "useIn": "Essay on globalisation or trade: arguments against globalisation.",
+      "example": "The backlash against offshoring has pushed the US towards tariffs and protectionism.",
+      "collocations": [
+        "offshoring of jobs",
+        "offshoring of manufacturing",
+        "reverse offshoring"
+      ],
+      "confuse": "Outsourcing means giving work to another company; offshoring means moving work to another country."
+    }
+  ]
+}
