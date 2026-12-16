@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-16",
+  "brief": [
+    {
+      "id": "food-insecurity-14-7m-71-districts",
+      "headline": "UN agencies say nearly 15 million people in 71 districts face acute food insecurity",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2051574/nearly-15m-in-71-districts-of-pakistan-food-insecure-un-agencies",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Food security and poverty",
+      "summary": "The World Food Programme and the Food and Agriculture Organisation find that about 14.7 million people in 71 districts of Pakistan face crisis-level or worse hunger from October to December 2026, and about 1.6 million of them are in an emergency. Causes include high food and fuel prices, local conflict, closed borders, a weak monsoon and the Middle East crisis. Balochistan is worst hit: about 25 per cent of the 7 million rural people analysed there are in crisis. In Sindh 3.5 million and in Punjab about 4.6 million people are in crisis or worse. The agencies expect the national figure to ease to 12.6 million in January to June 2027.",
+      "whyItMatters": "Food security is a favourite CSS topic in Pakistan Affairs, Current Affairs and essays on poverty, climate and governance. This report gives fresh, district-level evidence that hunger in Pakistan is driven by prices, insecurity and weather together, not only by poor harvests.",
+      "urduNote": "اقوامِ متحدہ کے اداروں کے مطابق پاکستان کے 71 اضلاع میں تقریباً ایک کروڑ 47 لاکھ افراد شدید غذائی عدم تحفظ کا شکار ہیں؛ بلوچستان سب سے زیادہ متاثر ہے۔",
+      "modelPoints": [
+        {
+          "point": "About 14.7 million people in 71 districts of Pakistan face crisis-level or worse food insecurity in October to December 2026, according to WFP and FAO.",
+          "why": "The headline figure and its source.",
+          "alts": [
+            "WFP and FAO say nearly 14.7 million Pakistanis in 71 districts do not have enough food.",
+            "UN agencies found 14.7 million people across 71 districts in a food crisis or worse."
+          ],
+          "keyTerms": [
+            "14.7 million",
+            "71"
+          ]
+        },
+        {
+          "point": "About 1.6 million of them are in the emergency phase under the IPC, the international scale for food insecurity.",
+          "why": "Shows how severe the worst cases are.",
+          "alts": [
+            "Around 1.6 million people are at emergency level of hunger.",
+            "Of those affected, 1.6 million are in an emergency situation on the IPC scale."
+          ],
+          "keyTerms": [
+            "1.6 million"
+          ]
+        },
+        {
+          "point": "The main drivers are high food, fuel and transport prices, local conflict, border closures with Afghanistan and Iran, a weak monsoon and the Middle East crisis.",
+          "why": "Hunger has several causes at once, which is a strong essay argument.",
+          "alts": [
+            "Rising prices, insecurity, closed borders and poor rain are pushing people into hunger.",
+            "Costly food and fuel, conflict, below-average monsoon rains and closed borders are the causes."
+          ]
+        },
+        {
+          "point": "Balochistan is the worst-hit province: about 25 per cent of the 7 million rural people analysed there are in crisis.",
+          "why": "Links hunger to regional inequality and insecurity.",
+          "alts": [
+            "Balochistan has the highest food insecurity, with 25 per cent of its rural people in crisis.",
+            "A quarter (25 percent) of rural people analysed in Balochistan face a food crisis."
+          ],
+          "keyTerms": [
+            "25"
+          ]
+        },
+        {
+          "point": "The agencies expect the number to fall to 12.6 million in January to June 2027.",
+          "why": "A projection that shows the problem will persist even if it eases.",
+          "alts": [
+            "The figure is projected to ease to 12.6 million in the first half of 2027.",
+            "By mid-2027, 12.6 million people are still expected to face a food crisis."
+          ],
+          "keyTerms": [
+            "12.6 million"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digital-payments-cash-dominates",
+      "headline": "Digital payments lead in number, but cash still rules high-value deals",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2051084",
+      "syllabus": "Essay theme",
+      "topic": "Economy: digital finance",
+      "summary": "Pakistan recorded 14.3 billion transactions through formal channels in FY26, and 92 per cent of them were digital. QR-enabled merchants grew from 1.1 million in FY25 to 3.8 million, and the Raast instant payment system handled about 2.8 billion transactions worth Rs80 trillion. By value, however, digital payments came to Rs257 trillion against Rs416 trillion in cash, a digital share of only 38 per cent. The writer argues that small businesses need cheaper merchant services, reliable internet and incentives before they switch, and notes that women's phone ownership trails men's. Islamabad aims to become Pakistan's first fully cashless city by 31 December 2026.",
+      "whyItMatters": "A cashless economy is linked to tax collection, documentation of the informal economy, financial inclusion of women and the fight against corruption. The gap between the number and the value of digital payments is a useful, precise argument for any essay on digital Pakistan.",
+      "urduNote": "ڈیجیٹل ادائیگیاں تعداد میں 92 فیصد ہیں مگر مالیت میں صرف 38 فیصد؛ بڑے لین دین اب بھی نقد میں ہوتے ہیں۔",
+      "modelPoints": [
+        {
+          "point": "In FY26, 92 per cent of Pakistan's 14.3 billion formal transactions were digital.",
+          "why": "Shows how widely digital payments are now used for small, everyday purchases.",
+          "alts": [
+            "Out of 14.3 billion transactions in FY26, about 92 percent were made digitally.",
+            "Digital channels handled 92 per cent of the 14.3 billion formal payments last fiscal year."
+          ],
+          "keyTerms": [
+            "92",
+            "14.3 billion"
+          ]
+        },
+        {
+          "point": "By value, digital payments were only 38 per cent of the total (Rs257 trillion against Rs416 trillion in cash), so big deals still use cash.",
+          "why": "The key contrast: number versus value.",
+          "alts": [
+            "Cash still dominates high-value transactions; digital's share of value was just 38 percent.",
+            "Digital made up only 38 per cent of payment value, while cash was much larger at Rs416 trillion."
+          ],
+          "keyTerms": [
+            "38"
+          ]
+        },
+        {
+          "point": "QR-enabled merchants rose from 1.1 million to 3.8 million, and Raast handled about 2.8 billion transactions worth Rs80 trillion.",
+          "why": "Evidence that the payment infrastructure is growing fast.",
+          "alts": [
+            "The number of shops accepting QR codes grew to 3.8 million in FY26.",
+            "QR merchants increased to 3.8 million and the Raast system processed 2.8 billion payments."
+          ],
+          "keyTerms": [
+            "3.8"
+          ]
+        },
+        {
+          "point": "Small businesses need low transaction costs, easy-to-use services, reliable internet and incentives before they move away from cash.",
+          "why": "Explains why adoption is slow and what policy should fix.",
+          "alts": [
+            "SMEs will go digital only if it is cheap and easy and internet is reliable.",
+            "Lower merchant fees, better connectivity and incentives are needed for businesses to accept digital payments."
+          ]
+        },
+        {
+          "point": "A gender gap holds digital payments back: women's mobile phone ownership trailed men's by 27 per cent in 2025.",
+          "why": "Links digital finance to women's inclusion.",
+          "alts": [
+            "Women own far fewer mobile phones than men, a 27 percent gap in 2025.",
+            "The 27 per cent gender gap in phone ownership limits women's use of digital payments."
+          ],
+          "keyTerms": [
+            "27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-india-trade-deal-g20",
+      "headline": "US and India sign a trade deal on the sidelines of the G20 summit",
+      "source": "Dawn (AFP)",
+      "url": "https://www.dawn.com/news/2051374",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy: trade and great powers",
+      "summary": "On 14 December, on the sidelines of the G20 leaders' summit in Miami, the United States and India signed a trade deal that President Trump valued at about $500 billion. US Trade Representative Jamieson Greer said India agreed to remove or cut tariffs on US industrial goods and on many US food and farm products. India also committed to buy $500 billion of US energy, aircraft and parts, technology products and coal over five years. The deal took months: an interim framework was agreed in February, and last month the US had proposed a 17 per cent tariff on Indian goods with a deal, or up to 25 per cent without one.",
+      "whyItMatters": "Closer US-India economic ties shape the regional balance of power, a core theme in Current Affairs and Pakistan's foreign policy. Pakistan also sells heavily to the US market, so changes in the tariffs its competitors face matter for its exports.",
+      "urduNote": "امریکہ اور بھارت نے جی20 اجلاس کے موقع پر تجارتی معاہدہ کیا؛ بھارت پانچ سال میں 500 ارب ڈالر کی امریکی مصنوعات خریدے گا۔",
+      "modelPoints": [
+        {
+          "point": "The US and India signed a trade deal on the sidelines of the G20 summit in Miami, which President Trump valued at about $500 billion.",
+          "why": "The core event.",
+          "alts": [
+            "At the G20 in Miami, Washington and New Delhi signed a trade pact worth around $500 billion.",
+            "Trump and India agreed a big trade deal of about $500 billion during the G20 summit."
+          ],
+          "keyTerms": [
+            "500"
+          ]
+        },
+        {
+          "point": "India agreed to eliminate or reduce tariffs on US industrial goods and on various US food and agricultural products.",
+          "why": "Shows what India gave in return for market access.",
+          "alts": [
+            "India will cut or remove import duties on American industrial and farm goods.",
+            "New Delhi promised lower tariffs on US industrial products and agricultural goods."
+          ]
+        },
+        {
+          "point": "India committed to buy $500 billion of US energy, aircraft and parts, technology products and coal over five years.",
+          "why": "A purchase pledge that deepens economic dependence between the two.",
+          "alts": [
+            "India will purchase US energy, planes, technology and coal worth $500bn in five years.",
+            "Over five years India promised to buy American goods such as energy, aircraft and coal."
+          ],
+          "keyTerms": [
+            "five years"
+          ]
+        },
+        {
+          "point": "The deal followed an interim framework agreed in February, days before the US Supreme Court struck down Trump's global tariffs.",
+          "why": "Gives the timeline and legal background.",
+          "alts": [
+            "An interim trade framework was reached in February before the Supreme Court ruling against Trump's tariffs.",
+            "Talks began with a February interim framework and took months to finish."
+          ],
+          "keyTerms": [
+            "February"
+          ]
+        },
+        {
+          "point": "Last month the US proposed a 17 per cent tariff on Indian goods if a deal was signed, and up to 25 per cent without one.",
+          "why": "Shows how tariffs were used as pressure in negotiations.",
+          "alts": [
+            "The US used tariff threats: 17 percent with a deal, up to 25 percent without.",
+            "Washington offered India a lower 17 per cent tariff in exchange for signing the pact."
+          ],
+          "keyTerms": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-russia-energy-cyberattack",
+      "headline": "Britain accuses Russia of a cyberattack on its energy sector",
+      "source": "Dawn (AFP)",
+      "url": "https://www.dawn.com/news/2051329",
+      "syllabus": "Current Affairs",
+      "topic": "Technology and security: cyber warfare",
+      "summary": "Britain has accused Centre 16, a unit of Russia's FSB security service, of a cyberattack on the UK energy sector in June. The government said the attack had only a limited effect and never threatened energy supply, but it sanctioned the unit and briefed energy company chiefs on how to protect their systems. Prime Minister Andy Burnham said Britain would respond robustly. The same unit has reportedly been behind a cyber operation against Poland's energy grid in December 2025. The Kremlin spokesman, Dmitry Peskov, called the accusations baseless.",
+      "whyItMatters": "Cyber warfare against power grids, banks and other critical infrastructure is a growing theme in essays on technology, security and modern conflict. The case shows how states now answer such attacks with public attribution and sanctions rather than military force.",
+      "urduNote": "برطانیہ نے روس کی خفیہ ایجنسی ایف ایس بی کے ایک یونٹ پر توانائی کے شعبے پر سائبر حملے کا الزام لگایا اور اس پر پابندیاں عائد کیں۔",
+      "modelPoints": [
+        {
+          "point": "Britain accused Centre 16, a unit of Russia's FSB, of a cyberattack on the UK energy sector in June.",
+          "why": "The core accusation.",
+          "alts": [
+            "The UK blamed the Russian FSB's Centre 16 for hacking its energy sector.",
+            "Britain says a Russian security service unit, Centre 16, attacked its energy companies online."
+          ],
+          "keyTerms": [
+            "Centre 16"
+          ]
+        },
+        {
+          "point": "The attack had a limited impact and never threatened supply, but Britain sanctioned the unit and briefed energy company chiefs on protection.",
+          "why": "Shows the response: sanctions and stronger defences.",
+          "alts": [
+            "The UK imposed sanctions on the unit and warned energy CEOs to protect their systems.",
+            "Although the damage was limited, the government sanctioned the FSB unit and briefed energy bosses."
+          ]
+        },
+        {
+          "point": "The same unit was reportedly behind a cyber operation against Poland's energy grid in December 2025.",
+          "why": "Shows a pattern of attacks on European energy systems.",
+          "alts": [
+            "Centre 16 is also linked to an earlier cyberattack on Poland's power grid.",
+            "The FSB unit reportedly targeted Poland's energy network in December 2025 as well."
+          ],
+          "keyTerms": [
+            "Poland"
+          ]
+        },
+        {
+          "point": "Russia's Kremlin called the accusations baseless.",
+          "why": "Attribution of cyberattacks is often disputed, which makes responses difficult.",
+          "alts": [
+            "Moscow denied the charges, calling them baseless.",
+            "The Kremlin spokesman rejected Britain's claims as without basis."
+          ]
+        },
+        {
+          "point": "Energy grids and other critical infrastructure have become a front line of conflict between states, short of open war.",
+          "why": "The analytical lesson for essays on modern warfare.",
+          "alts": [
+            "Cyberattacks on power systems show that critical infrastructure is now a target in state rivalry.",
+            "States can now harm rivals by hacking energy networks instead of fighting openly."
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Hunger amid plenty",
+    "passage": "Hunger is usually imagined as an empty granary, but in much of the modern world food is present; it is simply out of reach. Markets may be full of wheat and vegetables while a labourer's family eats one meal a day. The problem, then, is less about how much a country grows than about whether its poorest citizens can afford, reach and use what is grown.\n\nSeveral forces push food out of reach at once. When fuel becomes costly, so does every sack of flour that must travel by truck. When borders close or roads become unsafe, markets lose supplies and workers lose wages. A failed monsoon cuts the harvest of the small farmer and, with it, the family's only income. Each shock may be bearable alone; together they push families into selling livestock, borrowing at high interest or pulling children out of school.\n\nFor this reason, food security cannot be left to agriculture departments alone. It depends on stable prices, open trade routes, peace in border regions and water for farms. Above all, it depends on targeted support that reaches the poorest households before a crisis turns into a catastrophe.\n\nA state that measures its success only by bumper crops will keep being surprised by hunger. A state that watches what its poorest families can actually buy will see the danger early and act in time.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 230 words).",
+    "wordLimit": 76,
+    "keyIdeas": [
+      "Modern hunger is mostly about access and affordability, not the total amount of food",
+      "Costly fuel, closed borders, insecurity and failed rains combine to push food out of reach",
+      "Together these shocks force families to sell assets, borrow at high interest or take children out of school",
+      "Food security needs stable prices, open trade, peace and water, not agriculture policy alone",
+      "States should watch what the poorest can afford and give targeted support early, not judge success by harvests"
+    ],
+    "modelTitle": "Hunger: A Problem of Access, Not Supply",
+    "modelPrecis": "Modern hunger arises less from a shortage of food than from people's inability to afford or reach it. Costly fuel, closed borders, insecurity and failed rains together raise prices and cut incomes, forcing poor families to sell assets, borrow heavily or withdraw children from school. Food security therefore requires stable prices, open trade, peace and water, not farming policy alone. States should track what the poor can buy and support them early, before crisis becomes catastrophe."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Neither the government nor the farmers was ready for the drought.",
+        "Neither the government nor the farmers were ready for the drought.",
+        "Neither the government or the farmers were ready for the drought."
+      ],
+      "answerIndex": 1,
+      "explanation": "With 'neither ... nor', the verb agrees with the subject closer to it. Here that is 'the farmers', which is plural, so 'were' is correct. 'Neither' must be paired with 'nor', not 'or'.",
+      "urdu": "neither ... nor میں فعل قریب والے فاعل کے مطابق آتا ہے؛ 'farmers' جمع ہے، اس لیے 'were'۔ neither کے ساتھ nor آتا ہے، or نہیں۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "Higher tariffs will ______ the exports of many developing countries.",
+      "options": [
+        "affect",
+        "effect",
+        "effects"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Affect' is a verb meaning to influence or change something, which is needed after 'will'. 'Effect' is usually a noun meaning a result (the effect of tariffs). 'Effects' is its plural and cannot follow 'will'.",
+      "urdu": "Affect = اثر ڈالنا (فعل)؛ Effect = نتیجہ/اثر (اسم)۔ 'will' کے بعد فعل آتا ہے، اس لیے affect۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "What does the idiom 'to bite the bullet' mean?",
+      "options": [
+        "To face a painful but necessary situation bravely",
+        "To attack an opponent suddenly",
+        "To avoid a difficult decision"
+      ],
+      "answerIndex": 0,
+      "explanation": "'To bite the bullet' means to accept something unpleasant that cannot be avoided. Example: The government had to bite the bullet and raise fuel prices to meet its targets.",
+      "urdu": "To bite the bullet = کسی ناگزیر تکلیف دہ صورتِ حال کا ہمت سے سامنا کرنا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Pakistan's economy is heavily dependent ______ imported fuel.",
+      "options": [
+        "on",
+        "from",
+        "of"
+      ],
+      "answerIndex": 0,
+      "explanation": "The adjective 'dependent' takes the preposition 'on' (dependent on, depend on). 'Dependent from' and 'dependent of' are not standard English. Note: the noun 'independence' takes 'from'.",
+      "urdu": "dependent کے ساتھ ہمیشہ 'on' آتا ہے: dependent on۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "Islamabad aims to become ______ first fully cashless city in Pakistan.",
+      "options": [
+        "a",
+        "the",
+        "no article"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ordinal words such as 'first', 'second' and 'last' take 'the' because they point to one particular item: the first city. 'A first' or no article is wrong here.",
+      "urdu": "first, second, last جیسے ترتیبی الفاظ سے پہلے 'the' آتا ہے۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "acute",
+      "pos": "adjective",
+      "meaning": "Very serious or severe, especially of a sudden problem or shortage.",
+      "urdu": "شدید",
+      "storyId": "food-insecurity-14-7m-71-districts",
+      "inNews": "UN agencies used the term for the most serious levels of food shortage in 71 districts.",
+      "useIn": "Pakistan Affairs answer on food security or poverty: introduction.",
+      "example": "Acute food insecurity in Balochistan shows how insecurity and poverty feed each other.",
+      "collocations": [
+        "acute shortage",
+        "acute food insecurity",
+        "acute crisis"
+      ],
+      "confuse": "Acute (severe, sudden) is not the same as chronic (lasting a long time)."
+    },
+    {
+      "word": "projection",
+      "pos": "noun",
+      "meaning": "An estimate of what will happen in the future, based on present data.",
+      "urdu": "تخمینہ، پیش گوئی",
+      "storyId": "food-insecurity-14-7m-71-districts",
+      "inNews": "The agencies' projection says the number of hungry people will ease to 12.6 million by mid-2027.",
+      "useIn": "Any answer that uses data: when quoting future estimates.",
+      "example": "Even the most hopeful projection shows over 12 million people facing hunger in 2027.",
+      "collocations": [
+        "growth projection",
+        "official projection",
+        "revised projection"
+      ]
+    },
+    {
+      "word": "border closure",
+      "pos": "noun phrase",
+      "meaning": "The shutting of a border so that people and goods cannot cross.",
+      "urdu": "سرحد کی بندش",
+      "storyId": "food-insecurity-14-7m-71-districts",
+      "inNews": "Closed borders with Afghanistan and Iran have hurt trade, jobs and incomes in KP and Balochistan.",
+      "useIn": "Essay on regional connectivity or Pakistan-Afghanistan relations: impact section.",
+      "example": "Repeated border closures hurt traders and labourers far more than they hurt militants.",
+      "collocations": [
+        "prolonged border closure",
+        "border closures disrupt trade",
+        "reopen the border"
+      ]
+    },
+    {
+      "word": "cashless",
+      "pos": "adjective",
+      "meaning": "Using digital payments such as cards, apps or QR codes instead of notes and coins.",
+      "urdu": "نقدی کے بغیر، ڈیجیٹل ادائیگی والا",
+      "storyId": "digital-payments-cash-dominates",
+      "inNews": "Islamabad aims to become Pakistan's first fully cashless city by the end of 2026.",
+      "useIn": "Essay on digital Pakistan or tax reform: body paragraph.",
+      "example": "A cashless economy would make it harder to hide income from the tax net.",
+      "collocations": [
+        "cashless economy",
+        "cashless society",
+        "go cashless"
+      ]
+    },
+    {
+      "word": "informal economy",
+      "pos": "noun phrase",
+      "meaning": "Business and work that is not registered or taxed by the state.",
+      "urdu": "غیر دستاویزی معیشت",
+      "storyId": "digital-payments-cash-dominates",
+      "inNews": "The writer notes that much cash use among traders and informal businesses is not even counted.",
+      "useIn": "Essay on the economy or taxation: problem section.",
+      "example": "Digital payments can gradually bring the informal economy into the tax net.",
+      "collocations": [
+        "document the informal economy",
+        "large informal economy",
+        "informal sector"
+      ]
+    },
+    {
+      "word": "adoption",
+      "pos": "noun",
+      "meaning": "The act of starting to use a new idea, method or technology.",
+      "urdu": "اپنانا",
+      "storyId": "digital-payments-cash-dominates",
+      "inNews": "The writer argues success should be judged by voluntary adoption, not by the number of QR codes installed.",
+      "useIn": "Essay on technology or reform: solutions section.",
+      "example": "Real adoption of digital payments depends on trust, low fees and reliable internet.",
+      "collocations": [
+        "technology adoption",
+        "widespread adoption",
+        "slow adoption"
+      ],
+      "confuse": "Adoption of a policy or technology; do not confuse with 'adaptation' (adjusting to change)."
+    },
+    {
+      "word": "tariff",
+      "pos": "noun",
+      "meaning": "A tax a country places on imported goods.",
+      "urdu": "درآمدی محصول",
+      "storyId": "us-india-trade-deal-g20",
+      "inNews": "India agreed to cut or remove tariffs on many US industrial and farm goods.",
+      "useIn": "Current Affairs answer on trade wars or the global economy.",
+      "example": "High tariffs protect local industry in the short term but often raise prices for consumers.",
+      "collocations": [
+        "impose tariffs",
+        "reduce tariffs",
+        "tariff barriers"
+      ]
+    },
+    {
+      "word": "interim",
+      "pos": "adjective",
+      "meaning": "Temporary; for a limited time until something final is agreed.",
+      "urdu": "عبوری",
+      "storyId": "us-india-trade-deal-g20",
+      "inNews": "The US and India first reached an interim framework in February before the full deal.",
+      "useIn": "Answers on agreements, governments or peace talks.",
+      "example": "An interim agreement can build trust before the harder issues are settled.",
+      "collocations": [
+        "interim framework",
+        "interim government",
+        "interim relief"
+      ]
+    },
+    {
+      "word": "sanction",
+      "pos": "verb",
+      "meaning": "To punish a country, group or person officially, for example by freezing assets or banning trade.",
+      "urdu": "پابندی عائد کرنا",
+      "storyId": "uk-russia-energy-cyberattack",
+      "inNews": "Britain sanctioned the Russian FSB unit it blamed for the cyberattack.",
+      "useIn": "Current Affairs answers on great-power rivalry or international law.",
+      "example": "Western states often sanction rivals instead of using force, but sanctions rarely change behaviour quickly.",
+      "collocations": [
+        "impose sanctions",
+        "sanction individuals",
+        "economic sanctions"
+      ],
+      "confuse": "As a verb 'sanction' can also mean 'to approve'; the context decides the meaning."
+    },
+    {
+      "word": "critical infrastructure",
+      "pos": "noun phrase",
+      "meaning": "Systems a country cannot run without, such as power grids, water, banks and telecoms.",
+      "urdu": "اہم بنیادی ڈھانچہ",
+      "storyId": "uk-russia-energy-cyberattack",
+      "inNews": "The attack on Britain's energy sector shows that power systems are now targets in state rivalry.",
+      "useIn": "Essay on cyber security, technology or modern warfare: threats section.",
+      "example": "Pakistan must protect its critical infrastructure, from power grids to banking systems, against cyberattacks.",
+      "collocations": [
+        "protect critical infrastructure",
+        "critical infrastructure attacks",
+        "digital infrastructure"
+      ]
+    }
+  ]
+}
