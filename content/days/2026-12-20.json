@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-20",
+  "brief": [
+    {
+      "id": "imf-five-new-benchmarks",
+      "headline": "Pakistan agrees to five new IMF benchmarks, including extra taxes if revenue falls short",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
+      "syllabus": "Current Affairs",
+      "topic": "Economy: IMF programme and fiscal reform",
+      "summary": "Pakistan has accepted five new or revised structural benchmarks under its IMF programme, Dawn reports. The finance minister promised additional tax measures, aimed at exemptions, special regimes and reduced GST and excise rates, if FBR revenue falls short; the shortfall is already about Rs230bn. Electricity tariffs are to reach full cost recovery in January 2027 and gas in February 2027, with poor households protected through BISP. A medium-term revenue strategy is due by end-March 2027, and laws for Wapda and other state-owned enterprises will be amended. The government also pledged no tax amnesties without a cost-benefit analysis. Health and education spending is to rise to 2.8 per cent of GDP from 2.5 per cent.",
+      "whyItMatters": "Almost every economy essay asks why Pakistan keeps returning to the IMF. These conditions show the core reform agenda in one place: widen the tax base instead of granting exemptions, stop subsidising energy across the board, fix loss-making state enterprises and discipline the development budget.",
+      "urduNote": "پاکستان نے آئی ایم ایف کے پانچ نئے ڈھانچہ جاتی اہداف مان لیے ہیں؛ محصولات کم ہوئے تو اضافی ٹیکس، بجلی اور گیس کے نرخوں میں پوری لاگت کی وصولی، اور غریب گھرانوں کو بی آئی ایس پی کے ذریعے ہدفی سبسڈی دی جائے گی۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan has agreed to five new or revised IMF structural benchmarks, including extra tax measures if FBR revenue falls short.",
+          "why": "The headline fact: the IMF programme now carries tougher conditions.",
+          "alts": [
+            "The government accepted five new IMF benchmarks and promised additional taxes if revenue targets are missed.",
+            "Under the IMF programme Pakistan committed to five more structural benchmarks, one of them being new taxes in case of a revenue shortfall."
+          ],
+          "keyTerms": [
+            "five"
+          ]
+        },
+        {
+          "point": "The revenue shortfall is already about Rs230 billion, and any new measures would target tax exemptions, special regimes and concessional GST and excise rates.",
+          "why": "Shows the tax problem is exemptions and a narrow base, not only low rates.",
+          "alts": [
+            "FBR is about Rs230bn behind target, so the government may withdraw exemptions and reduced GST rates.",
+            "With a Rs230bn shortfall, extra revenue would come from ending special tax regimes and concessions."
+          ],
+          "keyTerms": [
+            "230"
+          ]
+        },
+        {
+          "point": "Electricity tariffs are to reach full cost recovery in January 2027 and gas tariffs in February 2027, with targeted subsidies for poor households through BISP.",
+          "why": "Energy pricing reform with protection for the poor is the heart of the programme.",
+          "alts": [
+            "Power and gas prices must cover their full cost from early 2027, while BISP will give targeted relief to the poor.",
+            "Blanket energy subsidies will be replaced by targeted support through BISP as tariffs move to full cost recovery."
+          ],
+          "keyTerms": [
+            "BISP"
+          ]
+        },
+        {
+          "point": "The government pledged no tax amnesties or new preferential tax treatment without a cost-benefit analysis and permanent offsetting revenue measures.",
+          "why": "Amnesties are a classic example of policy that rewards non-compliance.",
+          "alts": [
+            "Pakistan promised the IMF it will not announce tax amnesties without first studying their costs and benefits.",
+            "No new tax concessions or amnesty schemes will be given unless they are justified and their revenue loss is made up."
+          ],
+          "keyTerms": [
+            "amnest"
+          ]
+        },
+        {
+          "point": "Health and education spending is to rise to 2.8 per cent of GDP this year from 2.5 per cent, and a medium-term revenue strategy is due by end-March 2027.",
+          "why": "Links fiscal reform with human development spending.",
+          "alts": [
+            "Spending on health and education will increase from 2.5% to 2.8% of GDP.",
+            "The plan raises social sector spending to 2.8% of GDP and requires a medium-term revenue strategy by March 2027."
+          ],
+          "keyTerms": [
+            "2.8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pemra-ai-visuals-quaid",
+      "headline": "Pemra tells TV channels to stop airing AI-made images and videos of the Quaid",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2052299/pemra-warns-media-against-using-ai-visuals-of-quaid",
+      "syllabus": "Essay theme",
+      "topic": "Technology: AI, media regulation and misinformation",
+      "summary": "The Pakistan Electronic Media Regulatory Authority (Pemra) has told satellite TV channels to stop using AI-generated images, videos and footage of Quaid-i-Azam Mohammad Ali Jinnah in programmes and advertisements. In an advisory, it said broadcasters must use only genuine images and footage of the Quaid, which channels and advertising agencies can obtain from the Directorate of Electronic Media and Publications, the information ministry or other archives. Pemra demanded strict compliance and warned that violations would lead to legal action under Sections 29A and 30 of the Pemra Ordinance, 2002. A Pemra spokesperson said errors in AI-made visuals could be disrespectful to Jinnah or lower his stature.",
+      "whyItMatters": "Generative AI makes it cheap to create convincing images of real people, including national figures. This is a concrete Pakistani example for essays on AI, misinformation, media ethics and the protection of historical memory, and it raises the question of how far regulators should go.",
+      "urduNote": "پیمرا نے ٹی وی چینلز کو قائداعظم کی مصنوعی ذہانت سے بنی تصاویر اور ویڈیوز نشر کرنے سے روک دیا ہے اور صرف اصل تصاویر اور فوٹیج استعمال کرنے کا حکم دیا ہے۔",
+      "modelPoints": [
+        {
+          "point": "Pemra has ordered satellite TV channels to stop using AI-generated images and videos of Quaid-i-Azam Mohammad Ali Jinnah.",
+          "why": "The core fact and a clear case of AI regulation in Pakistan.",
+          "alts": [
+            "The media regulator Pemra banned TV channels from airing AI-made visuals of the Quaid.",
+            "TV channels have been told by Pemra not to show artificial intelligence images of Jinnah."
+          ],
+          "keyTerms": [
+            "Pemra"
+          ]
+        },
+        {
+          "point": "The advisory covers both regular programmes and commercials, and broadcasters may use only genuine images and footage of the Quaid.",
+          "why": "Shows the rule applies to advertising too, not just news.",
+          "alts": [
+            "Only actual photos and footage of Jinnah may be used in programmes and advertisements.",
+            "The ban applies to adverts as well as programmes, and only authentic visuals are allowed."
+          ],
+          "keyTerms": [
+            "commercial"
+          ]
+        },
+        {
+          "point": "Channels and ad agencies can get original footage from the Directorate of Electronic Media and Publications, the information ministry or other archives.",
+          "why": "The regulator offers an alternative, not only a ban.",
+          "alts": [
+            "Pemra pointed broadcasters to the information ministry and official archives for real footage of the Quaid.",
+            "Original material can be obtained from the Directorate of Electronic Media and Publications."
+          ],
+          "keyTerms": [
+            "archive"
+          ]
+        },
+        {
+          "point": "Violations will lead to legal action under Sections 29A and 30 of the Pemra Ordinance, 2002.",
+          "why": "Gives the legal basis of the order.",
+          "alts": [
+            "Pemra warned of legal action under the Pemra Ordinance 2002 against channels that break the order.",
+            "Breaking the advisory can bring action under Sections 29A and 30 of the 2002 ordinance."
+          ],
+          "keyTerms": [
+            "2002"
+          ]
+        },
+        {
+          "point": "Pemra's reason is that inaccuracies in AI-made visuals could be disrespectful to Jinnah or lower his stature.",
+          "why": "The justification: protecting the dignity and accurate memory of a national figure.",
+          "alts": [
+            "The regulator said mistakes in AI images could insult the Quaid or reduce his standing.",
+            "Pemra fears that AI-generated visuals may distort Jinnah's image and be disrespectful."
+          ],
+          "keyTerms": [
+            "stature"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pakistan-aid-maldives-cyclone",
+      "headline": "Pakistan sends 100 tonnes of relief to the cyclone-hit Maldives",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2052491/pakistan-dispatches-aid-to-cyclone-hit-maldives",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy: humanitarian diplomacy and climate disasters",
+      "summary": "Pakistan has sent a special cargo flight with 100 tonnes of humanitarian relief to the Maldives for people affected by Cyclone Kaani, the Foreign Office said. The cyclone struck the Maldives on 11 December with heavy rain and strong winds, the first cyclone to hit the country in 150 years. The Maldives declared a national state of disaster, and thousands of people were evacuated before the storm. The National Disaster Management Authority sent the aid with the foreign ministry on the directions of Prime Minister Shehbaz Sharif, and Climate Change Minister Dr Musadik Malik led the send-off at Islamabad International Airport. The Maldives High Commission thanked Pakistan for the timely support.",
+      "whyItMatters": "Small island states like the Maldives are on the front line of climate change, and a storm with no precedent in 150 years fits the argument that extreme weather is becoming more common. For foreign policy answers, disaster relief is an example of Pakistan using humanitarian diplomacy to build goodwill in South Asia and the Indian Ocean.",
+      "urduNote": "پاکستان نے سمندری طوفان کانی سے متاثرہ مالدیپ کے لیے 100 ٹن امدادی سامان بھیجا ہے؛ یہ 150 برسوں میں مالدیپ سے ٹکرانے والا پہلا سمندری طوفان تھا۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan sent a special cargo flight carrying 100 tonnes of humanitarian relief to the Maldives after Cyclone Kaani.",
+          "why": "The core fact of the story.",
+          "alts": [
+            "Pakistan dispatched 100 tonnes of relief goods to the Maldives for cyclone victims.",
+            "A Pakistani cargo plane took 100 tonnes of aid to people hit by Cyclone Kaani in the Maldives."
+          ],
+          "keyTerms": [
+            "100"
+          ]
+        },
+        {
+          "point": "Cyclone Kaani struck the Maldives on 11 December and was the first cyclone to hit the country in 150 years.",
+          "why": "Shows how unusual the disaster was, a useful climate change example.",
+          "alts": [
+            "The Maldives had not been hit by a cyclone for 150 years before Kaani struck on December 11.",
+            "Kaani, which hit on 11 December, was the Maldives' first cyclone in a century and a half."
+          ],
+          "keyTerms": [
+            "150"
+          ]
+        },
+        {
+          "point": "The Maldives declared a national state of disaster, and thousands of residents were evacuated before the storm arrived.",
+          "why": "Shows the scale of the emergency and the value of early evacuation.",
+          "alts": [
+            "A national disaster was declared in the Maldives and thousands of people were moved to safety in advance.",
+            "Before the cyclone hit, thousands were evacuated and the government declared a state of disaster."
+          ],
+          "keyTerms": [
+            "disaster"
+          ]
+        },
+        {
+          "point": "The NDMA sent the aid with the foreign ministry on PM Shehbaz Sharif's directions, and Climate Change Minister Musadik Malik led the send-off in Islamabad.",
+          "why": "Shows the institutions behind Pakistan's humanitarian diplomacy.",
+          "alts": [
+            "The National Disaster Management Authority and the Foreign Office organised the relief on the prime minister's orders.",
+            "Dr Musadik Malik presided over the ceremony at Islamabad airport as the NDMA flight left for the Maldives."
+          ],
+          "keyTerms": [
+            "NDMA"
+          ]
+        },
+        {
+          "point": "The Maldives High Commission thanked Pakistan, calling the aid timely support that reflects the friendship between the two countries.",
+          "why": "Shows the diplomatic goodwill the aid created.",
+          "alts": [
+            "The Maldives thanked Pakistan for its timely help and said it showed their friendship.",
+            "Maldivian diplomats in Pakistan praised the relief as a sign of close ties."
+          ],
+          "keyTerms": [
+            "High Commission"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minority-job-quota-vacant",
+      "headline": "Most government posts reserved for minorities remain empty, Dawn editorial says",
+      "source": "Dawn (editorial)",
+      "url": "https://www.dawn.com/news/2052463/equal-chances",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Governance: minority rights and inclusion",
+      "summary": "A Dawn editorial notes that the Senate Special Committee on Minorities has demanded an audit of government recruitment under the 5 per cent job quota for minorities. About 30,000 minority workers are employed in government organisations, nearly 4 per cent of the workforce, below the prescribed share. Punjab Public Service Commission data show that of 627 posts marked for the minority quota, 484 stayed vacant, more than three in four. The editorial links this to gaps in education and training, quota jobs being concentrated in sanitation and lower grades, and low awareness of rights. It calls for a minority quota in education, a National Commission for Minorities, tolerance in school syllabi and transparent hiring.",
+      "whyItMatters": "Article 36 of the Constitution asks the state to safeguard minorities' rights and representation, and the job quota is one tool for that. The gap between a quota on paper and empty posts in practice is a strong example for essays on minority rights, social justice and the difference between policy and implementation.",
+      "urduNote": "سرکاری ملازمتوں میں اقلیتوں کے لیے 5 فیصد کوٹہ ہے، مگر پنجاب پبلک سروس کمیشن کی 627 مخصوص آسامیوں میں سے 484 خالی رہیں؛ سینیٹ کمیٹی نے بھرتیوں کے آڈٹ کا مطالبہ کیا ہے۔",
+      "modelPoints": [
+        {
+          "point": "The Senate Special Committee on Minorities has demanded an audit of government recruitment under the 5 per cent minority job quota.",
+          "why": "The trigger for the debate: Parliament is questioning whether the quota is implemented.",
+          "alts": [
+            "A Senate committee wants an audit to see whether the 5% job quota for minorities is being followed.",
+            "Senators on the minorities committee asked for recruitment under the 5 percent quota to be audited."
+          ],
+          "keyTerms": [
+            "5"
+          ]
+        },
+        {
+          "point": "About 30,000 minority workers hold government jobs, nearly 4 per cent of the workforce, below the 5 per cent quota.",
+          "why": "Shows the shortfall at national level.",
+          "alts": [
+            "Minorities make up only about 4% of government employees, around 30,000 people, which is less than their quota.",
+            "Around 30,000 non-Muslims work in government organisations, short of the 5 percent share."
+          ],
+          "keyTerms": [
+            "30,000"
+          ]
+        },
+        {
+          "point": "In Punjab Public Service Commission recruitment, 484 of 627 posts reserved for minorities remained vacant, more than three in four.",
+          "why": "The strongest evidence that the quota is not being filled.",
+          "alts": [
+            "Of 627 minority quota posts advertised by the PPSC, 484 were left unfilled.",
+            "More than three-quarters of Punjab's minority quota posts, 484 out of 627, stayed empty."
+          ],
+          "keyTerms": [
+            "484"
+          ]
+        },
+        {
+          "point": "The editorial blames gaps in education and training, the use of quota places mainly for sanitation and lower-grade jobs, and low awareness of rights.",
+          "why": "Explains the causes, useful for a 'reasons' paragraph.",
+          "alts": [
+            "Minority candidates often lack the required education and skills, and most quota jobs are low-grade sanitation posts.",
+            "Poor education, lack of awareness and limiting minorities to sanitation work keep the quota from working."
+          ],
+          "keyTerms": [
+            "sanitation"
+          ]
+        },
+        {
+          "point": "It recommends a minority quota in education, a National Commission for Minorities, tolerance in school syllabi and transparent hiring.",
+          "why": "Gives ready-made solutions for the conclusion of an answer.",
+          "alts": [
+            "Dawn suggests an education quota for minorities, a National Commission for Minorities and fair, transparent recruitment.",
+            "Teaching tolerance in schools and forming a National Commission for Minorities are among the remedies proposed."
+          ],
+          "keyTerms": [
+            "National Commission for Minorities"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Seeing is no longer believing",
+    "passage": "For most of history, a photograph was treated as proof. If a picture showed a leader at a meeting or a crowd in a square, people assumed the event had taken place. That assumption is now collapsing. With a few words typed into a computer, anyone can produce a realistic image of a person saying or doing something that never happened.\n\nThe danger is not only that false images will deceive people. It is also that genuine images will no longer be trusted. When every picture might be fake, a politician caught on camera can simply claim that the evidence was invented. Truth then becomes a matter of loyalty rather than proof, and public debate loses its common ground.\n\nThe past is as vulnerable as the present. Nations build their identity around the words and faces of their founders. If machines can place new words in old mouths, history itself can be rewritten to suit the needs of the moment, and young people may grow up unable to tell the record from the invention.\n\nBanning the technology is neither possible nor desirable, for the same tools help doctors, designers and teachers. The wiser course is to protect authenticity. Archives should be preserved and made easy to reach, media outlets should label altered content clearly, and schools should teach students to ask where an image came from before they share it. In an age of manufactured pictures, a critical eye is a citizen's first defence.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 250 words).",
+    "wordLimit": 85,
+    "keyIdeas": [
+      "Photographs were once accepted as proof, but AI now lets anyone create realistic images of events that never happened",
+      "Fakes deceive, and they also destroy trust in genuine evidence, letting the guilty deny the truth and weakening public debate",
+      "History is also at risk, since founders' words and images can be altered, confusing the young",
+      "Banning the technology is neither possible nor wise because it has useful applications",
+      "The answer is protecting authenticity: accessible archives, clear labelling and teaching students to question images"
+    ],
+    "modelTitle": "Defending Truth in the Age of Fake Images",
+    "modelPrecis": "Photographs, once accepted as proof, have lost that status because AI lets anyone fabricate realistic scenes. Such fakes not only mislead but also discredit genuine evidence, allowing the guilty to deny the truth and turning facts into matters of loyalty. Even history is vulnerable, as founders' words and images can be distorted. Since banning useful technology is impractical, societies should safeguard authenticity through accessible archives, clear labelling of altered content and education that teaches citizens to question images."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Neither the federal government nor the provinces has met the revenue target.",
+        "Neither the federal government nor the provinces have met the revenue target.",
+        "Neither the federal government or the provinces have met the revenue target."
+      ],
+      "answerIndex": 1,
+      "explanation": "With 'neither ... nor', the verb agrees with the subject closer to it. Here the nearer subject is 'the provinces' (plural), so the verb is 'have'. Option 3 is wrong because 'neither' pairs with 'nor', not 'or'.",
+      "urdu": "Neither ... nor میں فعل قریب والے فاعل کے مطابق آتا ہے؛ 'the provinces' جمع ہے، اس لیے 'have'۔ نیز neither کے ساتھ nor آتا ہے، or نہیں۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "Targeted subsidies through BISP are meant to ______ the move to full cost recovery in energy tariffs.",
+      "options": [
+        "compliment",
+        "complement",
+        "complimentary"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Complement' means to complete or go well with something (subsidies complement tariff reform). 'Compliment' means to praise someone. 'Complimentary' is an adjective meaning praising or free of charge, so it cannot follow 'to' here.",
+      "urdu": "Complement = تکمیل کرنا / ساتھ دینا؛ Compliment = تعریف کرنا۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "With revenue falling short, the government may have to tighten its belt. 'Tighten its belt' means:",
+      "options": [
+        "borrow more money from abroad",
+        "reduce its spending",
+        "punish tax evaders strictly",
+        "raise salaries of officials"
+      ],
+      "answerIndex": 1,
+      "explanation": "To 'tighten one's belt' means to spend less money because there is less available. It does not mean borrowing, punishing or raising salaries.",
+      "urdu": "Tighten one's belt = اخراجات کم کرنا / کفایت شعاری اختیار کرنا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Pemra warned that channels which do not comply ______ the advisory will face legal action.",
+      "options": [
+        "to",
+        "with",
+        "for",
+        "by"
+      ],
+      "answerIndex": 1,
+      "explanation": "The verb 'comply' always takes 'with': comply with a rule, an order or an advisory. 'Comply to' is a common mistake.",
+      "urdu": "Comply کے ساتھ ہمیشہ 'with' آتا ہے: comply with the rules۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Maldives declared a state of disaster after the cyclone.",
+        "The Maldives declared a state of disaster after the cyclone.",
+        "A Maldives declared a state of disaster after the cyclone."
+      ],
+      "answerIndex": 1,
+      "explanation": "Country names that are plural in form or refer to a group of islands take 'the': the Maldives, the Philippines, the Netherlands. 'A' cannot be used before the name of a country.",
+      "urdu": "جزائر کے مجموعے یا جمع شکل والے ملکوں کے نام سے پہلے 'the' آتا ہے: the Maldives, the Philippines۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "benchmark",
+      "pos": "noun",
+      "meaning": "A target or standard used to measure progress.",
+      "urdu": "معیار / ہدف",
+      "storyId": "imf-five-new-benchmarks",
+      "inNews": "Pakistan accepted five new IMF structural benchmarks, such as tariff and tax reforms with deadlines.",
+      "useIn": "Essay or Current Affairs answer on the IMF and Pakistan's economy: body paragraph on conditionality.",
+      "example": "Meeting IMF benchmarks on paper is easy; sustaining the reforms after the programme ends is the real test.",
+      "collocations": [
+        "structural benchmark",
+        "set a benchmark",
+        "meet a benchmark"
+      ],
+      "confuse": "Not the same as 'landmark' (an important event or building)."
+    },
+    {
+      "word": "targeted subsidy",
+      "pos": "noun phrase",
+      "meaning": "Financial help given only to the people who need it, instead of to everyone.",
+      "urdu": "ہدفی سبسڈی / مستحقین کے لیے امداد",
+      "storyId": "imf-five-new-benchmarks",
+      "inNews": "Poor households will get targeted subsidies through BISP as energy tariffs rise to full cost.",
+      "useIn": "Economy essay: solutions section on energy and fiscal reform.",
+      "example": "Replacing blanket energy subsidies with a targeted subsidy for poor households would save money and protect the vulnerable.",
+      "collocations": [
+        "provide targeted subsidies",
+        "replace blanket subsidies",
+        "targeted relief"
+      ],
+      "confuse": "Opposite: 'blanket' or 'untargeted' subsidy that benefits rich and poor alike."
+    },
+    {
+      "word": "amnesty",
+      "pos": "noun",
+      "meaning": "An official pardon; in tax, a scheme that lets people declare hidden income or assets with little or no penalty.",
+      "urdu": "عام معافی / ٹیکس ایمنسٹی",
+      "storyId": "imf-five-new-benchmarks",
+      "inNews": "The government promised no tax amnesties without a cost-benefit analysis.",
+      "useIn": "Essay on tax reform or governance: argument that repeated amnesties reward non-compliance.",
+      "example": "Repeated tax amnesty schemes punish honest taxpayers and teach evaders to wait for the next one.",
+      "collocations": [
+        "tax amnesty",
+        "grant an amnesty",
+        "amnesty scheme"
+      ]
+    },
+    {
+      "word": "authentic",
+      "pos": "adjective",
+      "meaning": "Real and genuine, not copied or fake.",
+      "urdu": "اصلی / مستند",
+      "storyId": "pemra-ai-visuals-quaid",
+      "inNews": "Pemra told channels to use only authentic images and footage of the Quaid, not AI-made ones.",
+      "useIn": "Essay on AI, media or misinformation: argument for protecting genuine records.",
+      "example": "In the age of AI, preserving authentic archives is essential to protect a nation's historical memory.",
+      "collocations": [
+        "authentic footage",
+        "authentic source",
+        "authentic record"
+      ]
+    },
+    {
+      "word": "compliance",
+      "pos": "noun",
+      "meaning": "Obeying a rule, law or order.",
+      "urdu": "تعمیل / پابندی",
+      "storyId": "pemra-ai-visuals-quaid",
+      "inNews": "Pemra demanded strict compliance with its advisory in programmes and adverts.",
+      "useIn": "Governance essays: why laws fail without enforcement and compliance.",
+      "example": "Weak penalties encourage poor compliance, so even sound regulations remain on paper.",
+      "collocations": [
+        "strict compliance",
+        "ensure compliance",
+        "tax compliance"
+      ],
+      "confuse": "The verb is 'comply with', not 'comply to'."
+    },
+    {
+      "word": "humanitarian",
+      "pos": "adjective",
+      "meaning": "Concerned with helping people who are suffering, especially after disasters or wars.",
+      "urdu": "انسانی ہمدردی پر مبنی",
+      "storyId": "pakistan-aid-maldives-cyclone",
+      "inNews": "Pakistan sent 100 tonnes of humanitarian relief to the cyclone-hit Maldives.",
+      "useIn": "Foreign policy answer: Pakistan's soft power and regional diplomacy.",
+      "example": "Timely humanitarian assistance to neighbours builds goodwill that formal diplomacy alone cannot buy.",
+      "collocations": [
+        "humanitarian aid",
+        "humanitarian crisis",
+        "humanitarian diplomacy"
+      ]
+    },
+    {
+      "word": "evacuate",
+      "pos": "verb",
+      "meaning": "To move people from a dangerous place to a safe one.",
+      "urdu": "انخلا کرنا / محفوظ مقام پر منتقل کرنا",
+      "storyId": "pakistan-aid-maldives-cyclone",
+      "inNews": "Thousands of Maldivians were evacuated before Cyclone Kaani struck.",
+      "useIn": "Climate change or disaster management essay: early warning and preparedness.",
+      "example": "Early warning systems allowed the authorities to evacuate coastal communities before the storm hit.",
+      "collocations": [
+        "evacuate residents",
+        "forced to evacuate",
+        "evacuation plan"
+      ]
+    },
+    {
+      "word": "unprecedented",
+      "pos": "adjective",
+      "meaning": "Never having happened before.",
+      "urdu": "بے مثال / پہلے کبھی نہ ہونے والا",
+      "storyId": "pakistan-aid-maldives-cyclone",
+      "inNews": "A cyclone hitting the Maldives was almost unprecedented: the first in 150 years.",
+      "useIn": "Climate change essay: introduction or evidence of extreme weather.",
+      "example": "Climate change is making once unprecedented floods and storms a regular feature of South Asia.",
+      "collocations": [
+        "unprecedented scale",
+        "unprecedented challenge",
+        "almost unprecedented"
+      ],
+      "confuse": "Use only for things truly without precedent; overusing it sounds exaggerated."
+    },
+    {
+      "word": "quota",
+      "pos": "noun",
+      "meaning": "A fixed share or number that is reserved for a particular group.",
+      "urdu": "کوٹہ / مقررہ حصہ",
+      "storyId": "minority-job-quota-vacant",
+      "inNews": "Most posts under the 5 per cent minority job quota in Punjab remain vacant.",
+      "useIn": "Essay on minority rights or social justice: policy versus implementation.",
+      "example": "A job quota means little if minority candidates are not given the education needed to compete for the posts.",
+      "collocations": [
+        "job quota",
+        "minority quota",
+        "fill a quota"
+      ]
+    },
+    {
+      "word": "under-represented",
+      "pos": "adjective",
+      "meaning": "Having fewer members in a group or institution than their fair share.",
+      "urdu": "جس کی نمائندگی کم ہو",
+      "storyId": "minority-job-quota-vacant",
+      "inNews": "Minorities hold about 4 per cent of government jobs, so they remain under-represented against their 5 per cent quota.",
+      "useIn": "Essays on minorities, gender or federalism: describing groups left out of state institutions.",
+      "example": "Minorities and women remain under-represented in Pakistan's senior bureaucracy despite constitutional guarantees.",
+      "collocations": [
+        "remain under-represented",
+        "under-represented groups",
+        "severely under-represented"
+      ]
+    }
+  ]
+}
