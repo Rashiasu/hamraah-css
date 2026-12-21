@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-21",
+  "brief": [
+    {
+      "id": "kasur-farmer-bsf-killing",
+      "headline": "Pakistan summons Indian diplomat after border force kills a farmer near Kasur",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2052559/fo-summons-new-delhi-diplomat-to-lodge-protest-over-pakistani-farmers-killing-by-indian-force",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy: Pakistan-India relations and border management",
+      "summary": "Pakistan's Foreign Office summoned India's deputy high commissioner in New Delhi to protest the killing of Aslam, a farmer from Nagar Amanpura village, who was shot by India's Border Security Force near Kasur on December 17. India's BSF and Indian media say he tried to infiltrate, but Kasur police found no evidence of this and said there was no exchange of fire. The Foreign Office said he was unarmed, had not crossed the border and posed no threat. It called this the second such incident in the same area in under three months, after two civilians were killed in October. Pakistan demanded a transparent, impartial inquiry, accountability and that India share its findings.",
+      "whyItMatters": "Pakistan-India questions often ask about crisis management and confidence-building measures. Small border incidents like this one show how quickly trust breaks down when there is no working dialogue, and why agreed border procedures, restraint and joint mechanisms matter for peace in South Asia.",
+      "urduNote": "قصور کے قریب بھارتی بارڈر سیکیورٹی فورس نے ایک نہتے پاکستانی کسان کو گولی مار دی؛ دفتر خارجہ نے بھارتی سفارت کار کو طلب کر کے احتجاج کیا اور شفاف تحقیقات کا مطالبہ کیا۔",
+      "modelPoints": [
+        {
+          "point": "A Pakistani farmer, Aslam of Nagar Amanpura village, was shot dead by India's Border Security Force near Kasur on December 17.",
+          "why": "The basic fact: who, where and when.",
+          "alts": [
+            "India's BSF killed a Pakistani farmer named Aslam on the border near Kasur.",
+            "An unarmed farmer from a village near Kasur was shot by Indian border guards on 17 December."
+          ],
+          "keyTerms": [
+            "Kasur"
+          ]
+        },
+        {
+          "point": "Pakistan's Foreign Office summoned India's deputy high commissioner in New Delhi to lodge a strong protest, calling the firing unprovoked.",
+          "why": "Summoning a diplomat is the standard formal step of protest in diplomacy.",
+          "alts": [
+            "The FO lodged a protest by summoning the Indian deputy high commissioner.",
+            "Pakistan protested formally through its Foreign Office and said the Indian firing was unprovoked."
+          ],
+          "keyTerms": [
+            "deputy high commissioner"
+          ]
+        },
+        {
+          "point": "India claimed an infiltration attempt, but Kasur police found no evidence of it and said there was no exchange of fire.",
+          "why": "Competing narratives are central to Pakistan-India disputes.",
+          "alts": [
+            "The BSF said the men were infiltrating, while Kasur police rejected this claim after a preliminary inquiry.",
+            "Indian media called it an infiltration bid, but local police found no proof of infiltration or firing from the victim."
+          ],
+          "keyTerms": [
+            "infiltrat"
+          ]
+        },
+        {
+          "point": "This was the second such incident in the same area in under three months; in October the BSF killed two Pakistani civilians.",
+          "why": "Shows a pattern, not a one-off event, which strengthens Pakistan's case.",
+          "alts": [
+            "The FO said it is a recurring pattern, since two civilians were also killed in October.",
+            "It is the second killing of Pakistani civilians by the BSF in the same area within three months."
+          ],
+          "keyTerms": [
+            "October"
+          ]
+        },
+        {
+          "point": "Pakistan demanded an immediate, transparent and impartial investigation, accountability for those responsible and maximum restraint by Indian border forces.",
+          "why": "Frames Pakistan's response in terms of international law and human rights.",
+          "alts": [
+            "Pakistan asked India to hold an impartial inquiry, punish those responsible and share the findings.",
+            "The FO called for a transparent investigation and for India to respect international law and border protocols."
+          ],
+          "keyTerms": [
+            "investigation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water-per-capita-rice-expansion",
+      "headline": "Water per person keeps falling as rice area grows 28.5 per cent in five years",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2646437/water-availability-falls-as-rice-cultivation-grows-285",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Water: scarcity, population and crop choices",
+      "summary": "Government figures show that water available per person in Pakistan has dropped from 5,260 cubic metres a year in 1951 to 899 in 2025, mainly because the population grew 7.16 times between 1951 and 2023. At the same time, the area under rice, a thirsty crop, rose 28.5 per cent between 2019-20 and 2024-25, from 3.034 to 3.899 million hectares. Sugarcane area grew 14.7 per cent and maize 13.1 per cent, while wheat rose only 3.1 per cent and cotton shrank. The water ministry pointed to new dams, such as Diamer-Bhasha with 6.4 million acre-feet of storage and Mohmand, as its response.",
+      "whyItMatters": "Water scarcity is a top essay and Pakistan Affairs topic. This story gives two hard facts in one place: per capita water has collapsed, and farmers are moving towards water-hungry crops. A strong answer argues that dams alone cannot solve the problem without managing demand, pricing and crop choices.",
+      "urduNote": "پاکستان میں فی کس پانی 1951 کے 5,260 مکعب میٹر سے گھٹ کر 2025 میں 899 مکعب میٹر رہ گیا ہے، جبکہ زیادہ پانی لینے والی فصل چاول کا رقبہ پانچ برس میں 28.5 فیصد بڑھ گیا۔",
+      "modelPoints": [
+        {
+          "point": "Per capita water availability in Pakistan fell from 5,260 cubic metres a year in 1951 to 899 cubic metres in 2025.",
+          "why": "The single most quoted statistic for water scarcity essays.",
+          "alts": [
+            "Water per person has dropped from 5,260 to 899 cubic metres since 1951.",
+            "Each Pakistani now has only 899 cubic metres of water a year, compared with 5,260 in 1951."
+          ],
+          "keyTerms": [
+            "899"
+          ]
+        },
+        {
+          "point": "The main cause is population growth: Pakistan's population increased 7.16 times between 1951 and 2023.",
+          "why": "Links water scarcity with the population challenge.",
+          "alts": [
+            "Rapid population growth, more than seven times since 1951, is shrinking water per person.",
+            "The population rose 7.16 times from 1951 to 2023, so the same water is shared by many more people."
+          ],
+          "keyTerms": [
+            "7.16"
+          ]
+        },
+        {
+          "point": "Rice area grew 28.5 per cent between 2019-20 and 2024-25, from 3.034 to 3.899 million hectares, the largest expansion of any major crop.",
+          "why": "Shows farmers shifting towards a water-intensive crop just as water becomes scarce.",
+          "alts": [
+            "Land under rice rose by 28.5% in five years to about 3.9 million hectares.",
+            "Rice cultivation expanded the most, by 28.5 per cent, while water availability kept falling."
+          ],
+          "keyTerms": [
+            "28.5"
+          ]
+        },
+        {
+          "point": "Sugarcane area rose 14.7 per cent and maize 13.1 per cent, while wheat grew only 3.1 per cent and cotton area shrank.",
+          "why": "Useful evidence on changing cropping patterns and food security.",
+          "alts": [
+            "Sugarcane and maize also expanded, but wheat barely grew and cotton declined.",
+            "Cotton acreage contracted while sugarcane grew by 14.7% and maize by 13.1%."
+          ],
+          "keyTerms": [
+            "cotton"
+          ]
+        },
+        {
+          "point": "The government's answer is more storage, such as Diamer-Bhasha Dam with 6.4 million acre-feet and Mohmand Dam, to capture floodwater.",
+          "why": "Gives the supply-side response, which students can contrast with demand management.",
+          "alts": [
+            "The water ministry is relying on new dams like Diamer-Bhasha and Mohmand to store more water.",
+            "Diamer-Bhasha Dam will store 6.4 million acre-feet and is part of the plan to save floodwater."
+          ],
+          "keyTerms": [
+            "Diamer-Bhasha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peshawar-air-quality-hazardous",
+      "headline": "Peshawar's air turns unhealthy, with one site recording a hazardous AQI of 558",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2646489/peshawar-aqi-hits-hazardous-558",
+      "syllabus": "Essay theme",
+      "topic": "Environment: air pollution and public health",
+      "summary": "Peshawar's average Air Quality Index reached 157, in the unhealthy range, and a monitoring point near Abaseen University recorded 558, which is hazardous, according to IQAir data. Several other sites, including the WWF office and Hayatabad Phase 7, were also above 100, the level at which air is considered unhealthy. Fine particles trapped in cold winter air, vehicle smoke, dust and industrial emissions are seen as the main causes, though officials had not explained the spike. Doctors report more coughing, breathing trouble and asthma attacks, with children, the elderly and heart patients most at risk. Observers called for regular data, public alerts and tighter control of dust and factory emissions.",
+      "whyItMatters": "Smog is no longer only Lahore's problem. This story helps essays on environment, public health and governance: it shows that pollution is a year-round policy failure that becomes visible in winter, and that monitoring, early warning and enforcement are as important as one-off emergency measures.",
+      "urduNote": "پشاور میں فضائی معیار کا اوسط انڈیکس 157 (غیر صحت بخش) رہا اور ایک مقام پر 558 (انتہائی خطرناک) ریکارڈ ہوا؛ بچے، بزرگ اور سانس و دل کے مریض سب سے زیادہ خطرے میں ہیں۔",
+      "modelPoints": [
+        {
+          "point": "Peshawar's city-wide AQI was 157 (unhealthy), and one site near Abaseen University recorded 558, which is hazardous, according to IQAir.",
+          "why": "The core figures that show how severe the pollution is.",
+          "alts": [
+            "Air quality in Peshawar reached a hazardous 558 at one monitoring point, with a city average of 157.",
+            "IQAir data showed an average AQI of 157 in Peshawar and a peak of 558."
+          ],
+          "keyTerms": [
+            "558"
+          ]
+        },
+        {
+          "point": "An AQI above 100 is considered unhealthy, and several Peshawar sites crossed that level.",
+          "why": "Explains the scale so students can interpret AQI figures.",
+          "alts": [
+            "Many parts of Peshawar recorded AQI readings above 100, the unhealthy threshold.",
+            "Air is unhealthy when the AQI passes 100, and most monitoring points in the city were above it."
+          ],
+          "keyTerms": [
+            "100"
+          ]
+        },
+        {
+          "point": "Fine particulate matter trapped in winter air, vehicle emissions, dust and industrial pollution are the main causes.",
+          "why": "Cause analysis is the backbone of any environment answer.",
+          "alts": [
+            "Vehicle smoke, dust and factory emissions combine with cold weather to trap pollutants.",
+            "Winter conditions trap fine particles from traffic, dust and industry over the city."
+          ],
+          "keyTerms": [
+            "vehicle"
+          ]
+        },
+        {
+          "point": "Respiratory illness has risen, and children, the elderly and people with breathing or heart conditions face the greatest risk.",
+          "why": "Links pollution with public health and vulnerable groups.",
+          "alts": [
+            "Doctors report more coughing, breathlessness and asthma, especially among children and older people.",
+            "Polluted air is hurting the health of vulnerable groups such as children, the elderly and heart patients."
+          ],
+          "keyTerms": [
+            "children"
+          ]
+        },
+        {
+          "point": "Observers want consistent monitoring, public alerts and stronger control of dust and industrial emissions in the colder months.",
+          "why": "Gives the policy solution part of an answer.",
+          "alts": [
+            "Experts say authorities need regular air quality data, early warnings and action against dust and factory smoke.",
+            "Better monitoring and enforcement against industrial emissions are needed to protect residents."
+          ],
+          "keyTerms": [
+            "monitoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markhor-community-trophy-hunting",
+      "headline": "Markhor trophy hunts in Kohistan and Chitral show how community-based conservation pays",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2052547/first-markhor-trophy-hunt-in-lower-kohistans-ganga-conservancy-generates-rs33m",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Environment: wildlife conservation and local communities",
+      "summary": "The first successful trophy hunt of a Kashmir markhor in Lower Kohistan's Ganga Conservancy earned $11,550, about Rs3.33 million, under Khyber Pakhtunkhwa's Community-Based Trophy Hunting Programme. Separately, a Spanish hunter paid $52,500 for a markhor hunt in Chitral Gol National Park. The KP wildlife department says 80 per cent of the money goes to local communities for welfare and development and 20 per cent to the government. Only males aged 12 or older can be hunted, and hunting females is banned; in Gilgit-Baltistan a man was jailed for six months and fined Rs610,000 for killing a female. Environmentalists warn that snowfall has pushed animals lower, making them easier to reach.",
+      "whyItMatters": "The markhor is Pakistan's national animal and a well-known conservation story. This programme is a model for essays on environment and development: when local people earn from protecting wildlife, they become guardians instead of poachers. It also raises fair questions about ethics, regulation and fair pricing.",
+      "urduNote": "مارخور کی ٹرافی ہنٹنگ سے حاصل رقم کا 80 فیصد مقامی برادری کو ملتا ہے، جس سے لوگ شکار روکنے اور جنگلی حیات کی حفاظت میں شریک بنتے ہیں۔",
+      "modelPoints": [
+        {
+          "point": "The first markhor trophy hunt in Lower Kohistan's Ganga Conservancy earned $11,550, about Rs3.33 million, under KP's Community-Based Trophy Hunting Programme.",
+          "why": "A new area joining the programme shows the model spreading.",
+          "alts": [
+            "A Pakistani hunter paid $11,550 for the first markhor hunt in the Ganga Conservancy in Lower Kohistan.",
+            "Lower Kohistan earned about Rs3.3 million from its first trophy hunt of a Kashmir markhor."
+          ],
+          "keyTerms": [
+            "11,550"
+          ]
+        },
+        {
+          "point": "80 per cent of trophy-hunting revenue goes to local communities for welfare and development, and 20 per cent to the government treasury.",
+          "why": "The revenue split is what makes the model community-based.",
+          "alts": [
+            "Local people receive 80% of the hunting fee and the government keeps 20%.",
+            "Most of the money, 80 per cent, is spent on the local community's welfare and development."
+          ],
+          "keyTerms": [
+            "80"
+          ]
+        },
+        {
+          "point": "A Spanish hunter paid $52,500 for a markhor hunt in Chitral Gol National Park, showing the high value of a protected species.",
+          "why": "A strong figure to show how conservation can earn foreign exchange.",
+          "alts": [
+            "In Chitral Gol National Park, a foreign hunter paid $52,500 for one markhor.",
+            "A Spanish citizen paid $52,500 to hunt a markhor in Lower Chitral."
+          ],
+          "keyTerms": [
+            "52,500"
+          ]
+        },
+        {
+          "point": "Rules allow only males aged 12 or older to be hunted; killing a female is banned, and a man in Gilgit-Baltistan was jailed for six months and fined Rs610,000 for it.",
+          "why": "Shows that strict rules and enforcement protect breeding stock.",
+          "alts": [
+            "Only old male markhor can be hunted with a permit, and illegal hunting of females is punished.",
+            "A poacher in GB got six months in jail and a Rs610,000 fine for killing a female markhor."
+          ],
+          "keyTerms": [
+            "female"
+          ]
+        },
+        {
+          "point": "The programme aims to make local communities active custodians of wildlife by linking conservation with economic benefit.",
+          "why": "The core idea students can use in any environment and development essay.",
+          "alts": [
+            "Giving locals a share of the income turns them into protectors of wildlife instead of poachers.",
+            "Community-based trophy hunting links protecting wildlife with jobs and income for local people."
+          ],
+          "keyTerms": [
+            "communit"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "Every drop counts",
+    "passage": "Pakistan was once described as a land of rivers. Today it is closer to a land of shortages. Each year, more people share the same flow of the Indus and its tributaries, and the share of each citizen grows smaller. Yet the national response has rarely changed: when water runs short, we call for another dam.\n\nStorage certainly matters. Floodwater that rushes to the sea in a wet year could save crops in a dry one. But a reservoir only holds water; it does not create it. If the stored water is then used carelessly, the shortage simply returns a few years later, larger than before.\n\nThe bigger problem lies in how water is used. Most of it goes to agriculture, much of it through open channels and flooded fields that lose a great deal to seepage and evaporation. Water is so cheap for farmers that there is little reason to save it. As a result, thirsty crops spread even in areas where the ground water is falling every year.\n\nA wiser policy would treat water as a scarce resource rather than a free gift. Farmers could be helped to adopt drip and sprinkler systems, canals could be lined, and crop choices could be guided by the water a region actually has. Cities, too, must repair leaking pipes and recycle waste water. Building dams is the easy half of the solution; changing the way we use every drop is the harder and more important half.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 250 words).",
+    "wordLimit": 85,
+    "keyIdeas": [
+      "Pakistan's water per person keeps shrinking as population grows, yet the usual answer is to build another dam",
+      "Storage helps save floodwater, but a dam only holds water; it cannot create it",
+      "The real problem is wasteful use, mainly in agriculture, where cheap water encourages thirsty crops and losses",
+      "Water should be treated as scarce: efficient irrigation, lined canals and crops suited to local supply",
+      "Cities must also fix leaks and recycle water; managing demand matters more than building dams"
+    ],
+    "modelTitle": "Dams Are Not Enough",
+    "modelPrecis": "As Pakistan's population grows, each citizen's share of water keeps shrinking, yet the standard response remains building dams. Storage can save floodwater, but reservoirs cannot create water, and careless use soon brings the shortage back. The deeper problem is waste, especially in agriculture, where cheap water, open channels and flooded fields encourage thirsty crops. Water must be treated as scarce through efficient irrigation, lined canals, crops matched to local supply, and leak repair and recycling in cities. Managing demand matters more than building dams."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The number of respiratory patients have risen sharply this winter.",
+        "The number of respiratory patients has risen sharply this winter.",
+        "A number of respiratory patients has risen sharply this winter."
+      ],
+      "answerIndex": 1,
+      "explanation": "'The number of' takes a singular verb because the subject is 'number' (one figure), so 'has risen' is correct. 'A number of' means 'many' and takes a plural verb ('a number of patients have'), so option 3 is wrong, and option 1 wrongly uses 'have' with 'the number'.",
+      "urdu": "'The number of' کے ساتھ واحد فعل (has) آتا ہے، جبکہ 'A number of' (بہت سے) کے ساتھ جمع فعل (have) آتا ہے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "Unlike rice, wheat needs ______ water, so it suits regions where supplies are scarce.",
+      "options": [
+        "fewer",
+        "less",
+        "lesser"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Water' is uncountable, so we use 'less'. 'Fewer' is used with countable plural nouns (fewer dams, fewer farmers). 'Lesser' means smaller in importance (a lesser crime) and is not used for quantity.",
+      "urdu": "ناقابلِ شمار اسم (water) کے ساتھ less، اور قابلِ شمار جمع اسم کے ساتھ fewer آتا ہے۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "Building one more dam while wasting most of the water is just ______; it does not solve the real problem.",
+      "options": [
+        "a drop in the ocean",
+        "a bolt from the blue",
+        "the apple of one's eye"
+      ],
+      "answerIndex": 0,
+      "explanation": "'A drop in the ocean' means an amount too small to make a real difference. 'A bolt from the blue' is a sudden surprise, and 'the apple of one's eye' is someone very dear, so neither fits.",
+      "urdu": "A drop in the ocean = اونٹ کے منہ میں زیرہ، یعنی ضرورت کے مقابلے میں بہت کم۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Pakistan has demanded that India hold those responsible accountable ______ the killing.",
+      "options": [
+        "of",
+        "for",
+        "with"
+      ],
+      "answerIndex": 1,
+      "explanation": "We are accountable to a person or authority and accountable for an action. Here the action is the killing, so 'accountable for the killing' is correct.",
+      "urdu": "Accountable to کسی کے سامنے، اور accountable for کسی عمل کے لیے جواب دہ۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "The markhor is ______ national animal of Pakistan.",
+      "options": [
+        "a",
+        "an",
+        "the"
+      ],
+      "answerIndex": 2,
+      "explanation": "A country has only one national animal, so the noun is specific and unique and takes 'the'. 'A' or 'an' would suggest it is one of several national animals.",
+      "urdu": "جب چیز ایک ہی اور مخصوص ہو (قومی جانور صرف ایک ہے) تو 'the' آتا ہے۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "unprovoked",
+      "pos": "adjective",
+      "meaning": "Done without any reason or attack from the other side.",
+      "urdu": "بلا اشتعال",
+      "storyId": "kasur-farmer-bsf-killing",
+      "inNews": "Pakistan called the Indian border force's firing on an unarmed farmer unprovoked.",
+      "useIn": "Current Affairs answer on Pakistan-India relations: describing border violations.",
+      "example": "Unprovoked firing on civilians along the border undermines every effort to build trust between the two neighbours.",
+      "collocations": [
+        "unprovoked attack",
+        "unprovoked aggression",
+        "entirely unprovoked"
+      ]
+    },
+    {
+      "word": "impartial",
+      "pos": "adjective",
+      "meaning": "Fair; not favouring one side.",
+      "urdu": "غیر جانبدار",
+      "storyId": "kasur-farmer-bsf-killing",
+      "inNews": "Pakistan demanded an impartial investigation into the farmer's killing.",
+      "useIn": "Essay on justice, governance or international law: body paragraph on accountability.",
+      "example": "Only an impartial inquiry can establish the facts when two states offer competing accounts.",
+      "collocations": [
+        "impartial inquiry",
+        "impartial judge",
+        "fair and impartial"
+      ],
+      "confuse": "Do not confuse with 'partial', which means biased or incomplete."
+    },
+    {
+      "word": "restraint",
+      "pos": "noun",
+      "meaning": "Calm control; not using more force than needed.",
+      "urdu": "تحمل / ضبط",
+      "storyId": "kasur-farmer-bsf-killing",
+      "inNews": "Pakistan asked India to make its border forces show maximum restraint.",
+      "useIn": "Current Affairs answer on crisis management in South Asia: recommendations section.",
+      "example": "Nuclear neighbours must exercise restraint, because a minor border clash can escalate quickly.",
+      "collocations": [
+        "exercise restraint",
+        "show restraint",
+        "maximum restraint"
+      ]
+    },
+    {
+      "word": "per capita",
+      "pos": "phrase",
+      "meaning": "For each person; an average per head of population.",
+      "urdu": "فی کس",
+      "storyId": "water-per-capita-rice-expansion",
+      "inNews": "Per capita water availability fell from 5,260 cubic metres in 1951 to 899 in 2025.",
+      "useIn": "Essay on water crisis or population: introduction with a key statistic.",
+      "example": "Per capita water availability in Pakistan has fallen below 900 cubic metres, close to absolute scarcity.",
+      "collocations": [
+        "per capita income",
+        "per capita availability",
+        "per capita consumption"
+      ]
+    },
+    {
+      "word": "water-intensive",
+      "pos": "adjective",
+      "meaning": "Needing a large amount of water.",
+      "urdu": "زیادہ پانی لینے والا",
+      "storyId": "water-per-capita-rice-expansion",
+      "inNews": "The area under rice, a water-intensive crop, grew by 28.5 per cent in five years.",
+      "useIn": "Essay on water scarcity or agriculture: body paragraph on cropping patterns.",
+      "example": "Expanding water-intensive crops such as rice and sugarcane in a water-scarce country is a policy contradiction.",
+      "collocations": [
+        "water-intensive crops",
+        "water-intensive farming",
+        "highly water-intensive"
+      ]
+    },
+    {
+      "word": "cropping pattern",
+      "pos": "phrase",
+      "meaning": "Which crops are grown in an area, and how much of each.",
+      "urdu": "فصلوں کا انداز / ترتیب",
+      "storyId": "water-per-capita-rice-expansion",
+      "inNews": "Rice, sugarcane and maize expanded while cotton shrank, changing the country's cropping pattern.",
+      "useIn": "Pakistan Affairs answer on agriculture and food security: analysis of trends.",
+      "example": "Pakistan needs a cropping pattern that matches the water each region actually has.",
+      "collocations": [
+        "shift in cropping pattern",
+        "change the cropping pattern",
+        "rational cropping pattern"
+      ]
+    },
+    {
+      "word": "hazardous",
+      "pos": "adjective",
+      "meaning": "Dangerous, especially to health or safety.",
+      "urdu": "خطرناک / مضر",
+      "storyId": "peshawar-air-quality-hazardous",
+      "inNews": "One Peshawar site recorded an AQI of 558, in the hazardous category.",
+      "useIn": "Essay on environment or public health: describing the scale of smog.",
+      "example": "When air quality reaches hazardous levels, even healthy adults suffer, so schools and offices need clear alert systems.",
+      "collocations": [
+        "hazardous levels",
+        "hazardous waste",
+        "hazardous to health"
+      ]
+    },
+    {
+      "word": "vulnerable",
+      "pos": "adjective",
+      "meaning": "Easily harmed; at greater risk than others.",
+      "urdu": "کمزور / غیر محفوظ",
+      "storyId": "peshawar-air-quality-hazardous",
+      "inNews": "Children, the elderly and heart patients are most vulnerable to Peshawar's polluted air.",
+      "useIn": "Essay on health, climate change or social policy: paragraph on who suffers most.",
+      "example": "Air pollution hurts everyone, but its heaviest burden falls on the most vulnerable groups.",
+      "collocations": [
+        "vulnerable groups",
+        "highly vulnerable",
+        "vulnerable to"
+      ]
+    },
+    {
+      "word": "custodian",
+      "pos": "noun",
+      "meaning": "A person or group responsible for protecting something.",
+      "urdu": "نگہبان / محافظ",
+      "storyId": "markhor-community-trophy-hunting",
+      "inNews": "The trophy hunting programme aims to make local communities active custodians of wildlife.",
+      "useIn": "Essay on environment and development: body paragraph on community participation.",
+      "example": "When local people share in the income, they become custodians of wildlife rather than poachers.",
+      "collocations": [
+        "custodian of wildlife",
+        "act as custodian",
+        "custodian of heritage"
+      ]
+    },
+    {
+      "word": "poaching",
+      "pos": "noun",
+      "meaning": "Illegal hunting or catching of animals.",
+      "urdu": "غیر قانونی شکار",
+      "storyId": "markhor-community-trophy-hunting",
+      "inNews": "Sharing hunting fees with communities gives them a reason to resist poaching of the markhor.",
+      "useIn": "Essay on biodiversity or environment: problems and solutions.",
+      "example": "Community-based conservation has reduced poaching because villagers now protect the animals that support them.",
+      "collocations": [
+        "curb poaching",
+        "illegal poaching",
+        "anti-poaching measures"
+      ]
+    }
+  ]
+}
