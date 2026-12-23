@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-23",
+  "brief": [
+    {
+      "id": "reko-diq-force-majeure",
+      "headline": "Barrick invokes force majeure at Reko Diq after the December 4 attack",
+      "source": "Dawn (Reuters)",
+      "url": "https://www.dawn.com/news/2052970",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Economy: security and foreign investment",
+      "summary": "Canada's Barrick Mining has invoked force majeure at the Reko Diq copper and gold project in Balochistan, following the terrorist attack of December 4. Force majeure is a contract clause that protects a party from liability when events outside its control stop it from meeting its obligations. In a statement dated December 18, the company said it had sent the notice to its joint venture partners. All work remains suspended and the remaining staff have been evacuated, but Barrick says it is still talking to its partners and the authorities. Barrick owns half of the project and runs it; Pakistani state-owned entities and the Balochistan government own the other half. Production has not yet begun.",
+      "whyItMatters": "This is a clear example of how terrorism damages an economy long after the attack itself. Use it in answers on Balochistan, foreign investment or the cost of terrorism. Be exact: force majeure suspends obligations under a contract. The report does not say that Barrick has left the project.",
+      "urduNote": "بیرک کمپنی نے 4 دسمبر کے حملے کے بعد ریکوڈک منصوبے پر فورس میجور کا نوٹس دے دیا ہے، یعنی قابو سے باہر حالات کی وجہ سے معاہدے کی ذمہ داریاں فی الحال پوری نہیں ہو سکتیں۔ کام معطل ہے، مگر کمپنی نے منصوبہ چھوڑنے کا اعلان نہیں کیا۔",
+      "modelPoints": [
+        {
+          "point": "Barrick Mining invoked force majeure at Reko Diq after the terrorist attack on the site on December 4, 2026.",
+          "why": "The core fact, with the cause and the date.",
+          "alts": [
+            "The Canadian company declared force majeure at Reko Diq because of the December 4 attack.",
+            "After militants attacked the mine site, Barrick sent a force majeure notice to its partners."
+          ],
+          "keyTerms": [
+            "force majeure"
+          ]
+        },
+        {
+          "point": "Force majeure frees a party from liability when events beyond its control prevent it from meeting its contractual obligations.",
+          "why": "Defining the legal term correctly shows the examiner that you understand it.",
+          "alts": [
+            "It is a contract clause that protects a company when something outside its control stops it from doing its duties.",
+            "Under force majeure a firm is not held liable for failing to meet a contract because of uncontrollable events."
+          ],
+          "keyTerms": [
+            "control"
+          ]
+        },
+        {
+          "point": "Barrick owns half of Reko Diq and operates it, while Pakistani state-owned entities and the Balochistan government own the other half.",
+          "why": "The ownership structure matters in any debate on provincial rights over resources.",
+          "alts": [
+            "The project is split equally between Barrick and the Pakistani side, which includes the Balochistan government.",
+            "Half of Reko Diq belongs to Barrick and half to Pakistani state companies and Balochistan."
+          ],
+          "keyTerms": [
+            "half"
+          ]
+        },
+        {
+          "point": "All operations at Reko Diq remain suspended and Barrick has evacuated its remaining personnel from the site.",
+          "why": "Shows the immediate economic effect of insecurity.",
+          "alts": [
+            "Work at the mine has stopped and all staff have been moved out.",
+            "Barrick has suspended operations and removed its remaining workers from Reko Diq."
+          ],
+          "keyTerms": [
+            "suspended"
+          ]
+        },
+        {
+          "point": "Reko Diq is one of the world's largest undeveloped copper and gold deposits, and Pakistan hopes it will become a major source of export earnings.",
+          "why": "Explains what the country stands to lose if the delay is long.",
+          "alts": [
+            "Pakistan expects large export income from Reko Diq, a huge copper and gold deposit that has not been developed yet.",
+            "The mine could earn Pakistan foreign exchange because it holds one of the biggest untapped copper and gold reserves."
+          ],
+          "keyTerms": [
+            "copper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skilled-exodus-senate",
+      "headline": "Senate calls for a national policy to stop the loss of skilled Pakistanis",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2646773/exodus-of-skilled-pakistanis-alarms-senate",
+      "syllabus": "Essay theme",
+      "topic": "Society: brain drain and human capital",
+      "summary": "The Senate has adopted a resolution asking the government to frame a National Talent Retention and Engagement Policy. Moved by PTI Senator Mohsin Aziz, it says nearly 1.87 million Pakistanis went abroad for work in the past three years, which is weakening hospitals, universities and public offices. He said about 5,000 doctors and 11,000 engineers left in 2024 and 2025 alone. Citing the Pakistan Institute of Development Economics (PIDE), he put the net yearly cost of skilled emigration at $4.2 billion. The resolution calls for better pay and career paths for public-sector professionals and more support for research. Yet remittances have reached a record $41.5 billion, about 9 to 10 per cent of GDP.",
+      "whyItMatters": "Brain drain is a regular essay theme, and this story gives you both sides of it: what Pakistan loses in skills and what it earns in remittances. A balanced answer says that people cannot be forced to stay, so the state must give them good reasons to stay or to return.",
+      "urduNote": "سینیٹ نے ہنرمند پاکستانیوں کے بیرونِ ملک جانے پر تشویش ظاہر کرتے ہوئے انہیں ملک میں روکنے کی قومی پالیسی بنانے کی قرارداد منظور کی۔ تین سال میں تقریباً 18 لاکھ 70 ہزار افراد روزگار کے لیے باہر گئے۔",
+      "modelPoints": [
+        {
+          "point": "Nearly 1.87 million Pakistanis left the country for overseas work in the past three years, according to the Senate resolution.",
+          "why": "The headline figure for any paragraph on migration.",
+          "alts": [
+            "About 1.87 million people went abroad for jobs in three years.",
+            "The Senate was told that almost 1.87 million workers had emigrated over the last three years."
+          ],
+          "keyTerms": [
+            "1.87 million"
+          ]
+        },
+        {
+          "point": "Senator Mohsin Aziz said about 5,000 doctors, 11,000 engineers and 13,000 accountants left Pakistan between 2024 and 2025.",
+          "why": "Shows that the loss includes highly trained professionals, not only labourers.",
+          "alts": [
+            "In two years Pakistan lost around 5,000 doctors and 11,000 engineers.",
+            "Thousands of professionals emigrated in 2024 and 2025, including 5,000 doctors and 13,000 accountants."
+          ],
+          "keyTerms": [
+            "5,000 doctors"
+          ]
+        },
+        {
+          "point": "Citing PIDE research, he put the net annual cost of highly skilled emigration at $4.2 billion.",
+          "why": "Turns a social problem into an economic argument.",
+          "alts": [
+            "Brain drain costs Pakistan a net $4.2 billion every year, according to PIDE figures quoted in the Senate.",
+            "The country loses about $4.2 billion a year because skilled people leave."
+          ],
+          "keyTerms": [
+            "4.2 billion"
+          ]
+        },
+        {
+          "point": "The Senate called for a National Talent Retention and Engagement Policy, with better pay, career progression and research facilities for public-sector professionals.",
+          "why": "Gives you ready recommendations for the end of an essay.",
+          "alts": [
+            "Senators want a national policy to retain talent through better salaries and career growth.",
+            "The resolution asks the government to keep skilled people by improving pay, promotion and research support."
+          ],
+          "keyTerms": [
+            "policy"
+          ]
+        },
+        {
+          "point": "Remittances reached a record $41.5 billion, equal to about 9 to 10 per cent of GDP, with over 54 per cent coming from the Middle East.",
+          "why": "The counter-argument: migration also supports the economy, but it depends heavily on one region.",
+          "alts": [
+            "Overseas Pakistanis sent home $41.5 billion, and more than half of it came from the Middle East.",
+            "Migration has a benefit too: remittances of $41.5 billion make up almost a tenth of GDP."
+          ],
+          "keyTerms": [
+            "41.5 billion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurasian-union-trade-talks",
+      "headline": "Eurasian Economic Union agrees to open free trade talks with Pakistan",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2646901/eurasian-economic-union-pakistan-to-start-talks-on-finalising-free-trade-deal",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy: Pakistan, Russia and Eurasia",
+      "summary": "The Eurasian Economic Union (EAEU) has agreed to begin negotiations with Pakistan on a free trade agreement. The decision came at a meeting of its Supreme Council in St Petersburg on December 22. The bloc has five members: Russia, Armenia, Belarus, Kazakhstan and Kyrgyzstan. A joint study estimates that a deal could add $1 billion to $2 billion to trade, depending on its final terms. The products listed as having the most potential are exports from the bloc to Pakistan, including wheat, cooking oils, petroleum products and vehicles. No Pakistani exports are named. Earlier this month Prime Minister Shehbaz Sharif visited Russia, where the two sides set a goal of $5 billion in bilateral trade by 2030.",
+      "whyItMatters": "The talks support the argument that Pakistan is widening its economic partnerships beyond its traditional ones. But a strong answer goes further: a free trade agreement helps only if Pakistan has goods to sell. If the gains are mostly imports, the trade deficit may grow.",
+      "urduNote": "یوریشین اکنامک یونین نے پاکستان کے ساتھ آزاد تجارتی معاہدے پر مذاکرات شروع کرنے کی منظوری دے دی ہے۔ اندازہ ہے کہ اس سے تجارت میں 1 سے 2 ارب ڈالر کا اضافہ ہو سکتا ہے، مگر فائدہ تبھی ہوگا جب پاکستان بھی اپنی برآمدات بڑھائے۔",
+      "modelPoints": [
+        {
+          "point": "The Eurasian Economic Union agreed on December 22, 2026, in St Petersburg to begin free trade negotiations with Pakistan.",
+          "why": "The core fact: who, when and where.",
+          "alts": [
+            "The EAEU has decided to start talks with Pakistan on a free trade agreement.",
+            "At a St Petersburg meeting, the Eurasian bloc approved free trade talks with Pakistan."
+          ],
+          "keyTerms": [
+            "free trade"
+          ]
+        },
+        {
+          "point": "The EAEU has five members: Russia, Armenia, Belarus, Kazakhstan and Kyrgyzstan.",
+          "why": "Naming the members correctly is an easy way to show accuracy.",
+          "alts": [
+            "Russia, Kazakhstan, Belarus, Armenia and Kyrgyzstan make up the Eurasian Economic Union.",
+            "The bloc consists of Russia and four other states, including Kazakhstan and Belarus."
+          ],
+          "keyTerms": [
+            "Kazakhstan"
+          ]
+        },
+        {
+          "point": "A joint study estimates that the agreement could raise trade by $1 billion to $2 billion, depending on its final terms.",
+          "why": "Gives the size of the opportunity without exaggerating it.",
+          "alts": [
+            "Trade may grow by one to two billion dollars, that is $1 billion to $2 billion, if a good deal is signed.",
+            "The study says a free trade deal could add up to $2 billion in trade."
+          ],
+          "keyTerms": [
+            "2 billion"
+          ]
+        },
+        {
+          "point": "The goods listed with the greatest potential are the bloc's exports to Pakistan, such as wheat, cooking oils, petroleum products and vehicles.",
+          "why": "Lets you raise the key critical question: who gains more?",
+          "alts": [
+            "The study's product list covers what the EAEU can sell to Pakistan, for example wheat and petroleum products.",
+            "Most of the named goods, like wheat and vehicles, would be imports for Pakistan, not exports."
+          ],
+          "keyTerms": [
+            "wheat"
+          ]
+        },
+        {
+          "point": "Pakistan and Russia have set a goal of $5 billion in bilateral trade by 2030, agreed during Prime Minister Shehbaz Sharif's visit to Russia this month.",
+          "why": "Links the trade talks to a wider improvement in relations with Russia.",
+          "alts": [
+            "Islamabad and Moscow want to take their trade to $5 billion by 2030.",
+            "During the PM's December trip to Russia, both sides agreed on a $5 billion trade target for 2030."
+          ],
+          "keyTerms": [
+            "5 billion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-nino-peak-january",
+      "headline": "UN says the strongest El Niño on record will peak around January",
+      "source": "Dawn (AFP)",
+      "url": "https://www.dawn.com/news/2053032/el-nino-to-peak-in-january-then-stay-strong-un",
+      "syllabus": "Essay theme",
+      "topic": "Climate: El Niño and extreme weather",
+      "summary": "The UN's World Meteorological Organization (WMO) says the present El Niño is the strongest since records began in 1950. It expects a peak around January 2027 and very strong conditions for three months. El Niño is a natural warming of the surface of the central and eastern equatorial Pacific Ocean, which changes winds and rainfall across the world. It usually returns every two to seven years and lasts about nine to 12 months. The WMO warns that effects on food, water and supply chains are likely to continue into 2027. Its chief, Celeste Saulo, expects 2027 to be even warmer than 2026. In Paraguay, floods have affected about 160,000 people.",
+      "whyItMatters": "Many students write that El Niño is caused by climate change. It is a natural cycle, but it adds to the warming that human activity has already caused. The article does not mention Pakistan, so do not claim a specific effect here. Use it to argue for early planning on food and water.",
+      "urduNote": "عالمی موسمیاتی تنظیم کے مطابق موجودہ ایل نینو 1950 سے اب تک کا سب سے طاقتور ہے اور جنوری 2027 کے آس پاس عروج پر ہوگا۔ یہ ایک قدرتی عمل ہے، مگر انسانوں کی پیدا کردہ موسمیاتی تبدیلی کے اثرات کو مزید بڑھا دیتا ہے۔",
+      "modelPoints": [
+        {
+          "point": "The World Meteorological Organization says the current El Niño is the strongest since records began in 1950.",
+          "why": "The main claim, with its source and starting year.",
+          "alts": [
+            "According to the WMO, this is the most powerful El Niño since 1950.",
+            "No El Niño has been stronger since record keeping started in 1950."
+          ],
+          "keyTerms": [
+            "1950"
+          ]
+        },
+        {
+          "point": "The event is expected to peak around January 2027 and remain very strong over the next three months before weakening.",
+          "why": "Gives the timeline, which matters for planning.",
+          "alts": [
+            "El Niño will reach its highest point in about January 2027 and then slowly weaken.",
+            "The WMO forecasts a peak around January and strong conditions for three months."
+          ],
+          "keyTerms": [
+            "January"
+          ]
+        },
+        {
+          "point": "El Niño is a natural warming of the central and eastern equatorial Pacific that usually returns every two to seven years and lasts nine to 12 months.",
+          "why": "A correct scientific definition strengthens a climate essay.",
+          "alts": [
+            "It is a natural cycle in which the surface of the Pacific Ocean becomes warmer every two to seven years.",
+            "El Niño means unusual warming of Pacific waters, and it generally lasts nine to twelve months."
+          ],
+          "keyTerms": [
+            "Pacific"
+          ]
+        },
+        {
+          "point": "El Niño adds to the effects of man-made climate change, and the WMO chief expects 2027 to be even warmer than 2026.",
+          "why": "Separates the natural cause from the human one, which examiners look for.",
+          "alts": [
+            "Natural warming from El Niño comes on top of human-caused climate change, so 2027 may be hotter than 2026.",
+            "Celeste Saulo of the WMO said 2027 is likely to be warmer than 2026."
+          ],
+          "keyTerms": [
+            "2027"
+          ]
+        },
+        {
+          "point": "The WMO warns that effects on food security, water security and global supply chains are likely to continue into 2027.",
+          "why": "Connects climate with the economy and human security.",
+          "alts": [
+            "Food and water supplies and world trade chains may suffer in 2027 because of El Niño.",
+            "The effects of El Niño on food, water and supply chains will probably last into next year."
+          ],
+          "keyTerms": [
+            "food"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "The suitcase and the state",
+    "passage": "A country can lose its wealth without a single coin crossing the border. It happens quietly, at the airport, when a young doctor or engineer leaves with a degree, a suitcase and no plan to return. The state helped to pay for that education; another state will enjoy its results.\n\nIt is easy to call such people ungrateful, but the charge is unfair. Few leave home gladly. They go because promotion depends on contacts, because laboratories have no equipment, because salaries lag behind prices, and because honest work often goes unnoticed. A person who sees no future at home will look for one elsewhere, and no speech about patriotism will change that.\n\nSome argue that the loss is really a gain, since those who leave send money back. The money is certainly useful. It feeds families and helps the nation to pay for its imports. Yet it cannot treat a patient in a village hospital or teach a class that has no teacher. Money sent home supports a society; it does not replace the skills that build one.\n\nClosing the door is no answer, for talent held by force soon loses its spirit. The wiser course is to make staying worthwhile through fair appointments, decent pay and freedom to do serious work. Those who have already settled abroad should also be invited to teach, invest and advise, even if they never move back. A nation keeps its best minds not by guarding its exits, but by giving them reasons to remain.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 250 words).",
+    "wordLimit": 84,
+    "keyIdeas": [
+      "When educated people emigrate, the country loses the skills it paid to develop",
+      "They leave because of unfair promotion, poor facilities, low pay and lack of recognition, not ingratitude",
+      "Remittances help families and the economy but cannot replace lost skills",
+      "Force will not work; fair appointments, decent pay and freedom to work will make people stay",
+      "Those already abroad should be encouraged to contribute from where they are"
+    ],
+    "modelTitle": "Retaining a Nation's Talent",
+    "modelPrecis": "When educated citizens emigrate, a country loses skills it paid to develop. They leave not from ingratitude but because favouritism, poor facilities, low pay and neglect offer them no future. Although their remittances support families and the economy, money cannot replace doctors and teachers. Compulsion is useless; talent stays only where appointments are fair, salaries decent and serious work possible. Expatriates, meanwhile, should be encouraged to contribute from abroad through teaching, investment and advice."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Having suspended all work, the staff were evacuated by the company.",
+        "Having suspended all work, the company evacuated its staff.",
+        "Having suspended all work, the evacuation of the staff began."
+      ],
+      "answerIndex": 1,
+      "explanation": "The person or thing that does the action in 'Having suspended' must be the subject of the main clause. The company suspended the work, so 'the company' must come straight after the comma. In the other two sentences it sounds as if the staff, or the evacuation, suspended the work. This mistake is called a dangling participle.",
+      "urdu": "Having suspended والا کام جس نے کیا، کوما کے فوراً بعد وہی فاعل آنا چاہیے۔ کام کمپنی نے معطل کیا، اس لیے the company آئے گا۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "Pakistan is one of the most ______ countries in the world.",
+      "options": [
+        "populace",
+        "populous",
+        "popularity"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Populous' is an adjective meaning 'having a large population'. 'Populace' is a noun meaning 'the ordinary people of a country'. 'Popularity' is a noun meaning 'being liked by many people'. After 'the most' and before 'countries' we need the adjective.",
+      "urdu": "Populous = زیادہ آبادی والا (صفت)، جبکہ populace = عوام (اسم)۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "\"The doctors who left this year are only the tip of the iceberg.\" What does 'the tip of the iceberg' mean?",
+      "options": [
+        "The coldest part of a place",
+        "The best people in a profession",
+        "A small visible part of a much larger problem"
+      ],
+      "answerIndex": 2,
+      "explanation": "Most of an iceberg lies hidden under the water. So 'the tip of the iceberg' means the small part of a problem that we can see, while the greater part remains hidden.",
+      "urdu": "The tip of the iceberg = کسی بڑے مسئلے کا صرف چھوٹا سا نظر آنے والا حصہ۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Thousands of engineers go abroad every year in search ______ better opportunities.",
+      "options": [
+        "of",
+        "for",
+        "after"
+      ],
+      "answerIndex": 0,
+      "explanation": "The fixed phrase is 'in search of'. We use 'for' with the verb: 'they search for better opportunities'. Do not mix the two patterns.",
+      "urdu": "In search کے بعد of آتا ہے، لیکن فعل search کے بعد for: search for a job۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "______ unemployed often look for work in other countries.",
+      "options": [
+        "An",
+        "The",
+        "No article"
+      ],
+      "answerIndex": 1,
+      "explanation": "'The' with an adjective can mean a whole group of people: 'the unemployed', 'the poor', 'the rich'. The group takes a plural verb, so we write 'the unemployed look', not 'looks'.",
+      "urdu": "The کے ساتھ صفت پورے گروہ کے لیے آتی ہے: the unemployed یعنی بے روزگار لوگ۔ اس کے ساتھ فعل جمع آتا ہے۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "force majeure",
+      "pos": "noun phrase",
+      "meaning": "An event beyond anyone's control that prevents a party from meeting a contract.",
+      "urdu": "ناگہانی یا قابو سے باہر حالات",
+      "storyId": "reko-diq-force-majeure",
+      "inNews": "Barrick sent a force majeure notice after the attack on Reko Diq.",
+      "useIn": "Pakistan Affairs answer on foreign investment in Balochistan: explaining the effect of insecurity.",
+      "example": "The company declared force majeure because the attack had made normal work impossible.",
+      "collocations": [
+        "declare force majeure",
+        "invoke force majeure",
+        "a force majeure clause"
+      ],
+      "confuse": "It does not mean that a contract is cancelled. It excuses a party while the event lasts."
+    },
+    {
+      "word": "liability",
+      "pos": "noun",
+      "meaning": "Legal responsibility for something, such as a debt, loss or damage.",
+      "urdu": "قانونی ذمہ داری",
+      "storyId": "reko-diq-force-majeure",
+      "inNews": "A force majeure clause protects a party from liability when events are outside its control.",
+      "useIn": "Essay on governance or corporate responsibility: paragraph on law.",
+      "example": "Factory owners should not escape liability when workers die in unsafe buildings.",
+      "collocations": [
+        "accept liability",
+        "legal liability",
+        "liability for damages"
+      ],
+      "confuse": "'Liability to' is for a person or authority; 'liability for' is for the loss or damage."
+    },
+    {
+      "word": "suspension",
+      "pos": "noun",
+      "meaning": "Stopping something for a time, not ending it for ever.",
+      "urdu": "عارضی معطلی",
+      "storyId": "reko-diq-force-majeure",
+      "inNews": "The attack led to the suspension of all operations at Reko Diq.",
+      "useIn": "Current Affairs answer on treaties, trade or aid: describing a temporary halt.",
+      "example": "The suspension of work at a major mine sends a worrying signal to other investors.",
+      "collocations": [
+        "suspension of operations",
+        "temporary suspension",
+        "lift a suspension"
+      ],
+      "confuse": "'Suspension' is temporary; 'termination' is a final end."
+    },
+    {
+      "word": "exodus",
+      "pos": "noun",
+      "meaning": "The departure of a large number of people from a place.",
+      "urdu": "بڑے پیمانے پر انخلا / نقل مکانی",
+      "storyId": "skilled-exodus-senate",
+      "inNews": "Senators voiced alarm over the exodus of skilled Pakistanis.",
+      "useIn": "Essay on brain drain: introduction.",
+      "example": "The exodus of doctors has left many rural hospitals without specialists.",
+      "collocations": [
+        "mass exodus",
+        "exodus of talent",
+        "trigger an exodus"
+      ],
+      "confuse": "Use it only for large numbers. One family leaving is not an exodus."
+    },
+    {
+      "word": "retention",
+      "pos": "noun",
+      "meaning": "Keeping people or things instead of losing them.",
+      "urdu": "برقرار رکھنا",
+      "storyId": "skilled-exodus-senate",
+      "inNews": "The Senate asked for a national policy on talent retention.",
+      "useIn": "Essay on education or brain drain: recommendations.",
+      "example": "Teacher retention improves when salaries are paid on time and promotion is fair.",
+      "collocations": [
+        "talent retention",
+        "staff retention",
+        "retention rate"
+      ]
+    },
+    {
+      "word": "incentive",
+      "pos": "noun",
+      "meaning": "Something that encourages a person to act in a certain way.",
+      "urdu": "ترغیب",
+      "storyId": "skilled-exodus-senate",
+      "inNews": "The resolution recommends fiscal incentives to support research and innovation.",
+      "useIn": "Essay on the economy or education: policy recommendations.",
+      "example": "Tax incentives can persuade firms to spend more on research.",
+      "collocations": [
+        "fiscal incentives",
+        "offer an incentive",
+        "an incentive to invest"
+      ],
+      "confuse": "We say 'an incentive to do' something, not 'an incentive of doing'."
+    },
+    {
+      "word": "bloc",
+      "pos": "noun",
+      "meaning": "A group of countries that work together for shared interests.",
+      "urdu": "ممالک کا اتحاد / بلاک",
+      "storyId": "eurasian-union-trade-talks",
+      "inNews": "The five-member Eurasian bloc agreed to open trade talks with Pakistan.",
+      "useIn": "Current Affairs answer on regional organisations.",
+      "example": "South Asia remains a weak trading bloc because political disputes keep its markets apart.",
+      "collocations": [
+        "trading bloc",
+        "regional bloc",
+        "economic bloc"
+      ],
+      "confuse": "'Bloc' is a group of countries; 'block' is a solid piece or a verb meaning 'to stop'."
+    },
+    {
+      "word": "market access",
+      "pos": "noun phrase",
+      "meaning": "The ability to sell goods in another country without heavy barriers.",
+      "urdu": "منڈی تک رسائی",
+      "storyId": "eurasian-union-trade-talks",
+      "inNews": "The economic situation of each Eurasian member will shape the terms of market access.",
+      "useIn": "Essay on the economy or an answer on trade agreements: body paragraph.",
+      "example": "Better market access is of little use to a country that has few competitive products to sell.",
+      "collocations": [
+        "gain market access",
+        "improve market access",
+        "terms of market access"
+      ]
+    },
+    {
+      "word": "compound",
+      "pos": "verb",
+      "meaning": "To make a problem worse by adding to it.",
+      "urdu": "مسئلے کو مزید بڑھانا",
+      "storyId": "el-nino-peak-january",
+      "inNews": "El Niño is compounding the effects of man-made climate change.",
+      "useIn": "Essay on climate change or poverty: linking two causes.",
+      "example": "Poor planning compounds the damage caused by floods.",
+      "collocations": [
+        "compound the problem",
+        "compound the effects",
+        "compounded by poverty"
+      ],
+      "confuse": "As a verb it already means 'make worse', so do not write 'compound worse'."
+    },
+    {
+      "word": "intensify",
+      "pos": "verb",
+      "meaning": "To become stronger or to make something stronger.",
+      "urdu": "شدت اختیار کرنا / شدت بڑھانا",
+      "storyId": "el-nino-peak-january",
+      "inNews": "Heavy rains intensified by El Niño have flooded parts of Paraguay.",
+      "useIn": "Essay on climate or security: describing a growing threat.",
+      "example": "Competition for water will intensify as the population grows.",
+      "collocations": [
+        "intensify efforts",
+        "intensify the crisis",
+        "intensified by climate change"
+      ]
+    }
+  ]
+}
