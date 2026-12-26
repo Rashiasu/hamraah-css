@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-26",
+  "brief": [
+    {
+      "id": "ai-chip-bill",
+      "headline": "Trump says he will sign a bill tightening China's access to AI chips; Beijing warns of countermeasures",
+      "source": "Dawn (Reuters)",
+      "url": "https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy and technology: US-China rivalry",
+      "summary": "On December 24, President Trump said he would sign a bill that makes it harder for China to obtain advanced American AI chips. Both chambers of Congress had passed it unanimously. Companies would have to track their chips to prevent smuggling, and US allies would have to tighten sales of chipmaking equipment to China. This could strain ties with Japan and the Netherlands, home to major suppliers. China's embassy accused the US of turning trade into a weapon and promised countermeasures. Reuters reported that Beijing was considering new limits on rare earth exports, possibly a complete ban. Meanwhile, the two countries extended their trade truce by six months, but it does not cover export controls.",
+      "whyItMatters": "US-China rivalry is no longer only about armies and tariffs. It is also about who controls chips and the minerals that modern industry needs. Use this example in answers on the changing world order. When this report was published Trump had promised to sign the bill but had not yet done so, so check the latest position before you write 'the law'.",
+      "urduNote": "صدر ٹرمپ نے کہا ہے کہ وہ اس بل پر دستخط کریں گے جس سے چین کے لیے جدید امریکی اے آئی چپس حاصل کرنا مزید مشکل ہو جائے گا۔ چین نے جوابی اقدامات کی دھمکی دی ہے اور نایاب معدنیات (rare earths) کی برآمد محدود کرنے پر غور کر رہا ہے۔",
+      "modelPoints": [
+        {
+          "point": "On December 24, 2026, Trump said he would sign a bill tightening China's access to advanced American AI chips.",
+          "why": "The core fact, correctly worded: he promised to sign.",
+          "alts": [
+            "The US president has announced that he will approve a bill limiting the sale of AI chips to China.",
+            "Washington is about to make it harder for China to buy advanced AI chips."
+          ],
+          "keyTerms": [
+            "chips"
+          ]
+        },
+        {
+          "point": "The bill passed unanimously in both chambers of the US Congress.",
+          "why": "Shows that toughness on China unites both American parties.",
+          "alts": [
+            "Both houses of Congress approved the bill unanimously.",
+            "No member voted against the bill, so Democrats and Republicans agree on China: it passed unanimously."
+          ],
+          "keyTerms": [
+            "unanimously"
+          ]
+        },
+        {
+          "point": "Companies would have to track their chips to prevent smuggling into China.",
+          "why": "A specific detail that shows how the controls would work.",
+          "alts": [
+            "The bill makes firms follow where their chips go so that they are not smuggled.",
+            "Chip tracking is required to stop smuggling."
+          ],
+          "keyTerms": [
+            "smuggl"
+          ]
+        },
+        {
+          "point": "China is reported to be considering new restrictions on rare earth exports, possibly an outright ban.",
+          "why": "Shows that China also has a strong card to play.",
+          "alts": [
+            "Beijing may answer by limiting or banning the export of rare earths.",
+            "China could use its rare earth minerals to hit back at the US."
+          ],
+          "keyTerms": [
+            "rare earth"
+          ]
+        },
+        {
+          "point": "The bill could strain US ties with Japan and the Netherlands, which are home to major suppliers of chipmaking equipment.",
+          "why": "Shows that great-power rivalry also puts pressure on allies.",
+          "alts": [
+            "American allies such as Japan and the Netherlands may be unhappy, because their companies sell chipmaking machines.",
+            "The bill also affects allies: Japan and the Netherlands could lose equipment sales to China."
+          ],
+          "keyTerms": [
+            "Netherlands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical-device-tax",
+      "headline": "Insulin is taxed at 1 per cent but its syringe at 18: former health minister calls for a fairer tax on medical devices",
+      "source": "Dawn (opinion)",
+      "url": "https://www.dawn.com/news/2053644",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Health: affordability, taxation and policy coordination",
+      "summary": "In an opinion article, former health minister Zafar Mirza points out that Pakistan taxes registered medicines at 1 per cent but most medical devices at 18 per cent. So insulin gets the lower rate while the syringe used to inject it generally does not. In 2021-22, households paid 46.7 per cent of all health spending from their own pockets. Pakistan also depends heavily on imports, yet it has no comprehensive national policy on medical devices. Mirza wants devices registered with the drug regulator, DRAP, to be taxed at 1 per cent. An industry association estimates that this would cost the government about Rs4-6 billion a year. He also wants a national policy covering quality, local manufacturing and affordability.",
+      "whyItMatters": "This is a small, clear example of a large problem: government departments working against each other. The health ministry wants cheaper care while the tax system makes it costlier. Use it in essays on health, governance or taxation. It is an opinion piece, and the Rs4-6 billion figure comes from the industry, which would benefit from the change. Say so.",
+      "urduNote": "پاکستان میں رجسٹرڈ ادویات پر 1 فیصد جبکہ زیادہ تر طبی آلات پر 18 فیصد ٹیکس ہے۔ یعنی انسولین پر کم ٹیکس ہے مگر اسے لگانے والی سرنج پر زیادہ۔ سابق وزیر صحت ظفر مرزا کی تجویز ہے کہ رجسٹرڈ طبی آلات پر بھی 1 فیصد ٹیکس ہو۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan taxes registered medicines at 1 per cent but most medical devices at 18 per cent.",
+          "why": "The central contradiction, in two figures.",
+          "alts": [
+            "Most medical devices carry an 18 per cent tax, while medicines carry only 1 per cent.",
+            "The tax on devices such as syringes is 18 per cent, far higher than on medicines."
+          ],
+          "keyTerms": [
+            "18 per cent"
+          ]
+        },
+        {
+          "point": "Insulin is taxed at 1 per cent, but the syringe needed to inject it is generally taxed at 18 per cent.",
+          "why": "A simple example that any examiner will remember.",
+          "alts": [
+            "A diabetic pays little tax on insulin but much more on the syringe.",
+            "Insulin gets the low tax rate, but its syringe does not."
+          ],
+          "keyTerms": [
+            "syringe"
+          ]
+        },
+        {
+          "point": "In 2021-22, households paid 46.7 per cent of Pakistan's total health spending out of their own pockets.",
+          "why": "Shows why even a small tax hurts ordinary families.",
+          "alts": [
+            "Families themselves pay 46.7 per cent of health costs in Pakistan.",
+            "Nearly half of all health spending, 46.7 per cent, comes directly from patients' pockets."
+          ],
+          "keyTerms": [
+            "46.7 per cent"
+          ]
+        },
+        {
+          "point": "Pakistan relies heavily on imported medical devices and has no comprehensive national policy for them.",
+          "why": "Names the policy gap behind the problem.",
+          "alts": [
+            "Most devices come from abroad, and there is no national policy on medical devices.",
+            "The country lacks a complete medical devices policy although it depends on imports."
+          ],
+          "keyTerms": [
+            "policy"
+          ]
+        },
+        {
+          "point": "The writer proposes a 1 per cent tax on DRAP-registered devices, which an industry association says would cost about Rs4-6 billion a year.",
+          "why": "Gives a solution together with its cost and the source of the estimate.",
+          "alts": [
+            "He wants the tax on registered devices cut from 18 to 1 per cent.",
+            "Lowering the tax on medical devices would cost the government only Rs4-6 billion a year, according to the industry."
+          ],
+          "keyTerms": [
+            "1 per cent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disco-privatisation",
+      "headline": "Pakistan plans to take bids for three power distribution companies by May 2027",
+      "source": "Dawn (Reuters)",
+      "url": "https://www.dawn.com/news/2053613",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Economy: energy reform and privatisation",
+      "summary": "Pakistan's Privatisation Commission says it aims to receive bids for three state-owned electricity distributors in 2027: Faisalabad by March, Gujranwala by April and Islamabad by May. Together they serve more than 14 million consumers. The sales are part of reforms under the $7 billion IMF programme, which aim to reduce electricity theft, improve bill collection and stop power sector debt from growing. A government committee has endorsed a proposed regulatory framework, but it still needs final approval. It includes a seven-year tariff period and rewards for companies that cut distribution losses. The power regulator would continue to set tariffs. Investors were given 90 more days to examine the companies.",
+      "whyItMatters": "Loss-making state companies appear in almost every answer on Pakistan's economy. This story gives you names, dates and a mechanism instead of the vague line 'privatise them'. Present both sides: private owners may cut theft and losses, but consumers need a strong regulator to protect them. These dates are targets, and the timeline depends on approvals.",
+      "urduNote": "حکومت فیصل آباد، گوجرانوالہ اور اسلام آباد کی بجلی تقسیم کار کمپنیوں کے لیے بالترتیب مارچ، اپریل اور مئی 2027 تک بولیاں لینا چاہتی ہے۔ مقصد بجلی چوری کم کرنا، بلوں کی وصولی بہتر کرنا اور قرض کو بڑھنے سے روکنا ہے۔ نرخ ریگولیٹر ہی طے کرے گا۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan aims to receive bids for the Faisalabad, Gujranwala and Islamabad power distributors by March, April and May 2027.",
+          "why": "The key fact with names and dates.",
+          "alts": [
+            "Three electricity companies, in Faisalabad, Gujranwala and Islamabad, are to be offered to private buyers by May 2027.",
+            "The government plans to privatise three power distribution companies, including Faisalabad's."
+          ],
+          "keyTerms": [
+            "Faisalabad"
+          ]
+        },
+        {
+          "point": "The three companies together serve more than 14 million consumers.",
+          "why": "Shows the scale of the reform.",
+          "alts": [
+            "Over 14 million electricity customers will be affected by the sale.",
+            "More than 14 million consumers get their electricity from these three companies."
+          ],
+          "keyTerms": [
+            "14 million"
+          ]
+        },
+        {
+          "point": "The sales are part of reforms under Pakistan's $7 billion IMF programme.",
+          "why": "Links a domestic reform to external commitments.",
+          "alts": [
+            "Privatising the distributors is one of the reforms in the $7 billion IMF programme.",
+            "Pakistan is doing this under its programme with the IMF."
+          ],
+          "keyTerms": [
+            "IMF"
+          ]
+        },
+        {
+          "point": "The reforms aim to curb electricity theft, improve bill collection and stop the growth of power sector debt.",
+          "why": "Explains the reason for the policy, not only the policy.",
+          "alts": [
+            "The goal is to reduce theft and recover more bills so that energy debt stops rising.",
+            "Electricity theft, unpaid bills and growing debt are the problems that the reform tries to solve."
+          ],
+          "keyTerms": [
+            "theft"
+          ]
+        },
+        {
+          "point": "Tariffs would still be set by the power regulator, and companies would be rewarded for cutting distribution losses.",
+          "why": "Answers the common fear that private owners will charge what they like.",
+          "alts": [
+            "Private owners would not fix the price of electricity; the regulator would.",
+            "The proposed framework gives incentives to reduce losses and keeps price control with the regulator."
+          ],
+          "keyTerms": [
+            "regulator"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ukraine-christmas-truce",
+      "headline": "Ukraine and Russia accuse each other of violations as a 48-hour Christmas truce begins",
+      "source": "Dawn (Reuters)",
+      "url": "https://www.dawn.com/news/2053605",
+      "syllabus": "Current Affairs",
+      "topic": "International relations: war, diplomacy and peacemaking",
+      "summary": "Ukraine and Russia began the first of three short holiday ceasefires on December 24. The US-brokered truces last 48 hours each and cover Christmas, New Year and Russian Orthodox Christmas on January 7. No major strikes were reported, but each side blamed the other for violations. Russia's Defence Ministry counted 346 by Ukraine, while Ukraine's General Staff recorded more than 100 by Russia. Just a day earlier, Russian attacks on several cities had killed at least 20 people. President Zelenskyy has proposed joining the pauses into one two-week ceasefire. The leaders of France, Britain and Germany supported the idea as a chance to move towards lasting peace. So far, US-backed peace efforts have achieved little beyond prisoner exchanges.",
+      "whyItMatters": "This story helps you explain the difference between a ceasefire, which stops the shooting for a time, and peace, which settles the dispute. It also shows how both sides use numbers to blame each other. Never add up or accept such figures as fact: write 'Moscow says' and 'Kyiv says'.",
+      "urduNote": "امریکی ثالثی میں یوکرین اور روس کے درمیان کرسمس، نئے سال اور آرتھوڈوکس کرسمس پر 48 گھنٹے کی تین جنگ بندیاں طے ہوئیں۔ پہلی جنگ بندی میں کوئی بڑا حملہ رپورٹ نہیں ہوا، مگر دونوں نے ایک دوسرے پر خلاف ورزی کا الزام لگایا۔ زیلنسکی اسے دو ہفتے تک بڑھانا چاہتے ہیں۔",
+      "modelPoints": [
+        {
+          "point": "Ukraine and Russia agreed to three US-brokered ceasefires of 48 hours each, covering Christmas, New Year and Russian Orthodox Christmas.",
+          "why": "The core fact, with the mediator and the time limit.",
+          "alts": [
+            "The United States arranged three short truces of 48 hours between Russia and Ukraine.",
+            "Both countries accepted 48-hour holiday ceasefires brokered by Washington."
+          ],
+          "keyTerms": [
+            "48"
+          ]
+        },
+        {
+          "point": "Each side accused the other: Moscow claimed 346 Ukrainian violations and Kyiv recorded more than 100 Russian ones.",
+          "why": "Gives both claims with their sources, which shows balance.",
+          "alts": [
+            "Russia says Ukraine broke the truce 346 times, while Ukraine blames Russia for over 100 violations.",
+            "Both sides blamed each other for violations of the truce."
+          ],
+          "keyTerms": [
+            "violations"
+          ]
+        },
+        {
+          "point": "Zelenskyy proposed extending the short pauses into a ceasefire covering the full two weeks.",
+          "why": "Shows how a short truce might become something larger.",
+          "alts": [
+            "Ukraine wants one two-week ceasefire instead of three short ones.",
+            "Kyiv has suggested a truce of two weeks."
+          ],
+          "keyTerms": [
+            "two weeks"
+          ]
+        },
+        {
+          "point": "The leaders of France, Britain and Germany backed the proposal as a chance to move towards lasting peace.",
+          "why": "Brings in the European role in the diplomacy.",
+          "alts": [
+            "European leaders, including those of France and Germany, supported a longer truce.",
+            "France, Britain and Germany see the longer ceasefire as an opportunity for permanent peace."
+          ],
+          "keyTerms": [
+            "France"
+          ]
+        },
+        {
+          "point": "US-backed peace efforts have so far produced few concrete results beyond prisoner exchanges.",
+          "why": "An honest judgement on the limits of mediation.",
+          "alts": [
+            "Apart from exchanges of prisoners, American mediation has achieved little.",
+            "Diplomacy has not ended the war; its main result is the exchange of prisoners."
+          ],
+          "keyTerms": [
+            "prisoner"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "When the guns fall silent",
+    "passage": "When the guns fall silent, even for a day, people breathe again. The wounded can be moved, families can bury their dead, and children can sleep through the night. No one who has lived under bombardment would call such a pause worthless. A ceasefire saves lives, and that alone is reason enough to seek one.\n\nYet silence should not be mistaken for peace. A ceasefire stops the fighting; it does not remove the reasons for it. The disputed land is still disputed, the prisoners are still in their cells, and the hatred of years does not disappear overnight. If nothing is done with the pause, each army uses it to rest its soldiers and refill its stores, and the war returns stronger than before.\n\nA pause is therefore best understood as an open door. Whether anyone walks through it depends on what leaders do in those quiet hours. They must agree on neutral observers, so that every stray shot does not become a new quarrel. They must begin with small promises that can be kept, because trust between enemies grows only from habit. Above all, they must be ready to tell their own people that peace will demand sacrifice, which is often harder than asking them to fight.\n\nHistory remembers the generals who won battles, but it owes more to the patient men and women who turned a brief silence into a lasting settlement. War may be ended by exhaustion. Peace has to be built.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 240 words).",
+    "wordLimit": 80,
+    "keyIdeas": [
+      "A ceasefire is valuable because it saves lives and relieves suffering",
+      "It is not peace, since the causes of the conflict remain",
+      "An unused pause lets armies recover and fight again",
+      "Leaders must use it to arrange neutral monitoring, keep small promises and prepare their people for sacrifice",
+      "Lasting peace has to be built patiently"
+    ],
+    "modelTitle": "From Ceasefire to Lasting Peace",
+    "modelPrecis": "A ceasefire is valuable because it saves lives and relieves suffering, but it is not peace, for the causes of the conflict remain. If wasted, it merely allows armies to recover and fight more fiercely. Leaders must therefore use the pause to appoint neutral observers, build trust through small, fulfilled promises and prepare their people for the sacrifices of compromise. Exhaustion may end a war, but only patient effort can create a lasting settlement."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Most of the equipments used in our hospitals are imported.",
+        "Most of the equipment used in our hospitals are imported.",
+        "Most of the equipment used in our hospitals is imported."
+      ],
+      "answerIndex": 2,
+      "explanation": "'Equipment' is uncountable: it has no plural form and takes a singular verb. To count, write 'pieces of equipment'. 'Information', 'furniture' and 'advice' work in the same way.",
+      "urdu": "Equipment کی جمع equipments نہیں ہوتی اور اس کے ساتھ is آتا ہے۔ گننا ہو تو pieces of equipment لکھیں۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The government must ______ a national policy on medical equipment.",
+      "options": [
+        "devise",
+        "device",
+        "division"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Devise' (with s) is a verb meaning to plan or invent. 'Device' (with c) is a noun meaning a tool or machine: 'a medical device'.",
+      "urdu": "Devise = تیار کرنا، منصوبہ بنانا (فعل)۔ Device = آلہ (اسم)۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "\"Advanced chips have become a bone of contention between Washington and Beijing.\" What does 'a bone of contention' mean?",
+      "options": [
+        "A sign of friendship",
+        "A subject that causes disagreement",
+        "A problem that has been solved"
+      ],
+      "answerIndex": 1,
+      "explanation": "A bone of contention is something that people or countries keep arguing about. It is useful in answers on disputes over water, borders or trade.",
+      "urdu": "Bone of contention = جھگڑے کی جڑ، یعنی وہ معاملہ جس پر اختلاف ہو۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Pakistan needs to invest ______ local factories that make medical equipment.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Invest' takes 'in': 'invest in education'. Compare 'spend', which takes 'on': 'spend money on education'.",
+      "urdu": "Invest کے ساتھ in آتا ہے، جبکہ spend کے ساتھ on: spend money on education۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "The bill was approved by ______ unanimous vote.",
+      "options": [
+        "a",
+        "an",
+        "No article"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Unanimous' begins with the letter u but with a 'yoo' sound, which is a consonant sound, so we write 'a unanimous vote'. In the same way: 'a university', 'a union'. But 'an umbrella'.",
+      "urdu": "Unanimous کی آواز 'یو' سے شروع ہوتی ہے، اس لیے a آئے گا، an نہیں۔ اسی طرح a university۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "countermeasure",
+      "pos": "noun",
+      "meaning": "An action taken to answer or reduce the effect of another action.",
+      "urdu": "جوابی اقدام",
+      "storyId": "ai-chip-bill",
+      "inNews": "China's embassy warned that Beijing would respond with countermeasures if the bill went ahead.",
+      "useIn": "Current Affairs answer on trade wars or sanctions.",
+      "example": "Every new tariff invites a countermeasure, and ordinary consumers pay the price.",
+      "collocations": [
+        "take countermeasures",
+        "effective countermeasures",
+        "countermeasures against"
+      ],
+      "confuse": "It is usually plural: 'countermeasures'."
+    },
+    {
+      "word": "loophole",
+      "pos": "noun",
+      "meaning": "A gap in a law that lets people avoid it without openly breaking it.",
+      "urdu": "قانونی سقم",
+      "storyId": "ai-chip-bill",
+      "inNews": "One analyst said that US chip companies are skilled at finding loopholes in export rules.",
+      "useIn": "Essay on corruption or tax reform: explaining why laws fail.",
+      "example": "Unless Parliament closes this loophole, the wealthy will continue to avoid tax.",
+      "collocations": [
+        "close a loophole",
+        "exploit a loophole",
+        "legal loophole"
+      ]
+    },
+    {
+      "word": "self-reliance",
+      "pos": "noun",
+      "meaning": "The ability to depend on your own resources instead of on others.",
+      "urdu": "خود انحصاری",
+      "storyId": "ai-chip-bill",
+      "inNews": "A Chinese state newspaper said that more countries now want self-reliance in technology.",
+      "useIn": "Essay on the economy, foreign aid or technology: conclusion.",
+      "example": "Self-reliance does not mean closing the borders; it means trading from a position of strength.",
+      "collocations": [
+        "achieve self-reliance",
+        "economic self-reliance",
+        "self-reliance in technology"
+      ],
+      "confuse": "The adjective is 'self-reliant'."
+    },
+    {
+      "word": "exemption",
+      "pos": "noun",
+      "meaning": "Official permission not to pay or do something that others must.",
+      "urdu": "استثنا / چھوٹ",
+      "storyId": "medical-device-tax",
+      "inNews": "The writer wants existing tax exemptions on medical devices to stay in place.",
+      "useIn": "Pakistan Affairs answer on taxation.",
+      "example": "Tax exemptions should protect patients, not powerful industries.",
+      "collocations": [
+        "tax exemption",
+        "grant an exemption",
+        "withdraw an exemption"
+      ],
+      "confuse": "Write 'exempt from' (adjective): 'Books are exempt from this tax'."
+    },
+    {
+      "word": "exchequer",
+      "pos": "noun",
+      "meaning": "The government's money; the national treasury.",
+      "urdu": "سرکاری خزانہ",
+      "storyId": "medical-device-tax",
+      "inNews": "The industry estimates that a lower tax on devices would cost the exchequer about Rs4-6 billion a year.",
+      "useIn": "Answers on public finance, subsidies or state-owned companies.",
+      "example": "Loss-making state companies place a heavy burden on the national exchequer.",
+      "collocations": [
+        "national exchequer",
+        "cost the exchequer",
+        "burden on the exchequer"
+      ]
+    },
+    {
+      "word": "affordability",
+      "pos": "noun",
+      "meaning": "How easily people can pay for something.",
+      "urdu": "استطاعت / پہنچ میں ہونا",
+      "storyId": "medical-device-tax",
+      "inNews": "The proposed national policy would cover the quality and affordability of medical devices.",
+      "useIn": "Essay on health, housing or education: paragraph on access.",
+      "example": "A hospital nearby is of little use without affordability, because the poor cannot pay for treatment.",
+      "collocations": [
+        "affordability of health care",
+        "improve affordability",
+        "quality and affordability"
+      ]
+    },
+    {
+      "word": "distribution losses",
+      "pos": "noun phrase",
+      "meaning": "Electricity that is lost or stolen between the grid and the consumer.",
+      "urdu": "بجلی کی تقسیم میں نقصانات",
+      "storyId": "disco-privatisation",
+      "inNews": "The new framework would reward companies that reduce distribution losses.",
+      "useIn": "Pakistan Affairs answer on the energy crisis: causes and reforms.",
+      "example": "High distribution losses mean that honest consumers pay for electricity that others steal.",
+      "collocations": [
+        "reduce distribution losses",
+        "high distribution losses",
+        "cut distribution losses"
+      ]
+    },
+    {
+      "word": "regulatory framework",
+      "pos": "noun phrase",
+      "meaning": "The set of rules under which an industry must work.",
+      "urdu": "ضابطہ جاتی ڈھانچہ",
+      "storyId": "disco-privatisation",
+      "inNews": "A government committee endorsed a proposed regulatory framework for the three companies.",
+      "useIn": "Essay on governance, media or technology: recommendations.",
+      "example": "Privatisation without a strong regulatory framework may replace a public monopoly with a private one.",
+      "collocations": [
+        "strong regulatory framework",
+        "design a regulatory framework",
+        "within the regulatory framework"
+      ]
+    },
+    {
+      "word": "truce",
+      "pos": "noun",
+      "meaning": "An agreement to stop fighting for a certain time.",
+      "urdu": "عارضی جنگ بندی",
+      "storyId": "ukraine-christmas-truce",
+      "inNews": "The first of three 48-hour truces between Ukraine and Russia began just before Christmas.",
+      "useIn": "Current Affairs answer on conflicts and peacemaking.",
+      "example": "The truce held for two days, but neither side withdrew its forces.",
+      "collocations": [
+        "call a truce",
+        "a fragile truce",
+        "break a truce"
+      ],
+      "confuse": "A truce is temporary. A 'peace treaty' formally ends a war."
+    },
+    {
+      "word": "violation",
+      "pos": "noun",
+      "meaning": "An act that breaks a law, agreement or right.",
+      "urdu": "خلاف ورزی",
+      "storyId": "ukraine-christmas-truce",
+      "inNews": "Moscow and Kyiv each reported many violations by the other side.",
+      "useIn": "Answer on human rights, water treaties or ceasefires.",
+      "example": "Any violation of the treaty should be reported to neutral observers.",
+      "collocations": [
+        "human rights violation",
+        "in violation of",
+        "ceasefire violation"
+      ],
+      "confuse": "Write 'in violation of', not 'in violation to'."
+    }
+  ]
+}
