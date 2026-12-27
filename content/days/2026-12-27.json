@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-27",
+  "brief": [
+    {
+      "id": "psdp-delays",
+      "headline": "Three out of four federal development projects are running late, Planning Ministry tells parliament",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2053869/over-three-quarters-of-psdp-projects-hit-by-delays",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Governance: development planning and project delays",
+      "summary": "The Planning Ministry has told the National Assembly that 596 of the 778 projects in this year's federal development programme (PSDP 2026-27) are behind schedule. Only 182 are on time. The figures were assessed up to September 30, 2026. Delays range from one month to 228 months, which is 19 years, and the average is 40.6 months. The ministry listed many causes, including poor feasibility studies, a lack of independent and experienced project directors, slow land acquisition, court cases, thinly spread funds and weak coordination between the centre and the provinces. Daniyal Aziz, a disgruntled PML-N leader, blamed bad governance and the planning ministry's poor execution rather than outside shocks.",
+      "whyItMatters": "Students often write that Pakistan lacks money for development. This story shows a second problem: money is spread over too many projects that finish late. Use the figures in answers on governance, planning or the economy. Keep the two voices separate: the figures and causes come from the ministry, while the political blame comes from a critic.",
+      "urduNote": "وزارت منصوبہ بندی کے مطابق رواں سال کے وفاقی ترقیاتی پروگرام کے 778 منصوبوں میں سے 596 تاخیر کا شکار ہیں۔ اوسط تاخیر 40.6 ماہ ہے۔ وجوہات میں ناقص فزیبلٹی، زمین کے حصول میں دیر، مقدمات اور فنڈز کی کمی شامل ہیں۔",
+      "modelPoints": [
+        {
+          "point": "596 of the 778 projects in PSDP 2026-27 are behind schedule, and only 182 are on time.",
+          "why": "The central fact, with exact figures.",
+          "alts": [
+            "More than three-quarters of federal development projects, 596 out of 778, are delayed.",
+            "Only 182 of the 778 development projects are running on time."
+          ],
+          "keyTerms": [
+            "778"
+          ]
+        },
+        {
+          "point": "The average delay is 40.6 months, and the longest is 228 months.",
+          "why": "Shows how serious the delays are, not only how common.",
+          "alts": [
+            "Projects are late by 40.6 months on average.",
+            "On average a project finishes more than three years late; the average delay is 40.6 months."
+          ],
+          "keyTerms": [
+            "40.6"
+          ]
+        },
+        {
+          "point": "The ministry blamed poor feasibility studies and the lack of independent, experienced project directors.",
+          "why": "Points to weak preparation and management, not only lack of money.",
+          "alts": [
+            "Projects begin without proper feasibility studies and without skilled directors.",
+            "Weak feasibility work before the start is one reason projects are late."
+          ],
+          "keyTerms": [
+            "feasibility"
+          ]
+        },
+        {
+          "point": "Slow land acquisition, litigation and thin financing also hold projects back.",
+          "why": "Gives three more causes that you can turn into recommendations.",
+          "alts": [
+            "Delays in getting land, court cases and shortage of funds slow down projects.",
+            "Land acquisition problems and legal disputes delay development work."
+          ],
+          "keyTerms": [
+            "land"
+          ]
+        },
+        {
+          "point": "Weak planning and coordination between the federal government and the provinces is another cause of delay.",
+          "why": "Links the story to federalism, a regular Pakistan Affairs theme.",
+          "alts": [
+            "The centre and the provinces do not coordinate well on development projects.",
+            "Poor coordination between Islamabad and the provinces delays projects."
+          ],
+          "keyTerms": [
+            "provinces"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fertility-divide",
+      "headline": "Pakistan's fall in birth rate has stalled, and the pattern differs between communities, expert writes",
+      "source": "Dawn (opinion)",
+      "url": "https://www.dawn.com/news/2053841/the-demographic-divide",
+      "syllabus": "Essay theme",
+      "topic": "Population: fertility, inequality and women's empowerment",
+      "summary": "Zeba Sathar of the Population Council writes that Pakistan's fertility decline has stalled. Families had six children on average in 1990 and four by 2006, a fall she credits partly to the Lady Health Worker programme. Since the 1990s, however, the family size that people consider ideal has hardly changed. Even the richest and most educated want three to four children. Two Population Council studies found that attitudes differ between language groups. The writer links the stall mainly to slow and unequal social and economic development. Some areas have no primary school or basic health unit within 50 kilometres. She calls for girls' secondary schooling, women's empowerment and more grants for districts that have fallen behind.",
+      "whyItMatters": "Population appears in essays on poverty, water, health and education. The useful idea here is that family planning is not only about supplying contraceptives; it also depends on schools, clinics and the status of women. Handle the language-group finding with care: the writer explains the stall mainly by unequal development, so never write that any community is 'backward'.",
+      "urduNote": "پاپولیشن کونسل کی زیبا ستھر کے مطابق پاکستان میں شرح پیدائش 1990 سے 2006 کے درمیان چھ سے چار بچوں تک آئی، مگر پھر کمی کی رفتار رک گئی۔ بڑی وجہ سست اور غیر مساوی ترقی ہے۔ حل: لڑکیوں کی ثانوی تعلیم، خواتین کو بااختیار بنانا اور پسماندہ اضلاع کو زیادہ وسائل دینا۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan's fertility fell from six children to four between 1990 and 2006, but the decline has since stalled.",
+          "why": "Shows that progress was made once and can be made again.",
+          "alts": [
+            "Average family size dropped from six to four children by 2006 and then the fall slowed down.",
+            "The birth rate declined quickly until 2006, but progress has stopped since then."
+          ],
+          "keyTerms": [
+            "2006"
+          ]
+        },
+        {
+          "point": "The stall is mainly the result of slow and unequal social and economic development.",
+          "why": "The writer's main argument in one line.",
+          "alts": [
+            "Unequal development is the main reason why the birth rate is not falling.",
+            "Population growth stays high because development has not reached everyone equally."
+          ],
+          "keyTerms": [
+            "development"
+          ]
+        },
+        {
+          "point": "Even the wealthiest and most educated Pakistanis want three to four children.",
+          "why": "Shows that attitudes, not only poverty, shape family size.",
+          "alts": [
+            "Rich and educated families also consider three to four children ideal.",
+            "The ideal family size has hardly changed since the 1990s, even among educated people, who want three to four children."
+          ],
+          "keyTerms": [
+            "three to four"
+          ]
+        },
+        {
+          "point": "The Lady Health Worker programme helped by sending educated local women to families in their own languages.",
+          "why": "A home-grown success story to use as evidence.",
+          "alts": [
+            "Lady Health Workers helped to lower the birth rate because they were local women who spoke the people's language.",
+            "The Lady Health Worker programme is credited with helping fertility fall."
+          ],
+          "keyTerms": [
+            "Lady Health Worker"
+          ]
+        },
+        {
+          "point": "The writer recommends girls' secondary education, women's empowerment and extra grants for districts below the national average.",
+          "why": "Ready-made recommendations for the end of an answer.",
+          "alts": [
+            "Girls should complete secondary school and poor districts should get more funds.",
+            "Educating girls and empowering women are the keys to slowing population growth."
+          ],
+          "keyTerms": [
+            "girls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riyadh-missile",
+      "headline": "Debris from an intercepted Houthi missile kills two women and injures 24 people in Riyadh",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
+      "syllabus": "Current Affairs",
+      "topic": "Middle East: Yemen conflict and Pakistan's defence ties with Saudi Arabia",
+      "summary": "Saudi authorities say two women, one Egyptian and one Syrian, were killed on Saturday when debris from an intercepted Houthi cruise missile fell in the Riyadh region. Another 24 people were injured. The Houthis claimed three attacks, two on power stations in Riyadh and one on a radar system in Khamis Mushait. They vowed to step up attacks until Saudi Arabia ends its military operations and what they call a blockade of Yemen. Yemen's civil war flared up again in July. Pakistan has a mutual defence agreement with Riyadh, belongs to the Makkah defence pact with Saudi Arabia and Türkiye, and has sent off troops to the kingdom. Its military calls the alliance purely defensive.",
+      "whyItMatters": "This is not a distant war for Pakistan, because defence agreements tie it to Saudi security. Use the story in answers on Pakistan's Middle East policy. A strong answer weighs both sides: loyalty to a close partner on one hand, and the risk of being drawn into a regional conflict on the other. That second point is analysis, not a fact from the report.",
+      "urduNote": "ریاض میں تباہ کیے گئے حوثی میزائل کا ملبہ گرنے سے دو خواتین جاں بحق اور 24 افراد زخمی ہوئے۔ پاکستان سعودی عرب کے ساتھ دفاعی معاہدے میں شامل ہے اور اپنے فوجی بھی روانہ کر چکا ہے۔ پاک فوج کے مطابق یہ اتحاد صرف دفاعی ہے۔",
+      "modelPoints": [
+        {
+          "point": "Falling debris from an intercepted Houthi cruise missile killed two women and injured 24 people in the Riyadh region.",
+          "why": "The core fact, correctly worded: the debris caused the deaths.",
+          "alts": [
+            "Two women died and 24 people were hurt in Riyadh when pieces of a destroyed Houthi missile fell.",
+            "Debris from a Houthi missile killed two people in Saudi Arabia."
+          ],
+          "keyTerms": [
+            "debris"
+          ]
+        },
+        {
+          "point": "The Houthis claimed attacks on two power stations in Riyadh and a radar system in Khamis Mushait.",
+          "why": "Shows that infrastructure is a target, and names who made the claim.",
+          "alts": [
+            "According to the Houthis, they hit power stations in Riyadh and a radar site.",
+            "The Houthis said they targeted Saudi power stations."
+          ],
+          "keyTerms": [
+            "power stations"
+          ]
+        },
+        {
+          "point": "The Houthis say they will step up attacks until Saudi Arabia ends its military operations and lifts the blockade of Yemen.",
+          "why": "Gives the stated demands of the other side, which adds balance.",
+          "alts": [
+            "The group wants Saudi military action and the blockade on Yemen to end.",
+            "The Houthis link their attacks to the Saudi blockade of Yemen."
+          ],
+          "keyTerms": [
+            "blockade"
+          ]
+        },
+        {
+          "point": "Pakistan is bound to Saudi security through a mutual defence agreement and the Makkah defence pact, which also includes Türkiye.",
+          "why": "Explains why this conflict matters to Pakistan.",
+          "alts": [
+            "Pakistan has signed a mutual defence agreement with Saudi Arabia.",
+            "Pakistan, Saudi Arabia and Türkiye are partners in the Makkah defence agreement."
+          ],
+          "keyTerms": [
+            "defence"
+          ]
+        },
+        {
+          "point": "Pakistan has sent off troops to Saudi Arabia, but its military describes the alliance as purely defensive.",
+          "why": "Shows how Pakistan presents its role.",
+          "alts": [
+            "Pakistani troops are going to the kingdom, and the army says the alliance is only for defence.",
+            "The military spokesperson said that the alliance has no offensive aim and is purely defensive."
+          ],
+          "keyTerms": [
+            "defensive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hasina-return",
+      "headline": "Hasina's supporters protest in Bangladesh as the ousted prime minister says she will return on Monday",
+      "source": "Dawn (AFP/Reuters)",
+      "url": "https://www.dawn.com/news/2053919/hasinas-supporters-take-to-streets-in-bangladesh-as-ex-pm-reaffirms-plan-to-return-from-exile",
+      "syllabus": "Current Affairs",
+      "topic": "South Asia: Bangladesh's political crisis",
+      "summary": "Thousands of supporters of former prime minister Sheikh Hasina protested in Bangladesh on Saturday, and police said some threw petrol bombs. Hasina, 79, fled to India in August 2024 after a student-led uprising ended her rule. She says she will return on Monday, December 28, through the Benapole land border. A court has sentenced her to death in her absence for crimes against humanity over the 2024 crackdown, in which the UN estimates 1,400 people were killed. She rejects the charges. The government dismissed her plan as political theatre, but tightened security at the border. Police and rights groups say clashes between rival parties have killed at least 26 people since November.",
+      "whyItMatters": "Bangladesh is a useful case study of what happens after a government is overthrown: removing a leader does not by itself bring stability. Use it in answers on democracy, transitional justice or South Asian politics. Hasina's return was only a plan when this report was published, so check what happened on December 28 before you write about it.",
+      "urduNote": "بنگلہ دیش کی سابق وزیر اعظم شیخ حسینہ نے 28 دسمبر کو وطن واپسی کا اعلان کیا ہے، حالانکہ انہیں غیر حاضری میں سزائے موت سنائی جا چکی ہے۔ حکومت نے اسے سیاسی ڈرامہ قرار دیا ہے۔ نومبر سے اب تک سیاسی جھڑپوں میں کم از کم 26 افراد ہلاک ہو چکے ہیں۔",
+      "modelPoints": [
+        {
+          "point": "Sheikh Hasina fled to India in August 2024 after a student-led uprising toppled her government.",
+          "why": "The background that every answer on Bangladesh needs.",
+          "alts": [
+            "A student movement removed Hasina from power in 2024 and she went to India.",
+            "Hasina has lived in exile in India since the student uprising of August 2024."
+          ],
+          "keyTerms": [
+            "2024"
+          ]
+        },
+        {
+          "point": "She has been sentenced to death in absentia for crimes against humanity, but she rejects the charges.",
+          "why": "States both the verdict and her response.",
+          "alts": [
+            "A court gave Hasina the death sentence while she was abroad, and she denies the charges.",
+            "Hasina faces the death penalty for crimes against humanity."
+          ],
+          "keyTerms": [
+            "death"
+          ]
+        },
+        {
+          "point": "The UN estimates that 1,400 people were killed in the 2024 crackdown.",
+          "why": "A key figure, with its source.",
+          "alts": [
+            "According to the United Nations, about 1,400 people died in the crackdown on protesters.",
+            "Some 1,400 people lost their lives in the 2024 crackdown, the UN says."
+          ],
+          "keyTerms": [
+            "1,400"
+          ]
+        },
+        {
+          "point": "Political clashes have killed at least 26 people in Bangladesh since November, according to police and rights groups.",
+          "why": "Evidence that the country is still unstable.",
+          "alts": [
+            "At least 26 people have died in fighting between rival parties since November.",
+            "Violence between political rivals has taken 26 lives."
+          ],
+          "keyTerms": [
+            "26"
+          ]
+        },
+        {
+          "point": "The government called her planned return political theatre but tightened security at the Benapole border crossing.",
+          "why": "Shows the gap between what the government says and what it fears.",
+          "alts": [
+            "Bangladesh's government dismissed the plan as drama, yet it increased security at the border.",
+            "Extra police were sent to the Benapole border before Hasina's announced return."
+          ],
+          "keyTerms": [
+            "border"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "The foundation stone",
+    "passage": "Every government loves a foundation stone. The ribbon is cut, the cameras flash, and a promise is carved in marble for all to read. Few ceremonies mark the day when a project is quietly finished, and fewer still mark the day when it should have been.\n\nThis habit is costly. When too many projects are begun at once, the available money is divided into small shares, and none receives enough to be completed. Prices rise while the work waits. A hospital planned for one generation of patients opens to the next, with machines that are already out of date. The public pays twice: first through taxes, and again through the years it spends without the service.\n\nThe fault does not lie with engineers alone. Projects are often chosen to please voters before anyone has asked whether the land is available or the design is sound. Officers in charge are transferred halfway, so that nobody remains long enough to be praised or blamed. Delay then becomes normal, and what is normal is rarely questioned.\n\nThe cure is less exciting than a ceremony. It is to finish what has been started before starting anything new, to study a plan honestly before approving it, and to keep one responsible person in charge until the end. Citizens, too, can help by changing what they applaud. A nation is not built by the number of stones it lays, but by the number of doors it finally opens.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 240 words).",
+    "wordLimit": 80,
+    "keyIdeas": [
+      "Governments prefer launching projects to completing them",
+      "Too many projects at once spread funds thinly and cause delay",
+      "The public suffers through higher costs and years without services",
+      "Causes include political selection, poor preparation and frequent transfers of officers",
+      "The remedy is to finish old projects first, plan honestly and keep one person accountable"
+    ],
+    "modelTitle": "Finish Before You Begin",
+    "modelPrecis": "Governments prefer launching projects to completing them. Starting too many at once spreads funds thinly, so costs rise and citizens wait years for services they have already paid for. Projects are chosen for political gain without proper study, while frequent transfers leave nobody accountable. The remedy is to complete existing projects first, examine plans honestly and keep one person responsible throughout. Citizens should also value completion, for nations progress through finished work, not ceremonies."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The bridge has been completed last year.",
+        "The bridge was completed last year.",
+        "The bridge had been complete last year."
+      ],
+      "answerIndex": 1,
+      "explanation": "A finished time such as 'last year', 'yesterday' or 'in 2020' needs the past simple: 'was completed'. Use 'has been completed' only when you do not give a finished time.",
+      "urdu": "Last year یا yesterday جیسے گزرے ہوئے وقت کے ساتھ has been نہیں بلکہ was آتا ہے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The belief that money alone can solve every problem is an ______.",
+      "options": [
+        "allusion",
+        "illusion",
+        "elusion"
+      ],
+      "answerIndex": 1,
+      "explanation": "An 'illusion' is a false idea or belief. An 'allusion' is an indirect reference: 'an allusion to Iqbal's poetry'. 'Elusion' means the act of escaping or avoiding.",
+      "urdu": "Illusion = غلط فہمی، فریبِ نظر۔ Allusion = اشارہ، تلمیح۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "\"Starting construction before studying the site is putting the cart before the horse.\" What does the idiom mean?",
+      "options": [
+        "Doing things in the wrong order",
+        "Working faster than expected",
+        "Using old methods for a new task"
+      ],
+      "answerIndex": 0,
+      "explanation": "The horse should be in front of the cart. The idiom describes doing something first that should come later. It suits answers on poor planning.",
+      "urdu": "Put the cart before the horse = الٹی ترتیب سے کام کرنا، یعنی بعد کا کام پہلے کرنا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "The court sentenced the former official ______ ten years in prison.",
+      "options": [
+        "for",
+        "with",
+        "to"
+      ],
+      "answerIndex": 2,
+      "explanation": "A person is sentenced 'to' a punishment and 'for' a crime: 'He was sentenced to ten years in prison for corruption.'",
+      "urdu": "سزا سے پہلے to اور جرم سے پہلے for آتا ہے: sentenced to ten years for corruption۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "______ poverty cannot be reduced without creating jobs.",
+      "options": [
+        "The",
+        "A",
+        "No article"
+      ],
+      "answerIndex": 2,
+      "explanation": "Abstract nouns used in a general sense take no article: 'Poverty cannot be reduced...'. Use 'the' only when you make it specific: 'the poverty of rural Sindh'.",
+      "urdu": "Poverty جیسے مجرد اسم عام معنی میں ہوں تو ان سے پہلے کوئی article نہیں آتا۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "time overrun",
+      "pos": "noun",
+      "meaning": "The extra time a project takes beyond its planned finishing date.",
+      "urdu": "مقررہ مدت سے تاخیر",
+      "storyId": "psdp-delays",
+      "inNews": "The ministry reported time overruns in 596 federal projects.",
+      "useIn": "Pakistan Affairs answer on development planning or energy projects.",
+      "example": "Time overruns raise the cost of a project and delay its benefits to the public.",
+      "collocations": [
+        "face time overruns",
+        "time and cost overruns",
+        "prevent time overruns"
+      ],
+      "confuse": "A 'time overrun' is about delay; a 'cost overrun' is about extra money."
+    },
+    {
+      "word": "feasibility study",
+      "pos": "noun",
+      "meaning": "A study done before a project starts to see whether it can work.",
+      "urdu": "قابلِ عمل ہونے کا جائزہ",
+      "storyId": "psdp-delays",
+      "inNews": "Poor feasibility studies were among the reasons given for late projects.",
+      "useIn": "Essay on governance: recommendations paragraph.",
+      "example": "No public project should be approved without an independent feasibility study.",
+      "collocations": [
+        "conduct a feasibility study",
+        "independent feasibility study",
+        "detailed feasibility study"
+      ],
+      "confuse": "The adjective is 'feasible': 'a feasible plan'."
+    },
+    {
+      "word": "litigation",
+      "pos": "noun",
+      "meaning": "The process of taking a dispute to court.",
+      "urdu": "مقدمہ بازی",
+      "storyId": "psdp-delays",
+      "inNews": "Court cases were listed as one of the causes that hold up development work.",
+      "useIn": "Answers on judicial reform, land disputes or project delays.",
+      "example": "Years of litigation over land have kept the road unfinished.",
+      "collocations": [
+        "prolonged litigation",
+        "costly litigation",
+        "avoid litigation"
+      ],
+      "confuse": "It is uncountable: write 'much litigation', not 'many litigations'."
+    },
+    {
+      "word": "stagnant",
+      "pos": "adjective",
+      "meaning": "Not growing, moving or improving.",
+      "urdu": "جمود کا شکار",
+      "storyId": "fertility-divide",
+      "inNews": "The writer blames stagnant social and economic development for the stalled fall in births.",
+      "useIn": "Essay on the economy or education: describing the problem.",
+      "example": "When wages remain stagnant and prices rise, families cut spending on education.",
+      "collocations": [
+        "stagnant economy",
+        "stagnant wages",
+        "remain stagnant"
+      ],
+      "confuse": "The noun is 'stagnation': 'economic stagnation'."
+    },
+    {
+      "word": "cohesion",
+      "pos": "noun",
+      "meaning": "The state of people or groups being united and working well together.",
+      "urdu": "ہم آہنگی / یکجہتی",
+      "storyId": "fertility-divide",
+      "inNews": "The writer lists weak social cohesion among the problems that planners must address.",
+      "useIn": "Essay on national unity, provincial harmony or extremism.",
+      "example": "A fair share of resources for every province strengthens national cohesion.",
+      "collocations": [
+        "social cohesion",
+        "national cohesion",
+        "strengthen cohesion"
+      ],
+      "confuse": "The adjective is 'cohesive': 'a cohesive society'."
+    },
+    {
+      "word": "patriarchal",
+      "pos": "adjective",
+      "meaning": "Describing a family or society in which men hold most of the power.",
+      "urdu": "پدرسری",
+      "storyId": "fertility-divide",
+      "inNews": "Patriarchal family norms are named as one factor that keeps families large.",
+      "useIn": "Gender Studies answers or an essay on women's empowerment.",
+      "example": "Patriarchal attitudes still decide whether many girls may continue their schooling.",
+      "collocations": [
+        "patriarchal society",
+        "patriarchal norms",
+        "patriarchal attitudes"
+      ],
+      "confuse": "The noun for the system is 'patriarchy'."
+    },
+    {
+      "word": "intercept",
+      "pos": "verb",
+      "meaning": "To stop something or someone before it reaches its destination.",
+      "urdu": "راستے میں روکنا",
+      "storyId": "riyadh-missile",
+      "inNews": "The Houthi missile was intercepted, but its falling pieces still killed two women.",
+      "useIn": "Current Affairs answers on defence, smuggling or border security.",
+      "example": "The navy intercepted a boat carrying illegal weapons near the coast.",
+      "collocations": [
+        "intercept a missile",
+        "intercept a shipment",
+        "successfully intercept"
+      ],
+      "confuse": "The noun is 'interception'; the weapon that does it is an 'interceptor'."
+    },
+    {
+      "word": "sovereignty",
+      "pos": "noun",
+      "meaning": "A state's right to govern itself without outside control.",
+      "urdu": "خودمختاری",
+      "storyId": "riyadh-missile",
+      "inNews": "Islamabad has repeatedly condemned the Houthi attacks as a violation of Saudi sovereignty.",
+      "useIn": "International Relations or foreign policy answers.",
+      "example": "Respect for sovereignty is a basic principle of the United Nations Charter.",
+      "collocations": [
+        "violate sovereignty",
+        "national sovereignty",
+        "respect for sovereignty"
+      ],
+      "confuse": "Watch the spelling: sove-REIGN-ty. The adjective is 'sovereign'."
+    },
+    {
+      "word": "exile",
+      "pos": "noun",
+      "meaning": "The state of living outside your own country, usually for political reasons.",
+      "urdu": "جلاوطنی",
+      "storyId": "hasina-return",
+      "inNews": "Sheikh Hasina has announced that she will end her exile in India.",
+      "useIn": "Answers on South Asian politics or democratic transitions.",
+      "example": "Several South Asian leaders have spent years in exile before returning to politics.",
+      "collocations": [
+        "live in exile",
+        "go into exile",
+        "return from exile"
+      ],
+      "confuse": "It can also be a verb: 'He was exiled'. An 'asylum seeker' is someone asking another country for protection."
+    },
+    {
+      "word": "in absentia",
+      "pos": "phrase",
+      "meaning": "While the person is not present (a Latin phrase used in law).",
+      "urdu": "غیر حاضری میں",
+      "storyId": "hasina-return",
+      "inNews": "Hasina was sentenced to death in absentia because she was in India.",
+      "useIn": "Answers on law, human rights or fair trials.",
+      "example": "Trials held in absentia raise questions about the right to a fair defence.",
+      "collocations": [
+        "tried in absentia",
+        "sentenced in absentia",
+        "convicted in absentia"
+      ],
+      "confuse": "It is used mainly for trials and sentences, not for missing a class or a meeting."
+    }
+  ]
+}
