@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-30",
+  "brief": [
+    {
+      "id": "security-report-2026",
+      "headline": "Violence killed 3,801 people in Pakistan in 2026, the highest toll since 2015, says think tank",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2648010/pakistan-records-3801-fatalities-in-deadliest-year-since-2015-report",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Internal security: terrorism and militancy",
+      "summary": "The Centre for Research and Security Studies (CRSS), an Islamabad think tank, says violence killed 3,801 people in Pakistan in 2026, up to December 28. That is over 11 per cent more than in 2025 and the highest toll since 2015. About 62 per cent of the dead, 2,364, were militants killed in security operations. The other 1,437 were mainly civilians and security personnel. The number of attacks fell from about 880 to 753, yet these attacks killed more people. Balochistan and Khyber Pakhtunkhwa accounted for over 96 per cent of deaths. Balochistan's toll more than doubled to 1,926, while KP's fell. The report links the rise since 2021 to the Taliban's return to power in Afghanistan.",
+      "whyItMatters": "These figures give you fresh evidence for any answer on terrorism, Balochistan or relations with Afghanistan. Read them with care: most of the dead were militants, so a higher total does not simply mean more successful attacks. The best point is the contrast between fewer attacks and more deaths per attack. Always name CRSS as the source, because other bodies count differently.",
+      "urduNote": "تھنک ٹینک سی آر ایس ایس کے مطابق 2026 میں پاکستان میں پرتشدد واقعات میں 3,801 افراد ہلاک ہوئے، جو 2015 کے بعد سب سے زیادہ تعداد ہے۔ ان میں 2,364 عسکریت پسند تھے۔ حملوں کی تعداد کم ہوئی مگر ہر حملہ زیادہ جان لیوا ثابت ہوا۔ 96 فیصد سے زیادہ اموات بلوچستان اور خیبر پختونخوا میں ہوئیں۔",
+      "modelPoints": [
+        {
+          "point": "Violence killed 3,801 people in Pakistan in 2026, the highest toll since 2015, according to CRSS.",
+          "why": "The headline figure, with its source and a comparison.",
+          "alts": [
+            "CRSS says 2026 was the deadliest year since 2015, with 3,801 deaths.",
+            "3,801 people died in violence in Pakistan this year, more than in any year since 2015."
+          ],
+          "keyTerms": [
+            "3,801"
+          ]
+        },
+        {
+          "point": "Attacks fell from about 880 in 2025 to 753 in 2026, but they killed more people.",
+          "why": "Shows that fewer attacks do not always mean more safety.",
+          "alts": [
+            "There were only 753 attacks this year, fewer than last year, yet each attack was deadlier.",
+            "The number of terrorist attacks dropped to 753 but deaths from them increased."
+          ],
+          "keyTerms": [
+            "753"
+          ]
+        },
+        {
+          "point": "Balochistan and Khyber Pakhtunkhwa accounted for over 96 per cent of all deaths.",
+          "why": "Shows that the problem is concentrated in two provinces.",
+          "alts": [
+            "More than 96 per cent of the people killed died in KP and Balochistan.",
+            "Almost all deaths, 96 per cent, were in two provinces: Balochistan and KP."
+          ],
+          "keyTerms": [
+            "96"
+          ]
+        },
+        {
+          "point": "Deaths in Balochistan more than doubled, from 956 in 2025 to 1,926 in 2026.",
+          "why": "The sharpest change in the report, useful for answers on Balochistan.",
+          "alts": [
+            "Balochistan's death toll rose from 956 to 1,926 in one year.",
+            "In Balochistan 1,926 people were killed in 2026, more than twice as many as the year before."
+          ],
+          "keyTerms": [
+            "1,926"
+          ]
+        },
+        {
+          "point": "CRSS links the rise in violence since 2021 to the Taliban's return to power in Afghanistan.",
+          "why": "Connects internal security with foreign policy.",
+          "alts": [
+            "The report says violence in Pakistan has grown every year since the Taliban took over Afghanistan.",
+            "According to the think tank, the Afghan Taliban's return in 2021 is connected with more violence in Pakistan."
+          ],
+          "keyTerms": [
+            "Taliban"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industrial-power-tariff",
+      "headline": "All industries to get electricity at Rs25.20 a unit from January, down from Rs36.82",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2648059/pm-unveils-power-relief-for-industries",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Economy: energy costs and industrial growth",
+      "summary": "Prime Minister Shehbaz Sharif announced on Tuesday, December 29, that all industries, large and small, will pay Rs25.20 per unit of electricity from January 2027. The present rate is Rs36.82, so the cut is about 31.6 per cent. In 2024 industry paid Rs49.19. The prime minister asked exporters to invest part of their earnings in new industries and in workers' welfare. Power Minister Awais Leghari credited reforms such as new agreements with independent power producers. He said the yearly losses of distribution companies had fallen from Rs591 billion to Rs326 billion, while bill recovery had risen from 94 to 98 per cent. An Integrated Energy Plan, Pakistan's first, is due by June 2027.",
+      "whyItMatters": "High energy costs are a standard explanation for Pakistan's weak exports, so this story updates a common argument. Use the three rates (Rs49.19, Rs36.82, Rs25.20) as a ready timeline. Then add a critical question: the report does not explain in detail how the new rate will be funded. The figures on losses and recovery are the government's own claims, so introduce them with 'according to the power minister'.",
+      "urduNote": "وزیراعظم شہباز شریف نے اعلان کیا کہ جنوری 2027 سے تمام صنعتوں کو بجلی 25.20 روپے فی یونٹ ملے گی۔ موجودہ نرخ 36.82 روپے ہے، جبکہ 2024 میں یہ 49.19 روپے تھا۔ وزیر توانائی کے مطابق تقسیم کار کمپنیوں کے سالانہ نقصانات 591 ارب سے کم ہو کر 326 ارب روپے رہ گئے ہیں۔",
+      "modelPoints": [
+        {
+          "point": "From January 2027 all industries, large and small, will pay Rs25.20 per unit of electricity.",
+          "why": "The central fact, with figure and date.",
+          "alts": [
+            "The government will give electricity to every industry at Rs25.20 a unit from January.",
+            "The new industrial power rate is Rs25.20 per unit."
+          ],
+          "keyTerms": [
+            "25.20"
+          ]
+        },
+        {
+          "point": "The industrial tariff is being cut by about 31.6 per cent, from Rs36.82 per unit.",
+          "why": "Shows the size of the relief.",
+          "alts": [
+            "The present rate of Rs36.82 will go down by nearly 32 per cent.",
+            "Industry now pays Rs36.82 a unit, so the new price is about one third lower."
+          ],
+          "keyTerms": [
+            "36.82"
+          ]
+        },
+        {
+          "point": "Industry paid Rs49.19 per unit in 2024, so the new rate is about half of that.",
+          "why": "Gives you a trend, not just one number.",
+          "alts": [
+            "The power price for factories has almost halved since 2024, when it was Rs49.19.",
+            "In 2024 the industrial tariff was Rs49.19 a unit."
+          ],
+          "keyTerms": [
+            "49.19"
+          ]
+        },
+        {
+          "point": "The power minister says annual losses of distribution companies fell from Rs591 billion to Rs326 billion.",
+          "why": "Evidence for answers on power sector reform.",
+          "alts": [
+            "Losses of the Discos have dropped to Rs326 billion a year, according to Awais Leghari.",
+            "Distribution companies lost Rs591 billion before but now lose Rs326 billion."
+          ],
+          "keyTerms": [
+            "326"
+          ]
+        },
+        {
+          "point": "Pakistan is preparing its first Integrated Energy Plan, due by June 2027.",
+          "why": "A policy step you can recommend or assess.",
+          "alts": [
+            "The first Integrated Energy Plan of the country should be ready by June 2027.",
+            "The Power Division is working on an integrated plan for energy, to be completed by June 2027."
+          ],
+          "keyTerms": [
+            "Integrated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gcc-trade-deal",
+      "headline": "Saudi cabinet clears the way for signing a Pakistan-GCC free trade agreement",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2648022/saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+      "syllabus": "Current Affairs",
+      "topic": "Foreign policy: trade with the Gulf",
+      "summary": "The Saudi cabinet on Tuesday, December 29, authorised the signing of a draft free trade agreement between Pakistan and the Gulf Cooperation Council (GCC). The Saudi minister of industry and mineral resources, or a person he names, may sign it. Pakistan's Special Investment Facilitation Council (SIFC) welcomed the decision as an important step for trade and regional economic integration. It said Pakistani textiles, farm products and medicines, among other goods, would gain preferential access to Gulf markets. The SIFC also said it had helped to speed up both this agreement and an investment treaty with Saudi Arabia. The report gave no date for the signing and no details of tariff cuts.",
+      "whyItMatters": "Pakistan often speaks of moving from political friendship to economic partnership, and this is a concrete example. Use it in answers on relations with the Muslim world, exports or economic diplomacy. Be exact about the stage: the signing has been authorised, but the report does not say that the agreement is signed or in force. A strong answer adds that market access helps only if Pakistan has competitive goods to sell.",
+      "urduNote": "سعودی کابینہ نے پاکستان اور خلیج تعاون کونسل کے درمیان آزاد تجارتی معاہدے کے مسودے پر دستخط کی اجازت دے دی ہے۔ ایس آئی ایف سی کے مطابق اس سے پاکستانی ٹیکسٹائل، زرعی اشیا اور ادویات کو خلیجی منڈیوں تک ترجیحی رسائی ملے گی۔ خبر میں دستخط کی تاریخ نہیں بتائی گئی۔",
+      "modelPoints": [
+        {
+          "point": "On December 29, 2026, the Saudi cabinet authorised the signing of a draft free trade agreement between Pakistan and the GCC.",
+          "why": "The central fact, stated at the correct stage.",
+          "alts": [
+            "Saudi Arabia's cabinet has allowed the Pakistan-GCC free trade agreement to be signed.",
+            "The Saudi government approved the signing of a trade deal between the Gulf Cooperation Council and Pakistan."
+          ],
+          "keyTerms": [
+            "Saudi"
+          ]
+        },
+        {
+          "point": "According to the SIFC, Pakistani textiles, agriculture and pharmaceuticals would get preferential access to Gulf markets.",
+          "why": "Names the sectors that may benefit.",
+          "alts": [
+            "Textiles, farm goods and medicines from Pakistan will enter GCC markets on better terms, the SIFC says.",
+            "The deal could help Pakistan export more textiles and medicines to the Gulf."
+          ],
+          "keyTerms": [
+            "textiles"
+          ]
+        },
+        {
+          "point": "The SIFC says it also helped to speed up a bilateral investment treaty with Saudi Arabia.",
+          "why": "Shows that trade and investment are moving together.",
+          "alts": [
+            "An investment treaty between Pakistan and Saudi Arabia is also being expedited, according to the SIFC.",
+            "Along with the trade deal, the SIFC worked on an investment treaty with Riyadh."
+          ],
+          "keyTerms": [
+            "investment treaty"
+          ]
+        },
+        {
+          "point": "The agreement could turn Pakistan's political goodwill in the Gulf into trade and investment.",
+          "why": "A ready analytical line on economic diplomacy.",
+          "alts": [
+            "Pakistan can use its friendly relations with Gulf states to increase trade.",
+            "The deal changes political friendship with the Gulf into economic benefit."
+          ],
+          "keyTerms": []
+        }
+      ]
+    },
+    {
+      "id": "unsafe-water-children",
+      "headline": "Unsafe water keeps killing children: nearly 53,000 under-fives die of diarrhoea each year, editorial says",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2648026/the-price-children-pay",
+      "syllabus": "Essay theme",
+      "topic": "Public health: safe water and sanitation",
+      "summary": "An Express Tribune editorial warns that dirty water is still killing people in Pakistan, above all children, and singles out Sindh. It says nearly 53,000 children under five die of diarrhoea every year. Citing Unicef, it adds that about 70 per cent of households drink water containing harmful bacteria. In cities, old and leaking pipes allow sewage to enter the supply, while many rural families depend on unprotected wells. Karachi and other large cities lack working treatment plants, so most sewage reaches the Arabian Sea untreated. Cholera, typhoid and hepatitis A and E are among the diseases that spread in this way. The editorial calls safe water a fundamental right and asks for steady investment in monitoring and treatment.",
+      "whyItMatters": "This theme fits essays on health, governance, children's rights and urban planning. Its strength is the clear chain of cause and effect: broken pipes, dirty water, disease, death. Remember that this is an editorial, so it argues a case. It does not name a source for the 53,000 figure, so write 'according to an Express Tribune editorial'. The 70 per cent figure is credited to Unicef.",
+      "urduNote": "اداریے کے مطابق پاکستان میں ہر سال پانچ سال سے کم عمر کے تقریباً 53 ہزار بچے اسہال سے جان کی بازی ہار جاتے ہیں۔ یونیسیف کے حوالے سے بتایا گیا کہ تقریباً 70 فیصد گھرانے جراثیم سے آلودہ پانی پیتے ہیں۔ پرانے پائپوں سے رسنے والا گندا پانی پینے کے پانی میں مل جاتا ہے۔",
+      "modelPoints": [
+        {
+          "point": "Nearly 53,000 children under five die of diarrhoea in Pakistan every year, according to an Express Tribune editorial.",
+          "why": "The human cost in one figure.",
+          "alts": [
+            "Diarrhoea kills about 53,000 young children each year in Pakistan.",
+            "Every year around 53,000 children below the age of five lose their lives to diarrhoea."
+          ],
+          "keyTerms": [
+            "53,000"
+          ]
+        },
+        {
+          "point": "About 70 per cent of Pakistani households drink water contaminated with bacteria, according to Unicef.",
+          "why": "Shows the scale, with a trusted source.",
+          "alts": [
+            "Unicef says 70 per cent of homes in Pakistan use unsafe drinking water.",
+            "Seven out of ten families, or 70 per cent, drink water that has bacteria in it."
+          ],
+          "keyTerms": [
+            "70"
+          ]
+        },
+        {
+          "point": "Old and leaking pipes in cities allow sewage to mix with drinking water.",
+          "why": "Explains the cause, not only the result.",
+          "alts": [
+            "Sewage enters the water supply because city pipes are old and broken.",
+            "Leakage in ageing pipelines mixes dirty sewage with clean water."
+          ],
+          "keyTerms": [
+            "sewage"
+          ]
+        },
+        {
+          "point": "Karachi and other major cities lack working treatment plants, so most sewage flows untreated into the Arabian Sea.",
+          "why": "Links public health with marine pollution.",
+          "alts": [
+            "Most of the sewage goes into the sea without treatment because plants in Karachi do not work.",
+            "Big cities have no functional wastewater treatment plants, and the Arabian Sea is polluted as a result."
+          ],
+          "keyTerms": [
+            "sea"
+          ]
+        },
+        {
+          "point": "The editorial calls safe water a fundamental right and urges steady investment in monitoring and treatment.",
+          "why": "A ready recommendation for your conclusion.",
+          "alts": [
+            "The government should invest regularly in water testing and treatment because clean water is a basic right.",
+            "Clean drinking water is a fundamental right, so the state must monitor and treat water."
+          ],
+          "keyTerms": [
+            "right"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "The open gate and the empty cart",
+    "passage": "When a neighbouring town opens its gates to your merchants, the day is worth celebrating. The drums, however, should not play for long. A gate helps only those who arrive with something to sell. The merchant whose cart is empty gains nothing from the widest road in the world.\n\nTrade agreements between nations work in much the same way. They lower taxes at the border and remove tiresome rules, and governments sign them with pride. Yet a signature creates an opportunity, not a result. Some countries have used such agreements to fill foreign shops with their goods. Others have signed similar papers and discovered, years later, that they were buying far more than they sold.\n\nThe difference lies mostly at home. Buyers abroad ask simple questions. Is the quality the same in every box? Will the goods arrive on the promised day? Is the food safe? A low tax answers none of these. The answers come from skilled workers, reliable power, honest inspection and manufacturers who are willing to learn what strangers want.\n\nPreparation of this kind is less exciting than a ceremony. It has no flags and few photographs. It asks officials to listen to small producers, and it asks producers to give up the comfort of selling the same thing in the same way. But a nation that does this quiet work need not fear the open gate. Opportunity is like rain: it falls on every field, but it feeds only the one that has been ploughed.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 250 words).",
+    "wordLimit": 82,
+    "keyIdeas": [
+      "Market access helps only those who have something to sell",
+      "Trade agreements create opportunities, not guaranteed results, and countries' experiences differ",
+      "Success depends on conditions at home: quality, reliability, safety, skills and power",
+      "Preparation is quiet, unglamorous work that demands change from officials and producers",
+      "A prepared nation benefits from open trade and need not fear it"
+    ],
+    "modelTitle": "Trade Agreements Reward the Prepared",
+    "modelPrecis": "Access to foreign markets benefits only nations with something to sell. Trade agreements reduce taxes and restrictions, but they offer opportunities rather than guaranteed success; some signatories have prospered, while others have merely imported more. The difference lies at home, in consistent quality, timely delivery, skilled labour, reliable power and a readiness to learn what buyers want. Such preparation is unglamorous and requires officials and producers to change their habits, but it enables a nation to profit from open trade without fear."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "Having been leaking for years, the city finally replaced the old pipes.",
+        "Leaking for years, the city finally replaced the old pipes.",
+        "The city finally replaced the old pipes, which had been leaking for years."
+      ],
+      "answerIndex": 2,
+      "explanation": "This is a dangling modifier. An opening phrase such as 'Leaking for years' describes the subject that follows it, so the first two sentences say that the city was leaking. The third puts the description next to 'pipes', where it belongs.",
+      "urdu": "جملے کے شروع کا فقرہ اپنے فوراً بعد آنے والے فاعل کی وضاحت کرتا ہے۔ پائپ رس رہے تھے، شہر نہیں، اس لیے وضاحت pipes کے ساتھ آنی چاہیے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "Safe drinking water should be ______ to every family, rich or poor.",
+      "options": [
+        "assessable",
+        "excessive",
+        "accessible"
+      ],
+      "answerIndex": 2,
+      "explanation": "'Accessible' means easy to reach or obtain. 'Assessable' means able to be measured or judged. 'Excessive' means too much.",
+      "urdu": "Accessible = قابلِ رسائی۔ Assessable = جس کا اندازہ لگایا جا سکے۔ Excessive = حد سے زیادہ۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "\"Years of patient talks with the Gulf states have finally borne fruit.\" What does 'bear fruit' mean?",
+      "options": [
+        "To produce good results",
+        "To increase farm exports",
+        "To become a heavy burden"
+      ],
+      "answerIndex": 0,
+      "explanation": "A tree that bears fruit rewards the person who cared for it. The idiom means that effort has led to success. The past participle is 'borne', not 'born'.",
+      "urdu": "Bear fruit = رنگ لانا، اچھا نتیجہ دینا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Many childhood illnesses result ______ drinking contaminated water.",
+      "options": [
+        "in",
+        "from",
+        "of"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Result from' points to the cause: illness results from dirty water. 'Result in' points to the effect: dirty water results in illness.",
+      "urdu": "Result from = کسی وجہ سے ہونا۔ Result in = کسی نتیجے کا سبب بننا۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "Balochistan is ______ largest province of Pakistan by area.",
+      "options": [
+        "a",
+        "no article",
+        "the"
+      ],
+      "answerIndex": 2,
+      "explanation": "Superlatives such as 'largest', 'best' and 'most important' take 'the' when they single out one thing from a group.",
+      "urdu": "Superlative (largest, best) سے پہلے the آتا ہے، کیونکہ یہ گروہ میں سے کسی ایک خاص چیز کی بات کرتا ہے۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "militancy",
+      "pos": "noun",
+      "meaning": "The use of violence by armed groups to reach political or religious aims.",
+      "urdu": "عسکریت پسندی",
+      "storyId": "security-report-2026",
+      "inNews": "The report says Governor's Rule did not bring the lasting fall in militancy that was expected in Khyber Pakhtunkhwa.",
+      "useIn": "Pakistan Affairs answers on internal security: introduction or causes.",
+      "example": "Militancy cannot be defeated by force alone; it also demands justice, jobs and good governance.",
+      "collocations": [
+        "rise in militancy",
+        "curb militancy",
+        "root causes of militancy"
+      ],
+      "confuse": "'Militancy' is the problem; a 'militant' is a person."
+    },
+    {
+      "word": "deteriorate",
+      "pos": "verb",
+      "meaning": "To become worse over time.",
+      "urdu": "بگڑنا / خراب ہونا",
+      "storyId": "security-report-2026",
+      "inNews": "Balochistan's security grew much worse in 2026, with deaths more than doubling.",
+      "useIn": "Any answer that describes a worsening trend: security, economy or the environment.",
+      "example": "Law and order deteriorates when citizens lose faith in the courts and the police.",
+      "collocations": [
+        "deteriorate rapidly",
+        "deteriorating security situation",
+        "relations deteriorate"
+      ],
+      "confuse": "Do not write 'deteriorate worse'; the verb already means to get worse."
+    },
+    {
+      "word": "sustained",
+      "pos": "adjective",
+      "meaning": "Continuing at the same level for a long time.",
+      "urdu": "مسلسل / پائیدار",
+      "storyId": "security-report-2026",
+      "inNews": "The expected sustained drop in violence did not come after Governor's Rule was imposed in KP.",
+      "useIn": "Recommendations in any essay: asking for long-term effort.",
+      "example": "Only sustained investment in education can break the cycle of poverty and extremism.",
+      "collocations": [
+        "sustained effort",
+        "sustained growth",
+        "sustained decline"
+      ],
+      "confuse": "'Sustained' means continued; 'sustainable' means able to continue without harm."
+    },
+    {
+      "word": "input cost",
+      "pos": "phrase",
+      "meaning": "The money a producer spends on things needed for production, such as power and raw materials.",
+      "urdu": "پیداواری لاگت",
+      "storyId": "industrial-power-tariff",
+      "inNews": "Cheaper electricity lowers one of the main costs that factories face.",
+      "useIn": "Economy answers: explaining weak exports or high food prices.",
+      "example": "High input costs make Pakistani goods more expensive than those of regional competitors.",
+      "collocations": [
+        "reduce input costs",
+        "rising input costs",
+        "agricultural input costs"
+      ]
+    },
+    {
+      "word": "export-led",
+      "pos": "adjective",
+      "meaning": "Driven mainly by selling goods and services to other countries.",
+      "urdu": "برآمدات پر مبنی",
+      "storyId": "industrial-power-tariff",
+      "inNews": "The new power rate is meant to help factories sell more abroad.",
+      "useIn": "Essay on the economy: solutions and conclusion.",
+      "example": "Pakistan needs export-led growth instead of repeated borrowing to pay for its imports.",
+      "collocations": [
+        "export-led growth",
+        "export-led economy",
+        "export-led strategy"
+      ],
+      "confuse": "Keep the hyphen when it comes before a noun."
+    },
+    {
+      "word": "renegotiate",
+      "pos": "verb",
+      "meaning": "To discuss an agreement again in order to change its terms.",
+      "urdu": "دوبارہ مذاکرات کرنا",
+      "storyId": "industrial-power-tariff",
+      "inNews": "The power minister gave part of the credit to revised agreements with independent power producers.",
+      "useIn": "Economy or foreign policy answers: debts, contracts and treaties.",
+      "example": "The government renegotiated costly power contracts to reduce the burden on consumers.",
+      "collocations": [
+        "renegotiate a contract",
+        "renegotiate the terms",
+        "renegotiate debt"
+      ]
+    },
+    {
+      "word": "goodwill",
+      "pos": "noun",
+      "meaning": "Friendly and helpful feelings between people or countries.",
+      "urdu": "خیر سگالی",
+      "storyId": "gcc-trade-deal",
+      "inNews": "The SIFC said the step turns political goodwill into trade and investment.",
+      "useIn": "Foreign policy answers: relations with friendly states.",
+      "example": "Goodwill between governments means little unless it leads to trade, investment and jobs.",
+      "collocations": [
+        "political goodwill",
+        "goodwill gesture",
+        "build goodwill"
+      ],
+      "confuse": "Write it as one word. It is uncountable, so do not say 'goodwills'."
+    },
+    {
+      "word": "expedite",
+      "pos": "verb",
+      "meaning": "To make something happen faster.",
+      "urdu": "تیز کرنا / جلد نمٹانا",
+      "storyId": "gcc-trade-deal",
+      "inNews": "The SIFC said it had helped to speed up the trade agreement and an investment treaty.",
+      "useIn": "Governance answers: recommendations on courts, projects and approvals.",
+      "example": "Special courts were set up to expedite the trial of corruption cases.",
+      "collocations": [
+        "expedite the process",
+        "expedite approval",
+        "expedite reforms"
+      ],
+      "confuse": "Do not write 'expedite quickly'; speed is already in the meaning."
+    },
+    {
+      "word": "contaminated",
+      "pos": "adjective",
+      "meaning": "Made dirty or harmful by germs, chemicals or waste.",
+      "urdu": "آلودہ",
+      "storyId": "unsafe-water-children",
+      "inNews": "According to Unicef, about 70 per cent of households drink water with harmful bacteria in it.",
+      "useIn": "Essays on health, water or the environment: causes of disease.",
+      "example": "Contaminated water spreads typhoid and cholera in poor and crowded districts.",
+      "collocations": [
+        "contaminated water",
+        "contaminated food",
+        "heavily contaminated"
+      ],
+      "confuse": "'Polluted' is used mostly for air, rivers and seas; 'contaminated' suits food, water supply and blood."
+    },
+    {
+      "word": "sanitation",
+      "pos": "noun",
+      "meaning": "Systems that keep places clean and healthy, especially toilets, drains and waste removal.",
+      "urdu": "صفائی اور نکاسیٔ آب کا نظام",
+      "storyId": "unsafe-water-children",
+      "inNews": "The editorial says basic sanitation, like clean water, is a fundamental right.",
+      "useIn": "Essays on public health, urban planning or poverty: solutions.",
+      "example": "Investment in sanitation saves more lives than many expensive hospitals.",
+      "collocations": [
+        "basic sanitation",
+        "poor sanitation",
+        "water and sanitation"
+      ],
+      "confuse": "'Sanitation' is the public system; 'hygiene' is personal cleanliness."
+    }
+  ]
+}
