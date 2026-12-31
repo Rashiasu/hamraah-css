@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-31",
+  "brief": [
+    {
+      "id": "agriculture-15-year-plan",
+      "headline": "National Assembly committee calls for a 15-year national plan to revive agriculture",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2054676",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Agriculture: long-term policy and research",
+      "summary": "The National Assembly's committee on national food security, chaired by Syed Hussain Tariq, met on Tuesday, December 29. It recommended a 15-year National Agriculture Development Plan. Members said farm policy should stay consistent instead of changing every year, and asked for a roadmap with targets, timelines and a way to carry it out. They also want research centres in the regions where each crop is mainly grown. The food security minister said the Pakistan Agricultural Research Council (PARC) is being restructured. The committee was also told about the Hafizabad wheat scandal: the government puts the loss at Rs6 billion, 33 people have been arrested, and the Federal Investigation Agency (FIA) is investigating.",
+      "whyItMatters": "Most answers on agriculture list problems such as water, seed and credit. This story lets you add a deeper one: policy that changes too often. Remember that the plan is only a committee's recommendation; the report does not say that the government has adopted or funded it. The wheat case is still under investigation, so write 'alleged' and avoid naming anyone as guilty.",
+      "urduNote": "قومی اسمبلی کی کمیٹی برائے غذائی تحفظ نے زراعت کی بحالی کے لیے 15 سالہ قومی منصوبے کی سفارش کی ہے۔ کمیٹی کا کہنا ہے کہ زرعی پالیسی ہر سال بدلنے کے بجائے مستقل ہونی چاہیے اور تحقیقی مراکز انہی علاقوں میں بننے چاہییں جہاں متعلقہ فصل زیادہ اگتی ہے۔ یہ ابھی صرف سفارش ہے، حکومت کا فیصلہ نہیں۔",
+      "modelPoints": [
+        {
+          "point": "A National Assembly committee has recommended a 15-year National Agriculture Development Plan.",
+          "why": "The central fact, stated as a recommendation.",
+          "alts": [
+            "Parliament's food security committee wants a long-term plan of 15 years for farming.",
+            "MNAs proposed a 15-year plan to modernise agriculture in Pakistan."
+          ],
+          "keyTerms": [
+            "15"
+          ]
+        },
+        {
+          "point": "The committee wants farm policy to stay consistent instead of changing every year.",
+          "why": "Names a root cause that many students miss.",
+          "alts": [
+            "Agriculture needs policy continuity, not new experiments each year.",
+            "Members said that frequent policy changes should stop and farm policies should continue for the long term."
+          ],
+          "keyTerms": []
+        },
+        {
+          "point": "It asked for a roadmap with clear targets, timelines and a system for implementation.",
+          "why": "Useful for the 'way forward' part of an answer.",
+          "alts": [
+            "The plan should have targets, deadlines and a method to carry it out.",
+            "A clear roadmap with timelines is needed so that the farm plan is really implemented."
+          ],
+          "keyTerms": [
+            "targets"
+          ]
+        },
+        {
+          "point": "Research centres should be set up in the regions where each crop is mainly grown.",
+          "why": "A specific, practical reform you can recommend.",
+          "alts": [
+            "The committee wants crop research to be done in the areas that grow the crop.",
+            "Agricultural research should be region-specific so that it helps local farmers."
+          ],
+          "keyTerms": [
+            "research"
+          ]
+        },
+        {
+          "point": "The government puts the loss in the Hafizabad wheat scandal at Rs6 billion, and 33 people have been arrested.",
+          "why": "Fresh evidence of weak governance in food storage.",
+          "alts": [
+            "The Hafizabad wheat case caused a loss of Rs6 billion, according to the government.",
+            "33 people were arrested in the Rs6 billion wheat scandal that the FIA is investigating."
+          ],
+          "keyTerms": [
+            "6 billion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity-task-force",
+      "headline": "New Cybersecurity Task Force holds first meeting as banking apps face disruption",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2648168/cybersecurity-task-force-urges-public-to-exercise-caution-as-it-holds-first-meeting",
+      "syllabus": "Current Affairs",
+      "topic": "Technology and security: cybersecurity",
+      "summary": "Pakistan's new Cybersecurity Task Force held its first meeting in Islamabad on Wednesday, December 30, hours after Prime Minister Shehbaz Sharif formed it. IT Minister Shaza Fatima Khawaja chaired the meeting. The State Bank, the telecom regulator and the defence ministry were among those represented. It came as banking and wallet services, including Easypaisa and JazzCash, suffered long disruptions amid fears of cyberattacks. The state minister for finance said deposits were secure and asked people not to panic. The task force finalised a strategic plan and treated cybersecurity as a national security matter. The IT ministry warned that attackers increasingly use artificial intelligence to find weak points. Citizens were advised to use two-factor authentication and never share one-time passwords.",
+      "whyItMatters": "This is a strong local example for questions on non-traditional security, digital Pakistan or artificial intelligence. It shows that a cashless economy depends on trust as much as on technology. Be careful with your wording: the report describes disruptions amid fears of attacks, so do not write that banks were robbed. A good answer adds that a new body matters only if its plan is carried out.",
+      "urduNote": "وزیراعظم کی قائم کردہ سائبر سکیورٹی ٹاسک فورس کا پہلا اجلاس 30 دسمبر کو اسلام آباد میں ہوا۔ سائبر حملوں کے خدشات کے دوران ایزی پیسہ اور جاز کیش سمیت ڈیجیٹل خدمات متاثر رہیں۔ حکومت کے مطابق لوگوں کی رقم محفوظ ہے۔ شہریوں کو مشورہ دیا گیا کہ اپنا او ٹی پی یا پاس ورڈ کسی کو نہ بتائیں۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan's new Cybersecurity Task Force held its first meeting on December 30, 2026, chaired by IT Minister Shaza Fatima Khawaja.",
+          "why": "The central fact, with date and name.",
+          "alts": [
+            "The prime minister formed a cybersecurity task force and it met for the first time on December 30.",
+            "The IT minister led the first meeting of the national task force on cybersecurity."
+          ],
+          "keyTerms": [
+            "task force"
+          ]
+        },
+        {
+          "point": "Digital services, including Easypaisa and JazzCash, faced long disruptions amid fears of cyberattacks.",
+          "why": "Shows how cyber threats touch ordinary people.",
+          "alts": [
+            "People could not use mobile wallets such as Easypaisa and JazzCash properly because of cyberattack fears.",
+            "Banking apps and wallets like JazzCash and Easypaisa were disrupted for a long time."
+          ],
+          "keyTerms": [
+            "Easypaisa"
+          ]
+        },
+        {
+          "point": "The government now treats cybersecurity as a matter of national security.",
+          "why": "Links technology with non-traditional security.",
+          "alts": [
+            "Cybersecurity is seen as part of national security by the task force.",
+            "Protecting computer systems is now considered a national security issue in Pakistan."
+          ],
+          "keyTerms": [
+            "national security"
+          ]
+        },
+        {
+          "point": "The IT ministry warned that attackers increasingly use artificial intelligence to find weaknesses in systems.",
+          "why": "Connects two popular exam themes: AI and security.",
+          "alts": [
+            "Hackers are using AI to find weak points and get past security controls.",
+            "According to the ministry, artificial intelligence is making cyberattacks more dangerous."
+          ],
+          "keyTerms": [
+            "artificial intelligence"
+          ]
+        },
+        {
+          "point": "The federal cabinet has approved an information security framework that sets basic security controls for public institutions.",
+          "why": "A policy step to mention, then test against implementation.",
+          "alts": [
+            "Public institutions must follow basic controls under the Pakistan Information Security Framework (PISF).",
+            "The cabinet approved the PISF, which gives minimum security rules for government bodies."
+          ],
+          "keyTerms": [
+            "framework"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spain-migrant-deaths",
+      "headline": "More than 5,700 migrants died trying to reach Spain in 2026, says rights group",
+      "source": "Dawn (AFP)",
+      "url": "https://www.dawn.com/news/2054693",
+      "syllabus": "Current Affairs",
+      "topic": "Migration: irregular routes and human rights",
+      "summary": "The Spanish rights group Caminando Fronteras (Walking Borders) says 5,735 migrants died trying to reach Spain in 2026, counting up to December 15. In 2025 it recorded 3,090 deaths. Most of this year's victims, 3,893, died on the Atlantic route from West Africa to the Canary Islands. On the route from The Gambia alone, deaths jumped from 160 to 2,704. More patrols off Senegal, Mauritania and Morocco have pushed departures further south, which makes the voyage longer. Boats sometimes carry more than 200 people, so one accident can take many lives. Spain's interior ministry says 29,081 people reached the Canary Islands by November 30, up from 16,807 in the same period of 2025.",
+      "whyItMatters": "The key lesson is about cause and effect: stricter patrols in one place did not end the journeys but moved them to a longer route. Use this in essays on migration, human rights or global inequality, and link it to Pakistan's own losses at sea. Name Caminando Fronteras as the source of the death figures, because deaths at sea are difficult to count.",
+      "urduNote": "ہسپانوی تنظیم کامیناندو فرونتیراس کے مطابق 2026 میں 15 دسمبر تک اسپین پہنچنے کی کوشش میں 5,735 تارکینِ وطن ہلاک ہوئے، جبکہ 2025 میں یہ تعداد 3,090 تھی۔ بعض ملکوں کے ساحلوں پر گشت بڑھنے سے کشتیاں مزید جنوب سے روانہ ہونے لگیں، جس سے سمندری سفر اور لمبا ہو گیا۔",
+      "modelPoints": [
+        {
+          "point": "Caminando Fronteras says 5,735 migrants died trying to reach Spain in 2026, up to December 15.",
+          "why": "The headline figure, with its source and cut-off date.",
+          "alts": [
+            "A Spanish rights group counted 5,735 migrant deaths on the way to Spain this year.",
+            "5,735 people died this year while trying to get to Spain, according to Walking Borders."
+          ],
+          "keyTerms": [
+            "5,735"
+          ]
+        },
+        {
+          "point": "The death toll nearly doubled from 3,090 in 2025.",
+          "why": "Gives you a trend, not just one number.",
+          "alts": [
+            "Only 3,090 migrants died in 2025, so deaths have almost doubled in a year.",
+            "Deaths rose sharply compared with 3,090 last year."
+          ],
+          "keyTerms": [
+            "3,090"
+          ]
+        },
+        {
+          "point": "Most victims, 3,893, died on the Atlantic route from West Africa to the Canary Islands.",
+          "why": "Shows where the danger is greatest.",
+          "alts": [
+            "3,893 people died while crossing the Atlantic to the Canary Islands.",
+            "The route from West Africa to the Canaries was the deadliest, with 3,893 deaths."
+          ],
+          "keyTerms": [
+            "3,893"
+          ]
+        },
+        {
+          "point": "More patrols off Senegal, Mauritania and Morocco pushed migrants to leave from further south, making the voyage longer.",
+          "why": "The best analytical point: control can shift a problem instead of solving it.",
+          "alts": [
+            "Because of stricter patrols, boats now start from The Gambia and Guinea and travel a longer distance.",
+            "Increased patrols did not stop migration; they moved it to longer sea routes."
+          ],
+          "keyTerms": [
+            "patrols"
+          ]
+        },
+        {
+          "point": "Arrivals in the Canary Islands rose to 29,081 by November 30, from 16,807 in the same period of 2025.",
+          "why": "Shows that the danger has not stopped people from travelling.",
+          "alts": [
+            "29,081 migrants reached the Canary Islands this year, far more than last year.",
+            "The number of people arriving in the Canaries increased from 16,807 to 29,081."
+          ],
+          "keyTerms": [
+            "29,081"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sudan-civil-war",
+      "headline": "Sudan's war is in its fourth year and children are paying the price, editorial says",
+      "source": "Dawn (editorial)",
+      "url": "https://www.dawn.com/news/2054707",
+      "syllabus": "Current Affairs",
+      "topic": "Conflict and humanitarian crisis: Sudan",
+      "summary": "A Dawn editorial calls for a stronger effort to end Sudan's civil war, which began in April 2023. The army is fighting the paramilitary Rapid Support Forces (RSF). The war has killed tens of thousands of people and driven millions from their homes. In the first half of 2026, Unicef and its partners treated nearly 175,000 children for severe acute malnutrition. Last week Pakistan and five other Muslim states expressed concern about fighting near the Ethiopian border. Sudan accuses the RSF of attacking from Ethiopian soil, which Ethiopia denies. The editorial wants outside powers to stop sending arms and money, relief agencies to have free access, and civilians to have a decisive say in any settlement.",
+      "whyItMatters": "Sudan is useful for questions on the Muslim world, the role of the OIC and the African Union, and the failure of the world to stop civil wars. It shows how outside support can keep a war alive. Separate fact from opinion in your answer: the figures are reported facts, while the calls for action are the newspaper's view.",
+      "urduNote": "سوڈان میں فوج اور نیم فوجی تنظیم آر ایس ایف کے درمیان جنگ اپریل 2023 سے جاری ہے۔ اس سال کے پہلے چھ ماہ میں تقریباً 175,000 بچوں کا شدید غذائی قلت کا علاج کیا گیا۔ اداریے کا مطالبہ ہے کہ بیرونی طاقتیں اسلحہ اور پیسہ دینا بند کریں اور امداد کو بلا رکاوٹ پہنچنے دیا جائے۔",
+      "modelPoints": [
+        {
+          "point": "Sudan's civil war between the army and the Rapid Support Forces began in April 2023.",
+          "why": "The basic background that every answer needs.",
+          "alts": [
+            "The Sudanese army and the paramilitary RSF have been fighting since April 2023.",
+            "The war in Sudan started in 2023 and is now in its fourth year."
+          ],
+          "keyTerms": [
+            "2023"
+          ]
+        },
+        {
+          "point": "Nearly 175,000 children were treated for severe acute malnutrition in Sudan in the first half of 2026.",
+          "why": "The strongest figure on the human cost.",
+          "alts": [
+            "Unicef and its partners treated about 175,000 badly malnourished children in six months.",
+            "In the first six months of 2026, 175,000 Sudanese children needed treatment for severe hunger."
+          ],
+          "keyTerms": [
+            "175,000"
+          ]
+        },
+        {
+          "point": "The war has killed tens of thousands of people and displaced millions.",
+          "why": "Shows the scale in one line.",
+          "alts": [
+            "Millions of Sudanese have left their homes and tens of thousands have died.",
+            "Tens of thousands are dead and millions are homeless because of the war in Sudan."
+          ],
+          "keyTerms": [
+            "millions"
+          ]
+        },
+        {
+          "point": "The editorial says outside powers should stop giving arms, money and other support to both sides.",
+          "why": "Explains why the war continues and what could end it.",
+          "alts": [
+            "Foreign countries must stop sending weapons and funds to the warring parties in Sudan.",
+            "The war will be easier to end if external actors stop arming the two sides."
+          ],
+          "keyTerms": [
+            "arms"
+          ]
+        },
+        {
+          "point": "Any peace settlement should give Sudanese civilians a decisive say and relief agencies free access.",
+          "why": "A balanced way forward for your conclusion.",
+          "alts": [
+            "Civilians, not only generals, should decide Sudan's future, and aid must reach people.",
+            "Aid groups need unhindered access and civilian representatives must have a real role in peace talks."
+          ],
+          "keyTerms": [
+            "civilians"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "The war nobody watches",
+    "passage": "Some wars are fought in front of the whole world, and others are fought in the dark. The difference has little to do with the number of the dead. It depends on whether the cameras can reach the place, whether powerful nations have interests there, and whether the victims resemble the people who are watching.\n\nA war that is not watched does not hurt less. Its children are just as hungry and its hospitals just as empty. Yet the consequences of neglect are real. Relief funds follow public feeling, and public feeling follows the news. When the reporters leave, the donations shrink, the kitchens close, and those who sell weapons go on with their trade, undisturbed by awkward questions.\n\nIt may be said that human sympathy is limited, and that nobody can mourn for every tragedy at once. This is true. But it is precisely because feeling is uncertain that the world created laws and institutions. A court does not ask whether a victim is famous. A relief agency should not have to wait until a photograph moves the public to tears. Rules exist to do steadily what the heart does only now and then.\n\nThe duty of governments, therefore, is to fund and protect such institutions in quiet times as well as in moments of outrage. The duty of citizens is smaller but no less important: to remain curious about places that have slipped from the headlines. Silence is the best friend of cruelty, and attention, even from far away, is the beginning of help.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 255 words).",
+    "wordLimit": 84,
+    "keyIdeas": [
+      "Attention to a war depends on access, interests and resemblance, not on the scale of suffering",
+      "Neglect has real effects: aid shrinks and arms sellers go unquestioned",
+      "Human sympathy is naturally limited and uneven",
+      "Laws and institutions exist to act steadily where feeling fails",
+      "Governments must support institutions always, and citizens must stay curious"
+    ],
+    "modelTitle": "Forgotten Wars and the Need for Steady Institutions",
+    "modelPrecis": "Wars attract attention according to media access, great-power interests and the victims' likeness to the audience, not the scale of suffering. Neglect does real harm: aid declines while arms dealers escape scrutiny. Since human sympathy is naturally limited and irregular, laws and institutions are needed to help all victims consistently. Governments should therefore support these institutions at all times, not merely during public outrage, and citizens should stay interested in forgotten conflicts, because silence encourages cruelty whereas attention is the first step towards help."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "One of the boats were carrying more than 200 people.",
+        "One of the boats was carrying more than 200 people.",
+        "One of the boat was carrying more than 200 people."
+      ],
+      "answerIndex": 1,
+      "explanation": "After 'one of the', the noun is plural but the verb is singular, because the real subject is 'one': one of the boats was carrying.",
+      "urdu": "One of the کے بعد اسم جمع (boats) اور فعل واحد (was) آتا ہے، کیونکہ اصل فاعل one ہے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "Strong passwords help to ______ hackers from entering your account.",
+      "options": [
+        "prevent",
+        "protect",
+        "provide"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Prevent someone from doing something' means to stop them. 'Protect' means to keep someone safe, so you protect the account but prevent the hackers. 'Provide' means to give.",
+      "urdu": "Prevent = روکنا۔ Protect = حفاظت کرنا۔ Provide = فراہم کرنا۔ ہیکر کو روکا جاتا ہے، اکاؤنٹ کی حفاظت کی جاتی ہے۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "\"Better inspection would have nipped the wheat scandal in the bud.\" What does 'nip in the bud' mean?",
+      "options": [
+        "To hide something from the public",
+        "To punish someone very severely",
+        "To stop a problem at an early stage"
+      ],
+      "answerIndex": 2,
+      "explanation": "A bud that is cut never becomes a flower. In the same way, a problem that is nipped in the bud is stopped before it can grow. Write 'bud', not 'butt'.",
+      "urdu": "Nip in the bud = کسی مسئلے کو شروع ہی میں ختم کر دینا۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Small farmers are struggling to cope ______ rising costs.",
+      "options": [
+        "with",
+        "to",
+        "against"
+      ],
+      "answerIndex": 0,
+      "explanation": "The verb 'cope' is followed by 'with': cope with costs, stress or change. Do not write 'cope up with', which is a common mistake.",
+      "urdu": "Cope کے ساتھ with آتا ہے۔ Cope up with غلط ہے۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "The rescue team reached the boat within ______ hour of the call.",
+      "options": [
+        "an",
+        "a",
+        "no article"
+      ],
+      "answerIndex": 0,
+      "explanation": "The choice between 'a' and 'an' depends on sound, not spelling. The 'h' in 'hour' is silent, so the word begins with a vowel sound and takes 'an'. Compare 'a hospital', where the 'h' is heard.",
+      "urdu": "A یا an کا انتخاب آواز سے ہوتا ہے۔ Hour میں h خاموش ہے، اس لیے an hour، جبکہ hospital میں h بولی جاتی ہے، اس لیے a hospital۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "continuity",
+      "pos": "noun",
+      "meaning": "The state of going on steadily without sudden breaks or changes.",
+      "urdu": "تسلسل",
+      "storyId": "agriculture-15-year-plan",
+      "inNews": "Members of the committee want farm policies to carry on steadily instead of changing each year.",
+      "useIn": "Essay on governance or the economy: causes of policy failure.",
+      "example": "Without continuity of policy, even a good reform dies when the government changes.",
+      "collocations": [
+        "policy continuity",
+        "ensure continuity",
+        "lack of continuity"
+      ],
+      "confuse": "'Continuity' is a steady state; 'continuation' is the act of going on with one thing."
+    },
+    {
+      "word": "roadmap",
+      "pos": "noun",
+      "meaning": "A clear plan that shows the steps towards a goal.",
+      "urdu": "لائحۂ عمل",
+      "storyId": "agriculture-15-year-plan",
+      "inNews": "The committee asked for a plan with targets and deadlines, not only good intentions.",
+      "useIn": "The 'way forward' section of any Current Affairs or Pakistan Affairs answer.",
+      "example": "Pakistan needs a clear roadmap for farm reform, with targets that parliament can check each year.",
+      "collocations": [
+        "a clear roadmap",
+        "roadmap for reform",
+        "draw up a roadmap"
+      ]
+    },
+    {
+      "word": "restructure",
+      "pos": "verb",
+      "meaning": "To change the way an organisation or system is arranged so that it works better.",
+      "urdu": "تنظیمِ نو کرنا",
+      "storyId": "agriculture-15-year-plan",
+      "inNews": "The minister said that the country's main farm research council is being reorganised.",
+      "useIn": "Answers on public sector reform, state enterprises or debt.",
+      "example": "The government must restructure loss-making public bodies before it asks citizens for more taxes.",
+      "collocations": [
+        "restructure an organisation",
+        "restructure debt",
+        "restructuring plan"
+      ]
+    },
+    {
+      "word": "outage",
+      "pos": "noun",
+      "meaning": "A period when a service such as electricity or the internet is not working.",
+      "urdu": "تعطل / بندش",
+      "storyId": "cybersecurity-task-force",
+      "inNews": "Mobile wallets stopped working properly for a long time, which left users worried.",
+      "useIn": "Essay on digital Pakistan: risks of depending on technology.",
+      "example": "A single outage in the banking system can shake public trust in a cashless economy.",
+      "collocations": [
+        "power outage",
+        "internet outage",
+        "a prolonged outage"
+      ],
+      "confuse": "'Outage' is about a service that stops; 'outrage' is great anger."
+    },
+    {
+      "word": "baseline",
+      "pos": "noun",
+      "meaning": "A basic level used as a starting point or a minimum standard.",
+      "urdu": "بنیادی معیار",
+      "storyId": "cybersecurity-task-force",
+      "inNews": "The security framework sets the minimum controls that public institutions must have.",
+      "useIn": "Answers on policy and governance: setting or measuring standards.",
+      "example": "A reliable census gives planners a baseline against which progress can be measured.",
+      "collocations": [
+        "baseline data",
+        "baseline standard",
+        "set a baseline"
+      ]
+    },
+    {
+      "word": "perilous",
+      "pos": "adjective",
+      "meaning": "Very dangerous.",
+      "urdu": "پُرخطر",
+      "storyId": "spain-migrant-deaths",
+      "inNews": "Migrants are taking a longer and more dangerous sea route to the Canary Islands.",
+      "useIn": "Essay on migration or human smuggling: describing the journey.",
+      "example": "Poverty and false promises push young men into perilous journeys across the sea.",
+      "collocations": [
+        "a perilous journey",
+        "a perilous situation",
+        "perilous conditions"
+      ]
+    },
+    {
+      "word": "divert",
+      "pos": "verb",
+      "meaning": "To make something move in a different direction or be used for a different purpose.",
+      "urdu": "رُخ موڑنا",
+      "storyId": "spain-migrant-deaths",
+      "inNews": "Extra patrols moved the boats to other starting points instead of ending the journeys.",
+      "useIn": "Answers on public spending, water or migration.",
+      "example": "Money diverted from schools to prestige projects weakens a nation's future.",
+      "collocations": [
+        "divert funds",
+        "divert attention",
+        "divert water"
+      ],
+      "confuse": "'Divert' means to turn aside; 'avert' means to prevent."
+    },
+    {
+      "word": "malnutrition",
+      "pos": "noun",
+      "meaning": "Poor health caused by not having enough food or the right kind of food.",
+      "urdu": "غذائی قلت",
+      "storyId": "sudan-civil-war",
+      "inNews": "Large numbers of Sudanese children needed treatment because they had been without proper food.",
+      "useIn": "Answers on health, poverty and food security.",
+      "example": "Malnutrition in early childhood reduces a person's ability to learn and earn for life.",
+      "collocations": [
+        "severe malnutrition",
+        "child malnutrition",
+        "suffer from malnutrition"
+      ],
+      "confuse": "'Hunger' is the lack of food; 'malnutrition' also covers a poor diet."
+    },
+    {
+      "word": "unhindered",
+      "pos": "adjective",
+      "meaning": "Not blocked or slowed by anything.",
+      "urdu": "بلا رکاوٹ",
+      "storyId": "sudan-civil-war",
+      "inNews": "The editorial says that aid workers must be able to reach people freely.",
+      "useIn": "Answers on conflict: demands for humanitarian access.",
+      "example": "International law requires warring parties to allow unhindered access to food and medicine.",
+      "collocations": [
+        "unhindered access",
+        "unhindered flow",
+        "unhindered movement"
+      ]
+    },
+    {
+      "word": "paramilitary",
+      "pos": "adjective",
+      "meaning": "Organised like an army but not part of the regular army.",
+      "urdu": "نیم فوجی",
+      "storyId": "sudan-civil-war",
+      "inNews": "One side in Sudan's war is an armed force that is separate from the national army.",
+      "useIn": "Current Affairs answers on civil wars and internal security.",
+      "example": "A state weakens itself when it allows a paramilitary force to grow as strong as its own army.",
+      "collocations": [
+        "paramilitary force",
+        "paramilitary group",
+        "paramilitary troops"
+      ],
+      "confuse": "It has no hyphen: 'paramilitary', not 'para-military'."
+    }
+  ]
+}
