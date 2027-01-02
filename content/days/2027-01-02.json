@@ -1,0 +1,497 @@
+{
+  "date": "2027-01-02",
+  "brief": [
+    {
+      "id": "fbr-half-year-shortfall",
+      "headline": "FBR falls Rs487bn short of its half-year tax target, putting an IMF condition at risk",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2648348/fbr-misses-tax-target-by-rs487b",
+      "syllabus": "Pakistan Affairs",
+      "topic": "Economy: taxation and the IMF programme",
+      "summary": "The Federal Board of Revenue (FBR) collected Rs6.535 trillion from July to December, according to provisional figures. The target agreed with the IMF was Rs7.022 trillion, so the gap is Rs487 billion. Collection still rose 6 per cent over last year, but meeting the full-year target of Rs15.263 trillion needs growth of about 17 per cent. December was the fourth month in a row below target. Income tax fell short, while sales tax beat its goal. The FBR blames weak earnings in sectors such as banking, LNG and airlines. Because the target is a binding IMF condition, Pakistan would need a waiver from the IMF board to qualify for a $1 billion tranche.",
+      "whyItMatters": "Be exact: tax collection did not fall, it grew too slowly. That one distinction lifts an answer above the average. The story also shows a deeper problem. Agriculture drove recent growth, yet the report says it stays outside the tax net, so the economy can grow without tax revenue growing at the same speed. When revenue falls short, spending is usually cut, and health and education can suffer.",
+      "urduNote": "ایف بی آر نے جولائی سے دسمبر تک 6.535 ٹریلین روپے جمع کیے، جبکہ ہدف 7.022 ٹریلین روپے تھا، یعنی 487 ارب روپے کی کمی رہی۔ یاد رکھیں کہ ٹیکس وصولی کم نہیں ہوئی بلکہ 6 فیصد بڑھی ہے، مگر ہدف سے پیچھے رہ گئی۔ آئی ایم ایف کی ایک ارب ڈالر کی قسط کے لیے اب بورڈ سے رعایت (waiver) لینا پڑے گی۔",
+      "modelPoints": [
+        {
+          "point": "The FBR collected Rs6.535 trillion in July to December, Rs487 billion less than the target of Rs7.022 trillion.",
+          "why": "The central fact, with target and result.",
+          "alts": [
+            "The FBR missed its half-year tax target by Rs487 billion.",
+            "Tax collection in the first six months was 487bn rupees below the IMF target."
+          ],
+          "keyTerms": [
+            "487"
+          ]
+        },
+        {
+          "point": "Tax collection grew by 6 per cent, but the annual target needs growth of about 17 per cent.",
+          "why": "Shows that the problem is slow growth, not a fall.",
+          "alts": [
+            "Revenue rose only 6%, while around 17% is required for the full year.",
+            "The FBR collected 6 percent more than last year, but this is too slow to reach the yearly target."
+          ],
+          "keyTerms": [
+            "6"
+          ]
+        },
+        {
+          "point": "Pakistan would need a waiver from the IMF board to qualify for a $1 billion tranche.",
+          "why": "Links a domestic failure to its external cost.",
+          "alts": [
+            "Missing the target puts the next $1 billion IMF instalment at risk unless a waiver is given.",
+            "The IMF's executive board must excuse the missed target before Pakistan can get 1 billion dollars."
+          ],
+          "keyTerms": [
+            "waiver",
+            "IMF"
+          ]
+        },
+        {
+          "point": "Agriculture drove recent economic growth but remains outside the tax net.",
+          "why": "Gives the structural cause behind the shortfall.",
+          "alts": [
+            "Farming grew but it is hardly taxed, so revenue did not rise with the economy.",
+            "Growth came from agriculture, a sector that is not in the tax net."
+          ],
+          "keyTerms": [
+            "tax"
+          ]
+        },
+        {
+          "point": "The FBR blames the shortfall on weak earnings in sectors such as banking, LNG and airlines.",
+          "why": "Gives the official explanation, clearly attributed.",
+          "alts": [
+            "According to the FBR, lower bank profits and fewer LNG shipments reduced tax collection.",
+            "The tax authority says poor performance by banks and airlines caused the gap."
+          ],
+          "keyTerms": [
+            "FBR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pak-india-lists",
+      "headline": "Pakistan and India exchange lists of nuclear sites and prisoners despite tense ties",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
+      "syllabus": "Current Affairs",
+      "topic": "Pakistan-India relations: confidence-building measures",
+      "summary": "On January 1, Pakistan and India gave each other lists of their nuclear installations, as they have done every year since 1992. The practice comes from a 1988 agreement that bars each side from attacking the other's nuclear facilities. They also exchanged lists of prisoners under the 2008 Agreement on Consular Access, which requires this every January 1 and July 1. Pakistan named 252 Indian prisoners: 197 fishermen and 55 civilians. India named 487 people who are Pakistani or believed to be Pakistani: 432 civilians and 55 fishermen. Pakistan asked India to free and send home 85 prisoners who have finished their sentences and whose nationality is confirmed.",
+      "whyItMatters": "This is one of the best examples of a confidence-building measure, a topic examiners often ask about. Learn the two agreements and their years: 1988 for nuclear installations and 2008 for prisoners. You can argue that small, routine duties survive even when wider talks do not. For balance, add that exchanging lists does not by itself free anyone; people still wait in jail after finishing their sentences.",
+      "urduNote": "پاکستان اور بھارت نے یکم جنوری کو اپنی جوہری تنصیبات اور قیدیوں کی فہرستوں کا تبادلہ کیا۔ جوہری تنصیبات پر حملہ نہ کرنے کا معاہدہ 1988 میں ہوا تھا اور قیدیوں سے متعلق قونصلر رسائی کا معاہدہ 2008 میں۔ پاکستان نے مطالبہ کیا کہ سزا مکمل کرنے والے 85 قیدیوں کو رہا کر کے واپس بھیجا جائے۔",
+      "modelPoints": [
+        {
+          "point": "Pakistan and India exchanged lists of their nuclear installations on January 1, as they have done every year since 1992.",
+          "why": "The event, with proof that it is a lasting practice.",
+          "alts": [
+            "Both countries share lists of nuclear facilities every January 1.",
+            "The yearly exchange of nuclear lists between India and Pakistan has continued since 1992."
+          ],
+          "keyTerms": [
+            "nuclear"
+          ]
+        },
+        {
+          "point": "The exchange is based on a 1988 agreement that forbids attacks on each other's nuclear installations.",
+          "why": "The legal basis, with its year.",
+          "alts": [
+            "Under the 1988 agreement, neither side may attack the other's nuclear sites.",
+            "India and Pakistan agreed in 1988 not to strike each other's nuclear facilities."
+          ],
+          "keyTerms": [
+            "1988"
+          ]
+        },
+        {
+          "point": "Prisoner lists are exchanged every January 1 and July 1 under the 2008 Agreement on Consular Access.",
+          "why": "Names the second agreement and how often it applies.",
+          "alts": [
+            "The 2008 consular access agreement requires both countries to share lists of prisoners twice a year.",
+            "Twice a year India and Pakistan tell each other about prisoners, under a 2008 agreement."
+          ],
+          "keyTerms": [
+            "2008"
+          ]
+        },
+        {
+          "point": "Pakistan holds 252 listed Indian prisoners, while India listed 487 people as Pakistani or believed to be Pakistani.",
+          "why": "The figures from both sides, for a balanced answer.",
+          "alts": [
+            "There are 252 Indians in Pakistani custody and 487 prisoners on India's list.",
+            "India's list has 487 names and Pakistan's list has 252."
+          ],
+          "keyTerms": [
+            "252",
+            "487"
+          ]
+        },
+        {
+          "point": "Pakistan asked India to release 85 prisoners who have completed their sentences and whose nationality is confirmed.",
+          "why": "Shows the human issue that is still unsolved.",
+          "alts": [
+            "85 Pakistanis have finished their jail terms in India and Pakistan wants them sent home.",
+            "Pakistan demanded the return of 85 prisoners who have already served their sentences."
+          ],
+          "keyTerms": [
+            "85"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iran-regional-meeting",
+      "headline": "Iran to host Pakistan and four other regional states for talks on security",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2648426/iran-to-host-foreign-ministers-of-pakistan-and-five-other-regional-countries-in-coming-days-baqaei",
+      "syllabus": "Current Affairs",
+      "topic": "Middle East: regional security and diplomacy",
+      "summary": "Iran says it will host foreign ministers from the region in the coming days. Foreign Ministry spokesperson Esmaeil Baqaei said the ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar are expected in Tehran. The stated aims are to continue dialogue within the region, build mutual trust and deal with shared threats. Baqaei said security and economic development in West Asia, above all in the Persian Gulf and the Sea of Oman, are linked. In his view, lasting security needs all the countries of the region to take part, without harmful interference from foreign powers. Separate bilateral meetings are also planned. The talks come while Iran remains in conflict with the United States.",
+      "whyItMatters": "Use this in answers on Middle East security or Pakistan's foreign policy. It raises a classic question: should a region's security be managed by its own states or by outside powers? Present the idea of home-grown security as Iran's position, not as an agreed fact, since Gulf states may see it differently. The meeting had only been announced when this was reported, so do not write about results yet.",
+      "urduNote": "ایران نے اعلان کیا ہے کہ آنے والے دنوں میں پاکستان، ترکیہ، مصر، سعودی عرب اور قطر کے وزرائے خارجہ کی تہران آمد متوقع ہے۔ مقصد باہمی اعتماد بڑھانا اور مشترکہ خطرات پر بات کرنا ہے۔ ایران کا مؤقف ہے کہ خطے کی سلامتی خطے کے ممالک کو خود سنبھالنی چاہیے۔ یہ ایران کا مؤقف ہے، متفقہ حقیقت نہیں۔",
+      "modelPoints": [
+        {
+          "point": "Iran says it will host the foreign ministers of Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar in Tehran.",
+          "why": "The news itself, with the countries named.",
+          "alts": [
+            "Foreign ministers of five countries, including Pakistan and Saudi Arabia, are expected in Tehran.",
+            "Tehran is going to hold a meeting with Pakistan, Turkey, Egypt, Qatar and Saudi Arabia."
+          ],
+          "keyTerms": [
+            "Tehran"
+          ]
+        },
+        {
+          "point": "The stated aims are to continue regional dialogue, build mutual trust and address common threats.",
+          "why": "Gives the purpose of the meeting.",
+          "alts": [
+            "The meeting is meant to increase trust between countries of the region.",
+            "Iran wants the talks to build confidence and discuss shared dangers."
+          ],
+          "keyTerms": [
+            "trust"
+          ]
+        },
+        {
+          "point": "Iran argues that lasting security needs all regional countries to take part, without interference by foreign powers.",
+          "why": "States Iran's position, clearly attributed.",
+          "alts": [
+            "Tehran believes that the region should manage its own security without outsiders.",
+            "According to Iran, foreign interference harms security in the region."
+          ],
+          "keyTerms": [
+            "security"
+          ]
+        },
+        {
+          "point": "Iran's spokesperson said that security and economic development in West Asia are linked, especially in the Persian Gulf and the Sea of Oman.",
+          "why": "Connects peace with the economy, a useful essay argument.",
+          "alts": [
+            "Economic development in the Gulf depends on security, according to Baqaei.",
+            "Iran says peace and the economy of the Persian Gulf region are connected."
+          ],
+          "keyTerms": [
+            "Gulf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-tobacco-ban",
+      "headline": "Britain bans tobacco sales for life to anyone born from 2009 onwards",
+      "source": "Dawn (Reuters)",
+      "url": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
+      "syllabus": "Essay theme",
+      "topic": "Public health: law, liberty and prevention",
+      "summary": "From January 1, 2027, shops in Britain may not sell tobacco to anyone born on or after January 1, 2009. The legal buying age will rise by one year every year, so this group can never buy cigarettes legally. Smoking itself is not banned. Britain is the first European country to enforce such a rule; the Maldives brought in a similar one in November 2025. The government says smoking causes about 75,000 deaths a year and that the law will ease pressure on the health service. Tobacco firms and shopkeepers warn of illegal trade and harder age checks. New Zealand passed a similar law in 2022 but repealed it before it began.",
+      "whyItMatters": "This gives you a fresh example for essays on public health, or on how far the state may limit personal choice. It has both sides ready: fewer deaths and less addiction against freedom, fairness and smuggling. The law targets the seller, not the smoker. New Zealand's reversal shows that passing a law is easier than keeping it, so mention political will as well.",
+      "urduNote": "برطانیہ میں اب یکم جنوری 2009 یا اس کے بعد پیدا ہونے والے کسی شخص کو تمباکو بیچنا غیر قانونی ہے۔ سگریٹ پینے پر پابندی نہیں، صرف فروخت پر ہے۔ حکومت کے مطابق سگریٹ نوشی سے ہر سال تقریباً 75 ہزار اموات ہوتی ہیں۔ مخالفین کو خدشہ ہے کہ اس سے غیر قانونی تجارت بڑھے گی۔",
+      "modelPoints": [
+        {
+          "point": "Britain has banned the sale of tobacco to anyone born on or after January 1, 2009.",
+          "why": "The rule itself, stated exactly.",
+          "alts": [
+            "People born in 2009 or later can never legally buy cigarettes in Britain.",
+            "In Britain, shops cannot sell tobacco to those born from 2009 onwards."
+          ],
+          "keyTerms": [
+            "2009"
+          ]
+        },
+        {
+          "point": "The law bans sales to this group; it does not make smoking itself a crime.",
+          "why": "Corrects a common mistake about the law.",
+          "alts": [
+            "Smoking is still legal, but selling tobacco to young people is not.",
+            "The ban targets sellers, not smokers."
+          ]
+        },
+        {
+          "point": "The British government estimates that smoking causes about 75,000 deaths a year.",
+          "why": "The evidence behind the policy.",
+          "alts": [
+            "Around 75,000 people die every year in Britain because of smoking.",
+            "Smoking kills nearly 75,000 Britons annually, says the government."
+          ],
+          "keyTerms": [
+            "75,000"
+          ]
+        },
+        {
+          "point": "Tobacco companies and retailers warn that the ban could increase illicit trade and make age checks harder.",
+          "why": "The opposing side, needed for a balanced argument.",
+          "alts": [
+            "Critics say the ban may lead to smuggling and illegal sales of cigarettes.",
+            "Shopkeepers fear that the law will feed the black market."
+          ]
+        },
+        {
+          "point": "New Zealand passed a similar ban in 2022 but repealed it before it took effect.",
+          "why": "A comparison that shows the need for political will.",
+          "alts": [
+            "A similar law in New Zealand was cancelled before it started.",
+            "New Zealand made such a law in 2022 and later withdrew it."
+          ],
+          "keyTerms": [
+            "New Zealand"
+          ]
+        }
+      ]
+    }
+  ],
+  "precis": {
+    "title": "The habit of small promises",
+    "passage": "When two neighbours have quarrelled for many years, well-wishers usually call for a grand reconciliation. They imagine a handshake, a feast and a speech that ends the matter for ever. Such scenes are rare, and when they do occur they seldom last, for a friendship announced in one evening can be cancelled in another.\n\nThere is a humbler road. Two men who do not trust each other may still agree that neither will poison the other's well. They may agree to return a stray animal, or to send word when a fire breaks out. None of this makes them friends. Yet each promise kept is a small piece of evidence, and trust, like a verdict, rests on evidence rather than on feeling.\n\nThe value of such habits is seen most clearly in bad times. When tempers rise, large agreements are the first to be thrown away, because they depend on goodwill. A modest routine often survives, because it asks for so little and serves both sides. It keeps one door open when all the others have been slammed.\n\nWe should not, however, mistake the habit for the cure. A neighbour may return the stray goat every winter and still refuse to discuss the disputed field. Routine can even become an excuse, allowing both men to feel reasonable while nothing changes. Small promises are a foundation, and a foundation on which nobody builds is only a row of stones in the grass.",
+    "credit": "Passage written by the CSS Nukta team for practice (about 240 words).",
+    "wordLimit": 80,
+    "keyIdeas": [
+      "Dramatic reconciliations between old rivals are rare and do not last",
+      "Small practical agreements, when kept, build trust by giving evidence of good faith",
+      "Such modest routines survive crises because they ask little and serve both sides",
+      "Routine alone does not settle the real dispute and can become an excuse for inaction",
+      "Small promises are useful only if larger efforts are built on them"
+    ],
+    "modelTitle": "Small Agreements as the Basis of Trust",
+    "modelPrecis": "Dramatic reconciliations between old rivals are rare and short-lived. Trust grows better from modest practical agreements, because every promise kept is proof of good faith. Such routines also survive crises that destroy larger agreements, since they demand little, benefit both sides and keep contact alive. However, they do not settle the real dispute and may even become an excuse for avoiding it. Small promises are therefore valuable only as a foundation for greater efforts at peace."
+  },
+  "fixit": [
+    {
+      "kind": "Sentence correction",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "If the FBR will meet its target, the government will not need new taxes.",
+        "If the FBR meets its target, the government will not need new taxes.",
+        "If the FBR would meet its target, the government will not need new taxes."
+      ],
+      "answerIndex": 1,
+      "explanation": "For a real future possibility, use the present simple after 'if' and 'will' in the main clause: 'If the FBR meets ..., the government will not need ...'.",
+      "urdu": "مستقبل کی ممکنہ شرط میں if کے بعد will یا would نہیں بلکہ present simple آتا ہے، اور will دوسرے حصے میں آتا ہے۔"
+    },
+    {
+      "kind": "Pair of words",
+      "prompt": "The IMF board may agree to ______ the condition that Pakistan has missed.",
+      "options": [
+        "wave",
+        "waive",
+        "waver"
+      ],
+      "answerIndex": 1,
+      "explanation": "To 'waive' a rule or condition is to choose not to enforce it; the noun is 'waiver'. To 'wave' is to move your hand. To 'waver' is to hesitate or become unsure.",
+      "urdu": "Waive = کسی شرط یا حق سے دستبردار ہونا، رعایت دینا۔ Wave = ہاتھ ہلانا۔ Waver = ڈگمگانا، ہچکچانا۔"
+    },
+    {
+      "kind": "Idiom",
+      "prompt": "\"The release of a few fishermen helped to break the ice between the two governments.\" What does 'break the ice' mean?",
+      "options": [
+        "To end a friendship suddenly",
+        "To solve a dispute completely",
+        "To ease the tension so that people can begin to talk"
+      ],
+      "answerIndex": 2,
+      "explanation": "To 'break the ice' is to remove the first awkwardness or coldness so that conversation can start. It does not mean that the dispute has been solved.",
+      "urdu": "Break the ice = ابتدائی جھجک یا سرد مہری ختم کر کے بات چیت کا آغاز کرنا۔ اس کا مطلب مسئلہ حل ہونا نہیں۔"
+    },
+    {
+      "kind": "Preposition",
+      "prompt": "Tax collection fell short ______ the target for the fourth month in a row.",
+      "options": [
+        "from",
+        "to",
+        "of"
+      ],
+      "answerIndex": 2,
+      "explanation": "The fixed phrase is 'fall short of' something: 'fall short of the target', 'fall short of expectations'.",
+      "urdu": "ہدف سے پیچھے رہ جانے کے لیے انگریزی میں fall short of آتا ہے، from نہیں۔"
+    },
+    {
+      "kind": "Article",
+      "prompt": "______ United Kingdom has passed a strict new law on tobacco.",
+      "options": [
+        "A",
+        "The",
+        "No article"
+      ],
+      "answerIndex": 1,
+      "explanation": "Use 'the' with country names that contain words such as Kingdom, States or Republic: 'the United Kingdom', 'the United States'. Names such as Britain, Pakistan and India take no article.",
+      "urdu": "جن ملکوں کے نام میں Kingdom، States یا Republic آئے ان سے پہلے the لگتا ہے۔ Britain، Pakistan اور India کے ساتھ the نہیں آتا۔"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "tax net",
+      "pos": "noun phrase",
+      "meaning": "All the people and businesses that the tax system reaches.",
+      "urdu": "ٹیکس کا دائرہ",
+      "storyId": "fbr-half-year-shortfall",
+      "inNews": "The report says agriculture drove growth but remains beyond the reach of tax collectors.",
+      "useIn": "Economy answers: reforms and way forward.",
+      "example": "Pakistan cannot reduce its debt without bringing large landowners and retailers into the tax net.",
+      "collocations": [
+        "widen the tax net",
+        "bring into the tax net",
+        "outside the tax net"
+      ],
+      "confuse": "The tax net is who pays; the tax rate is how much they pay."
+    },
+    {
+      "word": "waiver",
+      "pos": "noun",
+      "meaning": "Official permission not to meet a rule or condition.",
+      "urdu": "رعایت، شرط سے چھوٹ",
+      "storyId": "fbr-half-year-shortfall",
+      "inNews": "Pakistan would need the IMF board to excuse the missed tax target.",
+      "useIn": "Answers on the IMF and economic sovereignty.",
+      "example": "Repeated requests for a waiver weaken Pakistan's credibility with lenders.",
+      "collocations": [
+        "seek a waiver",
+        "grant a waiver",
+        "a waiver from the IMF"
+      ],
+      "confuse": "Do not confuse it with 'waver', a verb that means to hesitate."
+    },
+    {
+      "word": "tranche",
+      "pos": "noun",
+      "meaning": "One part of a loan that is paid in stages.",
+      "urdu": "قرض کی قسط",
+      "storyId": "fbr-half-year-shortfall",
+      "inNews": "An IMF payment of $1 billion is linked to the tax target.",
+      "useIn": "Economy answers: explaining how IMF programmes work.",
+      "example": "Each tranche of the loan is released only after a review of reforms.",
+      "collocations": [
+        "loan tranche",
+        "release a tranche",
+        "the next tranche"
+      ]
+    },
+    {
+      "word": "confidence-building",
+      "pos": "adjective",
+      "meaning": "Meant to reduce fear and increase trust between rivals.",
+      "urdu": "اعتماد سازی سے متعلق",
+      "storyId": "pak-india-lists",
+      "inNews": "The yearly exchange of nuclear lists is a long-running step of this kind.",
+      "useIn": "Pakistan-India relations: way forward.",
+      "example": "Confidence-building measures cannot replace a political settlement, but they can prevent a crisis.",
+      "collocations": [
+        "confidence-building measures",
+        "a confidence-building step"
+      ],
+      "confuse": "The common short form is CBMs: write the full phrase the first time."
+    },
+    {
+      "word": "consular access",
+      "pos": "noun phrase",
+      "meaning": "The right of a country's officials to meet their citizens who are held abroad.",
+      "urdu": "قونصلر رسائی",
+      "storyId": "pak-india-lists",
+      "inNews": "Prisoner lists are shared under a 2008 agreement on this subject.",
+      "useIn": "International Law and Current Affairs: treatment of prisoners.",
+      "example": "Consular access protects foreign prisoners from being forgotten in jail.",
+      "collocations": [
+        "grant consular access",
+        "deny consular access",
+        "an agreement on consular access"
+      ],
+      "confuse": "'Consular' comes from 'consul', an official abroad. It is not 'counsellor'."
+    },
+    {
+      "word": "repatriate",
+      "pos": "verb",
+      "meaning": "To send a person, or money, back to their own country.",
+      "urdu": "وطن واپس بھیجنا",
+      "storyId": "pak-india-lists",
+      "inNews": "Pakistan asked India to send home 85 prisoners whose sentences are over.",
+      "useIn": "Answers on prisoners, refugees or foreign investment.",
+      "example": "Both states should repatriate fishermen who crossed the sea border by mistake.",
+      "collocations": [
+        "repatriate prisoners",
+        "repatriate refugees",
+        "repatriate profits"
+      ]
+    },
+    {
+      "word": "intertwined",
+      "pos": "adjective",
+      "meaning": "Closely connected, so that one thing affects the other.",
+      "urdu": "باہم جڑا ہوا",
+      "storyId": "iran-regional-meeting",
+      "inNews": "Iran's spokesperson said security and development in West Asia cannot be separated.",
+      "useIn": "Any essay: linking two themes in a topic sentence.",
+      "example": "Peace and prosperity are intertwined: investors avoid regions at war.",
+      "collocations": [
+        "closely intertwined",
+        "intertwined interests",
+        "intertwined with"
+      ]
+    },
+    {
+      "word": "on the sidelines",
+      "pos": "phrase",
+      "meaning": "In separate meetings held alongside a main event.",
+      "urdu": "کسی اجلاس کے موقع پر الگ ملاقاتیں",
+      "storyId": "iran-regional-meeting",
+      "inNews": "Visiting ministers are also due to hold one-to-one talks in Tehran.",
+      "useIn": "Current Affairs: describing summit diplomacy.",
+      "example": "The two leaders met on the sidelines of the summit and agreed to resume trade talks.",
+      "collocations": [
+        "meet on the sidelines",
+        "on the sidelines of the summit",
+        "talks on the sidelines"
+      ],
+      "confuse": "'To stay on the sidelines' is different: it means not taking part."
+    },
+    {
+      "word": "illicit",
+      "pos": "adjective",
+      "meaning": "Not allowed by law.",
+      "urdu": "غیر قانونی",
+      "storyId": "uk-tobacco-ban",
+      "inNews": "Shopkeepers fear that the ban will increase illegal cigarette sales.",
+      "useIn": "Essay on crime, trade or drugs.",
+      "example": "High taxes on cigarettes work only if the state also controls illicit trade.",
+      "collocations": [
+        "illicit trade",
+        "illicit drugs",
+        "illicit financial flows"
+      ],
+      "confuse": "'Illicit' is an adjective (illegal). 'Elicit' is a verb (to draw out a response)."
+    },
+    {
+      "word": "repeal",
+      "pos": "verb",
+      "meaning": "To cancel a law officially.",
+      "urdu": "قانون منسوخ کرنا",
+      "storyId": "uk-tobacco-ban",
+      "inNews": "New Zealand cancelled a similar tobacco law before it came into force.",
+      "useIn": "Constitutional and governance answers.",
+      "example": "Parliament may repeal any law that no longer serves the public interest.",
+      "collocations": [
+        "repeal a law",
+        "repeal an amendment",
+        "vote to repeal"
+      ],
+      "confuse": "A law is repealed by a legislature. A court strikes a law down."
+    }
+  ]
+}
